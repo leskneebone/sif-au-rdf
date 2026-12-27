@@ -14,8 +14,6 @@ The [source inventory](reports/inventory.md) explains the selection of XML, revi
 | [ACStrand](vocabs/ac-strand.ttl) | 17 | ESA framework adaptation with two unlabelled additions |
 | [ASCL](vocabs/ascl.ttl) | 1,061 | Two ABS edition groups within one SIF permission list |
 
-Use `vocabs/` for new links. The build mirrors these files to [generated/](generated/) for existing GitHub URLs. Load only one directory.
-
 ## Identifier proposal for discussion
 
 Keep the provisional base `https://example.org/sif-au-rdf/` until a persistent HTTPS host under project control is chosen. Replace it in [configuration](config/pilot.json) before any publication. Reserve distinct paths for the following resources.

@@ -564,10 +564,6 @@ for slug in cfg["schemes"]:
             raise ValueError(dest)
         if graph is result:
             emit(draft, x_sha256=digest(dest), d_identifier=str(dest))
-            # GitHub raw file links need real Turtle at the former public paths.
-            mirror = Path("generated") / dest.name
-            mirror.parent.mkdir(exist_ok=True)
-            mirror.write_bytes(dest.read_bytes())
     stats = summary[slug] = {
         "concepts": len(nodes),
         "decisions": counts,

@@ -1,4 +1,4 @@
-"""Offline regression checks for the public vocabulary files and their mirrors."""
+"""Offline regression checks for the public vocabulary files."""
 
 import hashlib
 import json
@@ -25,8 +25,6 @@ for slug in cfg["schemes"]:
     name = slug + ".ttl"
     path = Path("vocabs", name)
     raw = path.read_bytes()
-    if raw != Path("generated", name).read_bytes():
-        raise ValueError(f"Stale mirror for {name}")
     g = Graph().parse(path)
     source = Graph().parse(Path("extracted", name))
     additions = Graph().parse(Path("editorial/additions", name))

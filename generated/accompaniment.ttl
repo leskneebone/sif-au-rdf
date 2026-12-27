@@ -1,10 +1,13 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix sifx: <https://example.org/sif-au-rdf/terms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://example.org/sif-au-rdf/concept/accompaniment/c-A> a skos:Concept ;
+    skos:definition "An adult travels with the student on the journey to or from school."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
     skos:notation "A" ;
     skos:prefLabel "Adult Accompaniment"@en ;
@@ -12,6 +15,7 @@
     sifx:sourcePosition 1 .
 
 <https://example.org/sif-au-rdf/concept/accompaniment/c-I> a skos:Concept ;
+    skos:definition "The student makes the journey to or from school without adult accompaniment."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
     skos:notation "I" ;
     skos:prefLabel "Independent"@en ;
@@ -19,18 +23,70 @@
     sifx:sourcePosition 2 .
 
 <https://example.org/sif-au-rdf/concept/accompaniment/c-U> a skos:Concept ;
+    skos:definition "It is unknown whether an adult accompanies the student on the journey to or from school."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
     skos:notation "U" ;
     skos:prefLabel "Unknown"@en ;
     prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L23> ;
     sifx:sourcePosition 3 .
 
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/association> a prov:Association ;
+    prov:agent <http://www.wikidata.org/entity/Q138940795> ;
+    prov:hadPlan <https://linked.data.gov.au/def/vocpub/skill/definition> ;
+    prov:hadRole <https://example.org/sif-au-rdf/review/20261227T105659872124Z/authorRole> .
+
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/authorRole> a prov:Role ;
+    rdfs:label "Definition proposal author and evidence reviewer"@en .
+
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/run> a prov:Activity ;
+    dcterms:description "Codex-assisted English definition proposals for the SIF-AU 3.6.4 pilot. Times record the local build. No editorial acceptance or publication."@en ;
+    dcterms:references <http://vocabulary.esa.edu.au/framework/>,
+        <http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument> ;
+    prov:qualifiedAssociation <https://example.org/sif-au-rdf/review/20261227T105659872124Z/association> ;
+    prov:startedAtTime "2026-12-27T10:56:59.872124+00:00"^^xsd:dateTime ;
+    prov:used <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md>,
+        <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    prov:wasAssociatedWith <http://www.wikidata.org/entity/Q138940795> ;
+    sifx:clientVersion "Unknown" ;
+    sifx:configuration "English review, SIF-AU 3.6.4 pilot, VocPub 5.1 and 5.9. Model settings unknown." ;
+    sifx:model "Exact model revision unknown" ;
+    sifx:runtime "Darwin 27.2.0 arm64, Python 3.12.13, RDFLib 7.6.0, pySHACL 0.40.2" .
+
+<https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md> dcterms:identifier "821cfe44234c4c6e7dacaf97c1bdab7434678f82" ;
+    sifx:sha256 "231a8b7a61f82441147c54aebc0570da7b3cc837e4b9e7c2486c4777a830a9c9" .
+
+<https://linked.data.gov.au/def/vocpub/skill/definition> a prov:Plan ;
+    rdfs:label "VocPub Definition Skill (proposed plan IRI)"@en ;
+    dcterms:source <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
+    schema:creator <https://orcid.org/0000-0001-5640-3202> ;
+    schema:encoding <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md> ;
+    schema:name "VocPub Definition Skill"@en ;
+    schema:publisher <https://linked.data.gov.au/org/agldwg> ;
+    schema:version "0.1.0-draft" .
+
 <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> a skos:ConceptScheme ;
+    dcterms:contributor <http://www.wikidata.org/entity/Q138940795> ;
     dcterms:isVersionOf <https://example.org/sif-au-rdf/scheme/accompaniment> ;
+    dcterms:references <https://linked.data.gov.au/def/vocpub/skill/definition> ;
     dcterms:rights "Unofficial experimental derivative of SIF-AU 3.6.4, Access 4 Learning Community / SIF Association and NSIP. See accompanying provenance for rights and sources."@en ;
     dcterms:source <https://files.a4l.org/Implementation/AU/3.6.4/>,
         <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    rdfs:seeAlso <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    skos:definition "Categories describing whether an adult accompanies a student on a journey to or from school."@en ;
+    skos:historyNote "OpenAI Codex proposed English definitions for this experimental RDF edition. Pending human review. Original SIF-AU authorship and publication are unchanged."@en ;
     skos:prefLabel "Accompaniment"@en ;
     prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
-    prov:wasGeneratedBy <https://example.org/sif-au-rdf/release/3.6.4/extract> .
+    prov:wasGeneratedBy <https://example.org/sif-au-rdf/release/3.6.4/extract> ;
+    sifx:definitionReview <https://example.org/sif-au-rdf/review/20261227T105659872124Z/run> ;
+    sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
+    schema:contributor <http://www.wikidata.org/entity/Q138940795> .
+
+<https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> dcterms:identifier "821cfe44234c4c6e7dacaf97c1bdab7434678f82" ;
+    sifx:sha256 "8146ddffbd3a0f38e7bdaa476a043fdcb0c040451bb66e54b4324664892cf06a" .
+
+<http://www.wikidata.org/entity/Q138940795> a prov:SoftwareAgent,
+        schema:SoftwareApplication ;
+    rdfs:label "OpenAI Codex"@en ;
+    schema:name "OpenAI Codex" .
 

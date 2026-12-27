@@ -4,13 +4,17 @@ Unofficial experimental derivative of SIF-AU for personal research. No endorseme
 
 ## Start here
 
+The [generated vocabularies](vocabs/) include proposed English definitions and a direct reference to the [VocPub Definition Skill](https://github.com/Kurrawong/semantic-background/tree/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition) on each concept scheme. The proposals await human review. The [source-only extractions](extracted/) and [editorial additions](editorial/additions/) are available separately.
+
 The [source inventory](reports/inventory.md) explains the selection of XML, revision evidence, model and rights. The [validation report](reports/validation.md) separates source fidelity, syntax and VocPub findings. The [provenance graph](provenance/extraction.ttl) records the activity, evidence, attribution and checksums.
 
 | 3.6.4 Turtle | Concepts | What to inspect |
 |---|---:|---|
-| [Accompaniment](generated/accompaniment.ttl) | 3 | Flat AU list introduced by CEM |
-| [ACStrand](generated/ac-strand.ttl) | 17 | ESA framework adaptation with two unlabelled additions |
-| [ASCL](generated/ascl.ttl) | 1,061 | Two ABS edition groups within one SIF permission list |
+| [Accompaniment](vocabs/accompaniment.ttl) | 3 | Flat AU list introduced by CEM |
+| [ACStrand](vocabs/ac-strand.ttl) | 17 | ESA framework adaptation with two unlabelled additions |
+| [ASCL](vocabs/ascl.ttl) | 1,061 | Two ABS edition groups within one SIF permission list |
+
+Use `vocabs/` for new links. The build mirrors these files to [generated/](generated/) for existing GitHub URLs. Load only one directory.
 
 ## Identifier proposal for discussion
 
@@ -34,9 +38,9 @@ Each concept links via skos:inScheme to the release scheme. Keep one named graph
 3. Decide whether to promote every member of a reviewed flat list to a top concept. Keep contextual inline lists local by default. Approve any supplied labels and definitions in a separate editorial layer.
 4. Confirm rights, publisher, creator and publication dates before preparing a VocPub distribution.
 
-## Reproduction
+## Rebuild the source-only extractions
 
-Run from this directory. Use the sibling clones at `../specgen_input_au` for XML and `../sifxml2go` for generator inspection. The Git inventory reads both. Only the two XSDs and validator live under ignored `sources/`. The converter reads immutable Git objects with git show. It requires neither a checkout change nor submodule initialisation. Use Python 3.12, Kurra 3.2.1, Raptor and optionally Apache Jena.
+Run from this directory. Use the sibling clones at `../specgen_input_au` for XML and `../sifxml2go` for generator inspection. The Git inventory reads both. The ignored `sources/` directory holds the schemas, validators and editorial evidence cache. The converter reads immutable Git objects with git show. It requires neither a checkout change nor submodule initialisation. Use Python 3.12, Kurra 3.2.1, Raptor and optionally Apache Jena.
 
 ```sh
 uv venv --python 3.12
@@ -46,11 +50,11 @@ sh scripts/git-refs.sh > provenance/git-refs.txt
 python scripts/inventory.py
 python scripts/extract.py
 sh scripts/validate.sh
-riot --validate generated/*.ttl provenance/*.ttl reports/*.ttl
+riot --validate extracted/*.ttl provenance/*.ttl reports/*.ttl
 ```
 
 Skip environment creation if using the existing .venv. Rebuilding inputs elsewhere requires full clones of [specgen_input_au](https://github.com/nsip/specgen_input_au) and, for inspection, [sifxml2go](https://github.com/nsip/sifxml2go) alongside the sif-au-rdf directory. Create sources/ inside sif-au-rdf and save each schema URL in [source-check.json](reports/source-check.json) as sources/VERSION.xsd. Copy vocexcel/vocpub-5.1.ttl from VocExcel 1.0.4 into sources. The validator checksum is pinned in scripts/validate.sh. Validation writes nonconformance as data. A successful script exit only means the checks ran. Inspect sh:conforms before publication.
 
-## Editorial experiment
+## Rebuild the generated vocabularies
 
-[Definition review and provenance](editorial/README.md) covers the three pilot schemes. The drafts are separate from the faithful extraction.
+[Definition review and provenance](editorial/README.md) covers the three pilot schemes. Follow the [editorial build steps](editorial/README.md#rebuild-locally) to write `vocabs/*.ttl`. Run `python scripts/check_vocabs.py` to verify the committed files offline with RDFLib.

@@ -8,19 +8,22 @@
 [] a sh:ValidationReport ;
     sh:conforms false ;
     sh:result [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-91111111> ;
-            sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
-            sh:resultPath skos:definition ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> ;
+            sh:resultMessage "Requirement 2.1.9 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
+            sh:resultPath skos:hasTopConcept ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/definition> ],
+            sh:sourceShape [ sh:message "Requirement 2.1.9 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
+                    sh:minCount 1 ;
+                    sh:nodeKind sh:IRI ;
+                    sh:path skos:hasTopConcept ] ],
         [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-5999> ;
-            sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
-            sh:resultPath skos:definition ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> ;
+            sh:resultMessage "Requirement 2.1.6 Each vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for publisher" ;
+            sh:resultPath [ sh:alternativePath ( schema:publisher dcterms:publisher ) ] ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/definition> ],
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/publisher> ],
         [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-6999> ;
             sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
@@ -36,14 +39,35 @@
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/created> ],
         [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-27111211> ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-5999> ;
             sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
             sh:resultPath skos:definition ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/definition> ],
         [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-9101> ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> ;
+            sh:resultMessage "Requirement 2.15 - modified date - violated" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateModified dcterms:modified ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/modified> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-8262> ;
+            sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
+            sh:resultPath skos:definition ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/definition> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-91111111> ;
+            sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
+            sh:resultPath skos:definition ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/definition> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-27111211> ;
             sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
             sh:resultPath skos:definition ;
             sh:resultSeverity sh:Violation ;
@@ -57,31 +81,7 @@
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/creator> ],
         [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> ;
-            sh:resultMessage "Requirement 2.1.9 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
-            sh:resultPath skos:hasTopConcept ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape [ sh:message "Requirement 2.1.9 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
-                    sh:minCount 1 ;
-                    sh:nodeKind sh:IRI ;
-                    sh:path skos:hasTopConcept ] ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> ;
-            sh:resultMessage "Requirement 2.15 - modified date - violated" ;
-            sh:resultPath [ sh:alternativePath ( schema:dateModified dcterms:modified ) ] ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/modified> ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> ;
-            sh:resultMessage "Requirement 2.1.6 Each vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for publisher" ;
-            sh:resultPath [ sh:alternativePath ( schema:publisher dcterms:publisher ) ] ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/publisher> ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-8262> ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ascl/c-9101> ;
             sh:resultMessage "Requirement 2.1.4, 2.2.1 or 2.3.1 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that must give textual literal values. Only one definition per language is allowed" ;
             sh:resultPath skos:definition ;
             sh:resultSeverity sh:Violation ;

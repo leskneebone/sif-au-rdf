@@ -1,10 +1,13 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
 @prefix sifx: <https://example.org/sif-au-rdf/terms/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-A> a skos:Concept ;
+    skos:definition "The learning area covering dance, drama, media arts, music and visual arts."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "A" ;
     skos:prefLabel "The arts"@en ;
@@ -12,6 +15,7 @@
     sifx:sourcePosition 1 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-B> a skos:Concept ;
+    skos:definition "The humanities and social sciences subject concerned with economic decisions and the activities of businesses."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "B" ;
     skos:prefLabel "Economics and business"@en ;
@@ -19,6 +23,7 @@
     sifx:sourcePosition 2 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-C> a skos:Concept ;
+    skos:definition "The humanities and social sciences subject concerned with government, citizenship and participation in civic life."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "C" ;
     skos:prefLabel "Civics and citizenship"@en ;
@@ -26,6 +31,7 @@
     sifx:sourcePosition 3 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-D> a skos:Concept ;
+    skos:definition "The technologies subject in which students design and produce solutions to meet needs or opportunities."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "D" ;
     skos:prefLabel "Design and technologies"@en ;
@@ -33,6 +39,7 @@
     sifx:sourcePosition 4 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-E> a skos:Concept ;
+    skos:definition "The learning area in which students study English through language, literature and literacy."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "E" ;
     skos:prefLabel "English"@en ;
@@ -40,6 +47,7 @@
     sifx:sourcePosition 5 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-G> a skos:Concept ;
+    skos:definition "The humanities and social sciences subject concerned with places, environments and their connections with people."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "G" ;
     skos:prefLabel "Geography"@en ;
@@ -47,6 +55,7 @@
     sifx:sourcePosition 6 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-H> a skos:Concept ;
+    skos:definition "The humanities and social sciences subject in which students investigate people, events and changes in the past."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "H" ;
     skos:prefLabel "History"@en ;
@@ -54,6 +63,7 @@
     sifx:sourcePosition 7 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-I> a skos:Concept ;
+    skos:definition "The technologies subject in which students use data and digital systems to develop solutions."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "I" ;
     skos:prefLabel "Digital technologies"@en ;
@@ -61,6 +71,7 @@
     sifx:sourcePosition 8 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-L> a skos:Concept ;
+    skos:definition "The learning area for studying a language in addition to English."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "L" ;
     skos:prefLabel "Languages"@en ;
@@ -68,6 +79,7 @@
     sifx:sourcePosition 9 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-M> a skos:Concept ;
+    skos:definition "The learning area concerned with mathematical reasoning about quantities, patterns, space and data."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "M" ;
     skos:prefLabel "Mathematics"@en ;
@@ -75,6 +87,7 @@
     sifx:sourcePosition 10 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-Other> a skos:Concept ;
+    skos:definition "A teaching group’s subject area that falls outside the listed curriculum areas and the separate Religious Studies category."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "Other" ;
     prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8302> ;
@@ -82,6 +95,7 @@
     sifx:sourcePosition 17 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-P> a skos:Concept ;
+    skos:definition "The learning area covering personal and community health, movement and physical activity."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "P" ;
     skos:prefLabel "Health and physical education"@en ;
@@ -89,6 +103,7 @@
     sifx:sourcePosition 11 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-ReligousStudies> a skos:Concept ;
+    skos:definition "The additional SIF-AU category for teaching groups concerned with the study of religion."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "ReligousStudies" ;
     prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8301> ;
@@ -96,6 +111,7 @@
     sifx:sourcePosition 16 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-S> a skos:Concept ;
+    skos:definition "The learning area in which students investigate and explain the natural world using evidence."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "S" ;
     skos:prefLabel "Science"@en ;
@@ -103,6 +119,7 @@
     sifx:sourcePosition 12 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-T> a skos:Concept ;
+    skos:definition "The learning area encompassing Design and Technologies and Digital Technologies."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "T" ;
     skos:prefLabel "Technologies"@en ;
@@ -110,6 +127,7 @@
     sifx:sourcePosition 14 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-U> a skos:Concept ;
+    skos:definition "The learning area that brings together history, geography, civics and citizenship, and economics and business."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "U" ;
     skos:prefLabel "Humanities and social sciences"@en ;
@@ -117,19 +135,71 @@
     sifx:sourcePosition 13 .
 
 <https://example.org/sif-au-rdf/concept/ac-strand/c-W> a skos:Concept ;
+    skos:definition "A curriculum subject in which students explore the world of work and develop skills for working life."@en ;
     skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
     skos:notation "W" ;
     skos:prefLabel "Work Studies"@en ;
     prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8296> ;
     sifx:sourcePosition 15 .
 
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/association> a prov:Association ;
+    prov:agent <http://www.wikidata.org/entity/Q138940795> ;
+    prov:hadPlan <https://linked.data.gov.au/def/vocpub/skill/definition> ;
+    prov:hadRole <https://example.org/sif-au-rdf/review/20261227T105659872124Z/authorRole> .
+
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/authorRole> a prov:Role ;
+    rdfs:label "Definition proposal author and evidence reviewer"@en .
+
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/run> a prov:Activity ;
+    dcterms:description "Codex-assisted English definition proposals for the SIF-AU 3.6.4 pilot. Times record the local build. No editorial acceptance or publication."@en ;
+    dcterms:references <http://vocabulary.esa.edu.au/framework/>,
+        <http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument> ;
+    prov:qualifiedAssociation <https://example.org/sif-au-rdf/review/20261227T105659872124Z/association> ;
+    prov:startedAtTime "2026-12-27T10:56:59.872124+00:00"^^xsd:dateTime ;
+    prov:used <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md>,
+        <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    prov:wasAssociatedWith <http://www.wikidata.org/entity/Q138940795> ;
+    sifx:clientVersion "Unknown" ;
+    sifx:configuration "English review, SIF-AU 3.6.4 pilot, VocPub 5.1 and 5.9. Model settings unknown." ;
+    sifx:model "Exact model revision unknown" ;
+    sifx:runtime "Darwin 27.2.0 arm64, Python 3.12.13, RDFLib 7.6.0, pySHACL 0.40.2" .
+
+<https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md> dcterms:identifier "821cfe44234c4c6e7dacaf97c1bdab7434678f82" ;
+    sifx:sha256 "231a8b7a61f82441147c54aebc0570da7b3cc837e4b9e7c2486c4777a830a9c9" .
+
+<https://linked.data.gov.au/def/vocpub/skill/definition> a prov:Plan ;
+    rdfs:label "VocPub Definition Skill (proposed plan IRI)"@en ;
+    dcterms:source <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
+    schema:creator <https://orcid.org/0000-0001-5640-3202> ;
+    schema:encoding <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md> ;
+    schema:name "VocPub Definition Skill"@en ;
+    schema:publisher <https://linked.data.gov.au/org/agldwg> ;
+    schema:version "0.1.0-draft" .
+
+<https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> dcterms:identifier "821cfe44234c4c6e7dacaf97c1bdab7434678f82" ;
+    sifx:sha256 "8146ddffbd3a0f38e7bdaa476a043fdcb0c040451bb66e54b4324664892cf06a" .
+
+<http://www.wikidata.org/entity/Q138940795> a prov:SoftwareAgent,
+        schema:SoftwareApplication ;
+    rdfs:label "OpenAI Codex"@en ;
+    schema:name "OpenAI Codex" .
+
 <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> a skos:ConceptScheme ;
+    dcterms:contributor <http://www.wikidata.org/entity/Q138940795> ;
     dcterms:isVersionOf <https://example.org/sif-au-rdf/scheme/ac-strand> ;
+    dcterms:references <https://linked.data.gov.au/def/vocpub/skill/definition> ;
     dcterms:rights "Unofficial experimental derivative of SIF-AU 3.6.4, Access 4 Learning Community / SIF Association and NSIP. See accompanying provenance for rights and sources."@en ;
     dcterms:source <http://vocabulary.esa.edu.au/framework/>,
         <https://files.a4l.org/Implementation/AU/3.6.4/>,
         <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    rdfs:seeAlso <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    skos:definition "Learning areas and subjects used to describe a teaching group in SIF-AU, including two categories for content outside the referenced curriculum framework."@en ;
+    skos:historyNote "OpenAI Codex proposed English definitions for this experimental RDF edition. Pending human review. Original SIF-AU authorship and publication are unchanged."@en ;
     skos:prefLabel "ACStrand"@en ;
     prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
-    prov:wasGeneratedBy <https://example.org/sif-au-rdf/release/3.6.4/extract> .
+    prov:wasGeneratedBy <https://example.org/sif-au-rdf/release/3.6.4/extract> ;
+    sifx:definitionReview <https://example.org/sif-au-rdf/review/20261227T105659872124Z/run> ;
+    sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
+    schema:contributor <http://www.wikidata.org/entity/Q138940795> .
 

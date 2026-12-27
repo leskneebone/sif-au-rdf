@@ -1,4 +1,6 @@
-# Validation of the SIF-AU 3.6.4 pilot
+# Validation of the SIF-AU 3.6.4 source extractions
+
+This report covers [extracted/](../extracted/). See the [editorial validation results](../editorial/README.md#results) for the vocabularies in [vocabs/](../vocabs/).
 
 **Syntax and extraction passed. All three files fail VocPub.** This is a preservation experiment. Do not publish as a conforming vocabulary distribution.
 

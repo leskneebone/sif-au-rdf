@@ -6,7 +6,7 @@ from pathlib import Path
 from pyshacl import validate
 from rdflib.namespace import SH
 
-for path in sorted(Path("generated").glob("*.ttl")):
+for path in sorted(Path("extracted").glob("*.ttl")):
     conforms, report, _ = validate(
         str(path), shacl_graph="sources/vocpub-5.1.ttl", advanced=True
     )

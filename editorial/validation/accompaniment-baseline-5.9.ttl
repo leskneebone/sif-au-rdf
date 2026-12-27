@@ -12,17 +12,24 @@
     sh:result [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-U> ;
             sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
-            sh:resultPath _:n5643da96e27e4605ba590a0b6bf775dfb60 ;
+            sh:resultPath _:n1b4ca21061a64d7f87eb30cc740e8d7db60 ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape :in-hierarchy ],
         [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-A> ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-U> ;
             sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
             sh:resultPath skos:definition ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape :definition ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-U> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
         [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
             sh:resultMessage "Requirement 2.1.06 A vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for creator" ;
@@ -31,6 +38,13 @@
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape :creator ],
         [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-A> ;
+            sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
+            sh:resultPath skos:definition ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :definition ],
+        [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-I> ;
             sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
             sh:resultPath skos:definition ;
@@ -38,68 +52,12 @@
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape :definition ],
         [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
-            sh:resultMessage "Requirement 2.1.06 A vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for publisher" ;
-            sh:resultPath [ sh:alternativePath ( schema:publisher dcterms:publisher ) ] ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :publisher ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
-            sh:resultMessage "Requirement 2.1.05 Created date MUST be indicated with schema:dateCreated or dcterms:created indicating an XSD date, dateTime, dateTimeStamp, gYearMonth or gYear literal value" ;
-            sh:resultPath [ sh:alternativePath ( schema:dateModified dcterms:modified ) ] ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :modified ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-U> ;
-            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
-            sh:resultPath rdfs:isDefinedBy ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :is-defined-by ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-U> ;
-            sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
-            sh:resultPath skos:definition ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :definition ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
-            sh:resultMessage "Requirement 2.1.05 Created date MUST be indicated with schema:dateCreated or dcterms:created indicating an XSD date, dateTime, dateTimeStamp, gYearMonth or gYear literal value" ;
-            sh:resultPath [ sh:alternativePath ( schema:dateCreated dcterms:created ) ] ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :created ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
-            sh:resultMessage "Requirement 2.1.15 A vocabulary SHOULD indicate a online version-controlled source code repository storing the vocabulary and related content with the schema:codeRepository predicate and if it does, the object indicated MUST be an xsd:anyURI" ;
-            sh:resultPath schema:codeRepository ;
-            sh:resultSeverity sh:Warning ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :code-repository ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-I> ;
-            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
-            sh:resultPath _:n5643da96e27e4605ba590a0b6bf775dfb60 ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :in-hierarchy ],
-        [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-A> ;
             sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
             sh:resultPath rdfs:isDefinedBy ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape :is-defined-by ],
-        [ a sh:ValidationResult ;
-            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-A> ;
-            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
-            sh:resultPath _:n5643da96e27e4605ba590a0b6bf775dfb60 ;
-            sh:resultSeverity sh:Violation ;
-            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :in-hierarchy ],
         [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
             sh:resultMessage "Requirement 2.1.09 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
@@ -108,6 +66,34 @@
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
             sh:sourceShape :at-least-one-concept ],
         [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
+            sh:resultPath skos:definition ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :definition ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.05 Created date MUST be indicated with schema:dateCreated or dcterms:created indicating an XSD date, dateTime, dateTimeStamp, gYearMonth or gYear literal value" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateModified dcterms:modified ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :modified ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.06 A vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for publisher" ;
+            sh:resultPath [ sh:alternativePath ( schema:publisher dcterms:publisher ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :publisher ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-I> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n1b4ca21061a64d7f87eb30cc740e8d7db60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-I> ;
             sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
             sh:resultPath rdfs:isDefinedBy ;
@@ -116,19 +102,35 @@
             sh:sourceShape :is-defined-by ],
         [ a sh:ValidationResult ;
             sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
-            sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
-            sh:resultPath skos:definition ;
+            sh:resultMessage "Requirement 2.1.15 A vocabulary SHOULD indicate a online version-controlled source code repository storing the vocabulary and related content with the schema:codeRepository predicate and if it does, the object indicated MUST be an xsd:anyURI" ;
+            sh:resultPath schema:codeRepository ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :code-repository ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/accompaniment/c-A> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n1b4ca21061a64d7f87eb30cc740e8d7db60 ;
             sh:resultSeverity sh:Violation ;
             sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
-            sh:sourceShape :definition ] .
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.05 Created date MUST be indicated with schema:dateCreated or dcterms:created indicating an XSD date, dateTime, dateTimeStamp, gYearMonth or gYear literal value" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateCreated dcterms:created ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :created ] .
 
-_:N010a02099bff4ce18a32cfb26e9c6c51 sh:inversePath skos:narrower .
+_:N211a0c09a899482bb276f6e6f32053da rdf:first skos:topConceptOf ;
+    rdf:rest ( [ sh:inversePath skos:hasTopConcept ] ) .
 
-_:N099977ba4c8546eba33e45c1d54dcedf rdf:first _:N010a02099bff4ce18a32cfb26e9c6c51 ;
-    rdf:rest ( [ sh:alternativePath ( skos:topConceptOf [ sh:inversePath skos:hasTopConcept ] ) ] ) .
+_:Na12f524ea0ea4b2dbb23b313f166bd51 sh:inversePath skos:narrower .
 
-_:Nd976863e472348fc89e94ae65ba93650 rdf:first skos:broader ;
-    rdf:rest _:N099977ba4c8546eba33e45c1d54dcedf .
+_:Nb5977c8897b0460fbc28c10f1e9719cf sh:alternativePath _:N211a0c09a899482bb276f6e6f32053da .
 
-_:n5643da96e27e4605ba590a0b6bf775dfb60 sh:alternativePath _:Nd976863e472348fc89e94ae65ba93650 .
+_:Nb8812cdc0fd94c1faea1c0a6c3716db6 rdf:first skos:broader ;
+    rdf:rest ( _:Na12f524ea0ea4b2dbb23b313f166bd51 _:Nb5977c8897b0460fbc28c10f1e9719cf ) .
+
+_:n1b4ca21061a64d7f87eb30cc740e8d7db60 sh:alternativePath _:Nb8812cdc0fd94c1faea1c0a6c3716db6 .
 

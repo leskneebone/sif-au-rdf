@@ -20,6 +20,7 @@ version = "3.6.4"
 ns = Namespace(base + "terms/")
 root = base + "release/" + version + "/"
 spec = "https://files.a4l.org/Implementation/AU/"
+Path("extracted").mkdir(exist_ok=True)
 audit = {}
 lines = {}
 
@@ -263,7 +264,7 @@ for slug, rows in data[version].items():
             )
         if slug == "ac-strand" and code in ("ReligousStudies", "Other"):
             g.add((concept, ns.sifAddition, Literal(True)))
-    out = Path("generated", slug + ".ttl")
+    out = Path("extracted", slug + ".ttl")
     g.serialize(out, format="turtle")
     check = Graph().parse(out)
     require(set(check) == set(g), "Turtle round-trip mismatch")

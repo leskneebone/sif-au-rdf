@@ -45,24 +45,24 @@
     rdfs:seeAlso <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
     skos:definition "Learning areas and subjects used to describe a teaching group in SIF-AU, including two categories for content outside the referenced curriculum framework."@en ;
     skos:historyNote "OpenAI Codex proposed English definitions for this experimental RDF edition. Pending human review. Original SIF-AU authorship and publication are unchanged."@en ;
-    sifx:definitionReview <https://example.org/sif-au-rdf/review/20261227T104739108146Z/run> ;
+    sifx:definitionReview <https://example.org/sif-au-rdf/review/20261227T105659872124Z/run> ;
     sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
     schema:contributor <http://www.wikidata.org/entity/Q138940795> .
 
-<https://example.org/sif-au-rdf/review/20261227T104739108146Z/association> a prov:Association ;
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/association> a prov:Association ;
     prov:agent <http://www.wikidata.org/entity/Q138940795> ;
     prov:hadPlan <https://linked.data.gov.au/def/vocpub/skill/definition> ;
-    prov:hadRole <https://example.org/sif-au-rdf/review/20261227T104739108146Z/authorRole> .
+    prov:hadRole <https://example.org/sif-au-rdf/review/20261227T105659872124Z/authorRole> .
 
-<https://example.org/sif-au-rdf/review/20261227T104739108146Z/authorRole> a prov:Role ;
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/authorRole> a prov:Role ;
     rdfs:label "Definition proposal author and evidence reviewer"@en .
 
-<https://example.org/sif-au-rdf/review/20261227T104739108146Z/run> a prov:Activity ;
+<https://example.org/sif-au-rdf/review/20261227T105659872124Z/run> a prov:Activity ;
     dcterms:description "Codex-assisted English definition proposals for the SIF-AU 3.6.4 pilot. Times record the local build. No editorial acceptance or publication."@en ;
     dcterms:references <http://vocabulary.esa.edu.au/framework/>,
         <http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument> ;
-    prov:qualifiedAssociation <https://example.org/sif-au-rdf/review/20261227T104739108146Z/association> ;
-    prov:startedAtTime "2026-12-27T10:47:39.108146+00:00"^^xsd:dateTime ;
+    prov:qualifiedAssociation <https://example.org/sif-au-rdf/review/20261227T105659872124Z/association> ;
+    prov:startedAtTime "2026-12-27T10:56:59.872124+00:00"^^xsd:dateTime ;
     prov:used <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md>,
         <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
     prov:wasAssociatedWith <http://www.wikidata.org/entity/Q138940795> ;

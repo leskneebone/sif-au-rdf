@@ -406,7 +406,7 @@ def missing(report):
 summary = {}
 review = []
 for slug in cfg["schemes"]:
-    raw = Path("generated", slug + ".ttl")
+    raw = Path("extracted", slug + ".ttl")
     src = used(raw)
     report = Path("reports", slug + ".vocpub.ttl")
     old = used(report)
@@ -556,13 +556,18 @@ for slug in cfg["schemes"]:
             }
         )
     result = g + add
-    for folder, graph in [("additions", add), ("drafts", result)]:
-        dest = out / folder / (slug + ".ttl")
+    for folder, graph in [(out / "additions", add), (Path("vocabs"), result)]:
+        folder.mkdir(exist_ok=True, parents=True)
+        dest = folder / (slug + ".ttl")
         graph.serialize(dest, format="turtle")
         if set(Graph().parse(dest)) != set(graph):
             raise ValueError(dest)
-        if folder == "drafts":
+        if graph is result:
             emit(draft, x_sha256=digest(dest), d_identifier=str(dest))
+            # GitHub raw file links need real Turtle at the former public paths.
+            mirror = Path("generated") / dest.name
+            mirror.parent.mkdir(exist_ok=True)
+            mirror.write_bytes(dest.read_bytes())
     stats = summary[slug] = {
         "concepts": len(nodes),
         "decisions": counts,

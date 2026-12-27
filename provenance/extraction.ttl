@@ -39,7 +39,7 @@
 
 <https://example.org/sif-au-rdf/config/pilot.json> sifx:sha256 "a0681bc97917d66ef5d11bb07fa1f6397e76a5937b030e99660ff92c9a341aa8" .
 
-<https://example.org/sif-au-rdf/scripts/extract.py> sifx:sha256 "42c72df063eb972ca6a42587aadd63e95eb7cbc849e5f45572b7faa6eda996fc" .
+<https://example.org/sif-au-rdf/scripts/extract.py> sifx:sha256 "daa462b0c6266b6bfa1322547d96080c7cac6744cbde0d736928b4046096a677" .
 
 <https://files.a4l.org/Implementation/AU/3.6.4/XSD/DataModelNoIncludesAnnotated/SIF_Message.xsd> a prov:Entity ;
     dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> ;

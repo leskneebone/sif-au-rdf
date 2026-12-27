@@ -6,11 +6,11 @@
 
 | Review draft | Concepts | Synthesis | Adaptation | Tentative | Withheld | VocPub 5.9 violations before → after |
 |---|---:|---:|---:|---:|---:|---:|
-| [Accompaniment](drafts/accompaniment.ttl) | 3 | 2 | 0 | 1 | 0 | 15 → 11 |
-| [ACStrand](drafts/ac-strand.ttl) | 17 | 8 | 0 | 9 | 0 | 59 → 41 |
-| [ASCL](drafts/ascl.ttl) | 1,061 | 387 | 267 | 401 | 6 | 3,189 → 2,133 |
+| [Accompaniment](../vocabs/accompaniment.ttl) | 3 | 2 | 0 | 1 | 0 | 15 → 11 |
+| [ACStrand](../vocabs/ac-strand.ttl) | 17 | 8 | 0 | 9 | 0 | 59 → 41 |
+| [ASCL](../vocabs/ascl.ttl) | 1,061 | 387 | 267 | 401 | 6 | 3,189 → 2,133 |
 
-There are 1,075 English concept proposals, including 411 tentative formulations. Three additional scheme summaries address 2.1.04 separately from the skill’s concept scope. The drafts include tentative wording for review. The original [extraction](../generated/) remains unchanged. [Addition graphs](additions/) can be inspected independently. No source notation, label, membership or hierarchy changed.
+There are 1,075 English concept proposals, including 411 tentative formulations. Three additional scheme summaries address 2.1.04 separately from the skill’s concept scope. The drafts include tentative wording for review. The original [extraction](../extracted/) remains unchanged. [Addition graphs](additions/) can be inspected independently. No source notation, label, membership or hierarchy changed.
 
 ### Decisions needing attention
 
@@ -36,7 +36,8 @@ From sif-au-rdf with the project environment activated, install requirements.txt
 python scripts/check_skill.py
 python scripts/definitions.py
 python scripts/review.py
-riot --validate editorial/provenance.ttl editorial/drafts/*.ttl editorial/additions/*.ttl editorial/validation/*.ttl
+python scripts/check_vocabs.py
+riot --validate editorial/provenance.ttl vocabs/*.ttl editorial/additions/*.ttl editorial/validation/*.ttl
 ```
 
 The [build script](../scripts/definitions.py) uses the original extraction, reports, [review wording](wording.json), captured workbook evidence and the local sources/definition cache. The cache contains the ACARA subject pages, specification and [validator](https://linked.data.gov.au/def/vocpub/validator) recorded with URLs and hashes in provenance. It is ignored by Git. Recreate it from those records for another installation. The optional [workbook reader](../scripts/ascl_evidence.py) refreshes the evidence extract from the two original files in Downloads. Review any hash changes before regeneration.

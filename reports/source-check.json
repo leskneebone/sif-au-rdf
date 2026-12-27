@@ -1,0 +1,126 @@
+{
+  "3.6.2": {
+    "commit": "83f575073bf7b0ec68d807c4bf47f3993ebf1c14",
+    "xml_sha256": "6e93ac5438218dc6868579db89217836aa24e20310708f3031cca50b40564212",
+    "xsd_sha256": "121d3214021f092e3cf1b726c36f025c2e9d33bede6697ea48a872a899f81d1e",
+    "schema": "https://files.a4l.org/Implementation/AU/3.6.2/XSD/DataModelNoIncludesAnnotated/SIF_Message.xsd",
+    "samples": {
+      "accompaniment": {
+        "rows": 3,
+        "missing_text": [],
+        "lengths": {
+          "1": 3
+        },
+        "ordered_xsd_match": true,
+        "intro_xml": "<Intro>Accompaniment - Introduced by CEM to indicate whether or not the student is accompanied to/from school.  Initial release in 3.4.8</Intro>"
+      },
+      "ac-strand": {
+        "rows": 17,
+        "missing_text": [
+          "ReligousStudies",
+          "Other"
+        ],
+        "lengths": {
+          "1": 15,
+          "15": 1,
+          "5": 1
+        },
+        "ordered_xsd_match": true,
+        "intro_xml": "<Intro>\n\t\t\t<p>Australian education vocabularies</p>\n\t\t\t<p>This vocabulary describes a curriculum framework organised into structural units.</p>\n\t\t\t<p>Source: http://vocabulary.esa.edu.au/framework/ </p>\n\t\t\t<p>Note: Religious Studies and Other have been added to enable interoperability where the subject matter is not covered in the Australian Curriculum.</p>\n\t\t</Intro>"
+      },
+      "ascl": {
+        "rows": 504,
+        "missing_text": [],
+        "lengths": {
+          "4": 504
+        },
+        "ordered_xsd_match": true,
+        "intro_xml": "<Intro>\n\t\t\t<p>ABS 1267.0 - Australian Standard Classification of Languages (ASCL), 2016</p>\n\t\t\t<p>Updated to correspond to ACARA Data Standards Manual, 2017</p>\n\t\t\t<p>Source Data: http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument</p>\n\t\t\t<p>This extract contains all 4 digit classifications and supplementary codes.</p>\n\t\t</Intro>"
+      }
+    },
+    "B": {
+      "group": "AUCodeSets",
+      "sets": 113,
+      "values": 3517,
+      "absent_text": 2,
+      "descriptions": 14
+    },
+    "C": {
+      "group": "ISO",
+      "sets": 1,
+      "values": 181,
+      "absent_text": 0,
+      "descriptions": 0
+    }
+  },
+  "3.6.4": {
+    "commit": "0435042dd352a769a10c3a252b02c4af40cec40e",
+    "xml_sha256": "e805a481378c0c293287d8c67087205fb39aa8c60900639cd6d3d245641223ca",
+    "xsd_sha256": "3f55c03d523080589bb6b7a15be224fafc9679e0c3f8d0ff2392e5348bfff6c8",
+    "schema": "https://files.a4l.org/Implementation/AU/3.6.4/XSD/DataModelNoIncludesAnnotated/SIF_Message.xsd",
+    "samples": {
+      "accompaniment": {
+        "rows": 3,
+        "missing_text": [],
+        "lengths": {
+          "1": 3
+        },
+        "ordered_xsd_match": true,
+        "intro_xml": "<Intro>Accompaniment - Introduced by CEM to indicate whether or not the student is accompanied to/from school.  Initial release in 3.4.8</Intro>",
+        "delta": {
+          "added": 0,
+          "removed": 0,
+          "changed_text": 0
+        }
+      },
+      "ac-strand": {
+        "rows": 17,
+        "missing_text": [
+          "ReligousStudies",
+          "Other"
+        ],
+        "lengths": {
+          "1": 15,
+          "15": 1,
+          "5": 1
+        },
+        "ordered_xsd_match": true,
+        "intro_xml": "<Intro>\n\t\t\t<p>Australian education vocabularies</p>\n\t\t\t<p>This vocabulary describes a curriculum framework organised into structural units.</p>\n\t\t\t<p>Source: http://vocabulary.esa.edu.au/framework/ </p>\n\t\t\t<p>Note: Religious Studies and Other have been added to enable interoperability where the subject matter is not covered in the Australian Curriculum.</p>\n\t\t</Intro>",
+        "delta": {
+          "added": 0,
+          "removed": 0,
+          "changed_text": 0
+        }
+      },
+      "ascl": {
+        "rows": 1061,
+        "missing_text": [],
+        "lengths": {
+          "4": 504,
+          "8": 557
+        },
+        "ordered_xsd_match": true,
+        "intro_xml": "<Intro>\n\t\t\t<p>ABS 1267.0 - Australian Standard Classification of Languages (ASCL), 2016</p>\n\t\t\t<p>Updated to correspond to ACARA Data Standards Manual, 2017</p>\n\t\t\t<p>Source Data: http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument</p>\n\t\t\t<p>This extract contains all 4 digit classifications and supplementary codes.</p>\n\t\t</Intro>",
+        "delta": {
+          "added": 557,
+          "removed": 0,
+          "changed_text": 0
+        }
+      }
+    },
+    "B": {
+      "group": "AUCodeSets",
+      "sets": 115,
+      "values": 4088,
+      "absent_text": 2,
+      "descriptions": 14
+    },
+    "C": {
+      "group": "ISO",
+      "sets": 1,
+      "values": 181,
+      "absent_text": 0,
+      "descriptions": 0
+    }
+  }
+}

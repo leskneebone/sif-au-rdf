@@ -1,0 +1,319 @@
+@prefix : <https://linked.data.gov.au/def/vocpub/validator/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-E> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-Other> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+            sh:resultMessage "Requirement 2.1.06 A vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for creator" ;
+            sh:resultPath [ sh:alternativePath ( schema:creator dcterms:creator ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :creator ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-Other> ;
+            sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
+            sh:resultPath skos:prefLabel ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :prefLabel ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-U> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-I> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-M> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-Other> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-H> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-D> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-P> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-H> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-L> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-S> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-A> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-L> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-C> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-I> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-G> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-P> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-A> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-ReligousStudies> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-C> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+            sh:resultMessage "Requirement 2.1.15 A vocabulary SHOULD indicate a online version-controlled source code repository storing the vocabulary and related content with the schema:codeRepository predicate and if it does, the object indicated MUST be an xsd:anyURI" ;
+            sh:resultPath schema:codeRepository ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :code-repository ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-T> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-E> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-ReligousStudies> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-ReligousStudies> ;
+            sh:resultMessage "Requirement 2.1.04, 2.2.01 or 2.3.01 Each vocabulary, Collection or Concept MUST have exactly one title and at least one definition indicated using the skos:prefLabel and the skos:definition predicates respectively that MUST give textual literal values. Only one definition per language is allowed" ;
+            sh:resultPath skos:prefLabel ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :prefLabel ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-G> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-B> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-B> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+            sh:resultMessage "Requirement 2.1.05 Created date MUST be indicated with schema:dateCreated or dcterms:created indicating an XSD date, dateTime, dateTimeStamp, gYearMonth or gYear literal value" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateCreated dcterms:created ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :created ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-W> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-W> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-D> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+            sh:resultMessage "Requirement 2.1.09 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
+            sh:resultPath [ sh:alternativePath ( skos:hasTopConcept [ sh:inversePath skos:topConceptOf ] ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :at-least-one-concept ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+            sh:resultMessage "Requirement 2.1.06 A vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for publisher" ;
+            sh:resultPath [ sh:alternativePath ( schema:publisher dcterms:publisher ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :publisher ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-S> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-T> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-U> ;
+            sh:resultMessage "Requirement 2.3.03 Each Concept in a vocabulary MUST indicate that it appears within that vocabulary's hierarchy of Concepts either directly by use of the skos:topConceptOf predicate indicating the vocabulary or indirectly by use of one or more skos:broader / skos:narrower predicates placing the Concept within a chain of other Concepts, the end of which is indicated as a top concept of the vocabulary" ;
+            sh:resultPath _:n873079170dac405daa5e63512b667bb7b60 ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :in-hierarchy ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/concept/ac-strand/c-M> ;
+            sh:resultMessage "Requirement 2.2.05 & 2.3.02 All Collections and Concepts SHOULD indicate the vocabulary that defines them with the rdfs:isDefinedBy predicate" ;
+            sh:resultPath rdfs:isDefinedBy ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :is-defined-by ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+            sh:resultMessage "Requirement 2.1.05 Created date MUST be indicated with schema:dateCreated or dcterms:created indicating an XSD date, dateTime, dateTimeStamp, gYearMonth or gYear literal value" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateModified dcterms:modified ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape :modified ] .
+
+_:N52b6847bd7444792adb8996c31c3690a sh:inversePath skos:hasTopConcept .
+
+_:N64bf1e04fcc9447ea07729f2ad2a17f4 rdf:first _:N52b6847bd7444792adb8996c31c3690a ;
+    rdf:rest () .
+
+_:N74c69e703fa24a00af3d9297d67fdcfe rdf:first [ sh:inversePath skos:narrower ] ;
+    rdf:rest ( [ sh:alternativePath ( skos:topConceptOf _:N52b6847bd7444792adb8996c31c3690a ) ] ) .
+
+_:Ndab68f6f40504364b19240851703597e rdf:first skos:broader ;
+    rdf:rest _:N74c69e703fa24a00af3d9297d67fdcfe .
+
+_:n873079170dac405daa5e63512b667bb7b60 sh:alternativePath _:Ndab68f6f40504364b19240851703597e .
+

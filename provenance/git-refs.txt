@@ -1,0 +1,43 @@
+https://github.com/nsip/specgen_input_au.git
+origin/3.4.10 47db16c99b0aa71565107f9ccc4c5d2ee2cebb9f 2022-12-09 Merge branch 'master' into 3.4.10
+origin/3.4.2-patched f86b4a5b1b19a61ed1a6c7090f7046ca9dea0f96 2020-03-25 bugfixes for 3.4.2
+origin/3.4.8_Draft_APIs 264d903b25730e2a15b81411b85853a5fd772fbd 2021-04-29 Added ParameterList
+origin/3.6.1 94254edc9b9059bf11fdf2a9d715f2d62b47b375 2023-11-15 spec 3.6.1
+origin/3.6.3 64030a3a831bb0406f020decf1acfdd8e16fe317 2024-09-26 update
+origin/3.6.4 0435042dd352a769a10c3a252b02c4af40cec40e 2025-12-02 release
+origin 6aafb2047d3990fba0d4292dce34780091fe0e56 2025-12-16 example name, SchoolInfo
+origin/dec2022 02d327946c163ce4dbdfc2f242c7b8f701967c0c 2023-03-27 update
+origin/master 6aafb2047d3990fba0d4292dce34780091fe0e56 2025-12-16 example name, SchoolInfo
+origin/nz-provider dbb3ce913b4324de66b0fe3ffc1777d62bb937a6 2018-05-02 isDraft global setting ensures correct SIF SPecification logo is included
+origin/split-common-types 25286ef49137e513397c1e5a1340f8fcffa8daa1 2018-02-27 Chopped CommonTypes and CodeSets up into domain based pieces - making things easier for AU and NZ codebases to share the pieces they need
+origin/validateExamples 32d2479680052369df86ff755c20d3853afd35ca 2018-02-23 Updated input schema to reflect structure of CommonTypes files
+3.4.4 7babfbd0fb21a45ad24a09e166b6c74ab9d8b0a1 2019-06-25 Merge pull request #26 from nsip/LMM-Documentation-Update
+3.4.6 4ec471c14d930cb6a9d1648d0d90946f90008543 2020-04-23 Merge pull request #28 from nsip/Post-3.4.5
+Initial 09d2182acbc8937b9d7713b50cf9bbbde8f88d70 2020-03-12 Corrected typos in Attendance image references.
+v1.4 d3473a68ca712f2d593fc3659920587893281d39 2016-06-09 SIF-AU v 1.4
+v3.4.3au 12d51a6f8095559e2c269c5683f25e27f15ee7ea 2018-04-05 Merge remote-tracking branch 'refs/remotes/origin/master' into LMM-3.4.3
+v3.4.5 732ea1167907cd523e344e78682b220b3564defb 2019-09-19 Merge pull request #27 from nsip/3.4.5-Initial-Draft
+v3.4.7 4096a48cf67361a9888525616a7b56fa38b79121 2020-08-17 Merge pull request #29 from nsip/Post-3.4.5
+v3.4.8 f525af9497e8a56e854cffc8e5420c5ac8ed119d 2021-03-23 Merge pull request #30 from nsip/3.4.8
+v3.4.9 1467e3ab5b4eafdb0b624a1f2e7bda9a9f222e3d 2021-12-21 Add files via upload
+v3.6.0 3a7ab7b81a676d7ef14943762ac796070c4bcebd 2023-04-03 Merge pull request #67 from nsip/dec2022
+v3.6.1 f76435efe9d75a9271aaae38bad623a9dc651933 2023-11-15 Merge pull request #69 from nsip/3.6.1
+160000 commit 39d0a846497703a9254a579406fb7046689b4d9d	sifxml2pescjson_source
+160000 commit 68cd5250ff5156e475c83a3049ecea46c3c69d61	specgen_input_common
+160000 commit 003def0a07364d4d8f56ceb8c25be71df53830c7	specgen_input_infra
+160000 commit 97ca6ee45abf1cb6e56ce7c445cc3e1017e2a83b	yaml2json
+https://github.com/nsip/sifxml2go.git
+origin/20201007 492b9a5aa2db25ce124e3bfadd4d35e200241549 2020-11-10 testing
+origin/20201110 4ed23817a943be5b8a77b51f360e616ce726424f 2020-11-11 deal with aliases of codesets
+origin/20201111 fa5a8fbe0b1523fe8c9487e136d88a75af997f2c 2020-11-23 Merge branch '20201111' of https://github.com/nsip/sifxml2go into 20201111
+origin/20201123 ee0ade61a318e73138eedf940490b45fde7d2aa1 2020-12-22 debug
+origin/3.4.8 e0550b1883aff708ac8e4956f826787f446a2d91 2021-11-16 update
+origin fc21d4b973ea902f223843eed733a2ea0544b478 2025-12-16 SIF-AU 3.6.4 update
+origin/Oct_Experimental bdd5e2da018d4b62025cbb64d660444569819e28 2020-11-07 Experiment in defaults and avoiding pointers
+origin/ag 3e7618b26135acc8ca8a58a06adcef8fa098576c 2021-03-14 AG Collections
+origin/bugfix/shadow-structs-annotations aafe5a4fae2bab5c0d4e1495c805360f17ca1747 2021-02-24 Remove annotations from shadow structs in included types
+origin/marshalstrings 1f981562819be51c0c5438a3ee0f66babe44ec56 2021-03-01 go.sum
+origin/master fc21d4b973ea902f223843eed733a2ea0544b478 2025-12-16 SIF-AU 3.6.4 update
+v0.0.1 108eea009ef8cee11a7b883a5dcb83e7b523cbae 2023-07-18 annul v3
+v0.1.0 d33effad0f89c74876051f8f3dc644e7551b0f61 2023-09-11 https://github.com/nsip/sifxml2go/issues/11
+v0.2.0 521536a464a5b708c72af7fc5564d48573bebff2 2023-11-28 update Nov 2023

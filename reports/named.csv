@@ -1,0 +1,117 @@
+appendix,group,id,fragment_line,values,repeated_codes,missing_text,descriptions,intro_for_search
+B,AUCodeSets,Travel Mode,2,9,0,0,0,Travel Mode - Introduced by CEM to indicate mode of travel of the student to/from school. Initial release in 3.4.8
+B,AUCodeSets,Accompaniment,17,3,0,0,0,Accompaniment - Introduced by CEM to indicate whether or not the student is accompanied to/from school. Initial release in 3.4.8
+B,AUCodeSets,Wellbeing Characteristic Sub Category,26,211,0,0,10,Wellbeing Characteristics - High Level. Initially provided by WA. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Characteristic Category,245,24,0,0,0,Wellbeing Characteristics - High Level. Initially provided by WA. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Australian Time Zone,275,14,0,0,0,Australian Time Zone Abbreviations - https://www.timeanddate.com/time/zones/au
+B,AUCodeSets,Event Category,297,19,0,0,0,Wellbeing Event Category - initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Event Sub Category,324,178,0,0,0,Wellbeing Event Sub Category - initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Characteristic Classification,510,5,0,0,0,Wellbeing Characteristic Classification - initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Personalised Plan,523,9,0,0,0,Personalised Plan categories - initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Event Time Period,540,8,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Event Category Class,556,4,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Event Location,568,9,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Alert Category,585,7,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Appeal Status,600,4,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Status,612,3,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Suspension Category,623,8,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Detention Category,639,7,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,Wellbeing Response Category,654,6,0,0,0,Initially provided from WA DET. This code set is in draft and changes are expected. Future changes may re-specify code values.
+B,AUCodeSets,NAP Response Correctness,668,4,0,0,0,
+B,AUCodeSets,NAP Jurisdiction,680,9,0,0,0,"The code that identifies the State and Territory level of Australian Government which exercises control over a particular institutional unit. This code set references AS4590 - Interchange of client information, 2017 - Australian Government Jurisdiction Code This Australian Standard can be purchased here: https://www.standards.org.au/standards-catalogue/sa-snz/communication/it-004/as--4590-dot-1-colon-2017 Source Standard ABS 1218.0"
+B,AUCodeSets,NAP Writing Genre,749,2,0,0,0,
+B,AUCodeSets,NAP Test Item Marking Type,766,3,0,0,0,
+B,AUCodeSets,NAP Test Item Type,787,19,0,0,0,
+B,AUCodeSets,NAP Test Type,814,2,0,0,0,
+B,AUCodeSets,NAP Test Domain,831,5,0,0,0,
+B,AUCodeSets,PNP Code,859,29,0,0,0,This codeset has been compiled for the Personal Needs and Preferences for students sitting NAPLAN. Source: ACARA
+B,AUCodeSets,NAP Participation Code,895,9,0,0,0,This codeset has been introduced to enumerate the status of a student participating in a NAPLAN event. Derived from valid values in the AD Assessment Delivery Platform.
+B,AUCodeSets,Attendance Code,939,79,0,0,0,
+B,AUCodeSets,Australian Standard Classification Of Cultural And Ethnic Groups (ASCCEG),1265,321,0,0,0,"1249.0 Australian Standard Classification of Cultural and Ethnic Groups, 2019 Source Data ABS: https://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1249.02019?OpenDocument"
+B,AUCodeSets,Activity Involvement Code,1594,303,0,0,0,"The codeset is derived from the coding of activities for 2009 ABS 4177.0 Participation in Sport and Physical Recreation, Australia, with added values for non-sporting cocurricular activities. The number of sports and physical recreation activities has increased in the latest version of the survey from 2013. https://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/4177.02013-14?OpenDocument Additional values in this set are from previous surveys and additional school values."
+B,AUCodeSets,Email Type,2817,7,0,0,0,
+B,AUCodeSets,School Level,2854,23,0,0,0,
+B,AUCodeSets,School Focus Code,2955,10,0,0,0,
+B,AUCodeSets,Address Type,3003,9,0,0,0,
+B,AUCodeSets,Address Role,3049,9,0,0,0,
+B,AUCodeSets,State Territory Code,3094,11,0,0,0,"This code set references AS4590 - Interchange of client information, 2017 - Australian State or Territory Code This Australian Standard can be purchased here: https://www.standards.org.au/standards-catalogue/sa-snz/communication/it-004/as--4590-dot-1-colon-2017 More details of useage: https://meteor.aihw.gov.au/content/index.phtml/itemId/430134"
+B,AUCodeSets,Standard Australian Classification Of Countries (SACC),3151,342,0,0,0,"1269.0 Standard Australian Classification of Countries (SACC), 2016 Source Data ABS: http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1269.02016?OpenDocument updated March 15, 2019"
+B,AUCodeSets,Telephone Number Type,3502,16,0,0,0,
+B,AUCodeSets,Session Type,3575,8,0,0,0,
+B,AUCodeSets,Operational Status,3616,6,0,0,0,
+B,AUCodeSets,Federal Electorate,3649,171,0,0,0,"Federal Electorates from the Australian Electoral Commission; https://www.aec.gov.au/profiles/index.htm, loaded using 2025 electorates from the coding description of Commonwealth Electoral Divisions, ABS https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/1270.0.55.003~July%202017~Main%20Features~Commonwealth%20Electoral%20Divisions%20(CEDs)~6 Note: as of SIF 3.4.5, the codeset is not stable, and reflects only current electorates; they are renumbered by state as electorates are added and withdrawn."
+B,AUCodeSets,School Sector Code,3827,2,0,0,0,Sourced from DEEWR
+B,AUCodeSets,Systemic Status,3844,2,0,0,0,Codes provided by DEEWR
+B,AUCodeSets,School System,3861,5,0,0,0,Codes provided by DEEWR
+B,AUCodeSets,Australian Standard Classification Of Religious Groups (ASCRG),3890,56,0,0,0,"1266.0 Australian Standard Classification of Religious Groups, 2024 Source Data ABS: http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1266.02016?OpenDocument Consistent with past releases of SIF, the standard uses only the Narrow groups (4-digit codes) of the standard."
+B,AUCodeSets,School Location,4126,64,0,0,0,This Code Set is union between the Australian Statistical Geography Standard (ASGS): https://www.abs.gov.au/statistics/statistical-geography/australian-statistical-geography-standard-asgs and ARIA Remoteness In previous versions the ARIA definition of Remoteness has been used for this validation. For the publication of ACARA's Australian Schools List (ASL) the ASGS validation is also supported.
+B,AUCodeSets,School Co-Ed Status,4232,3,0,0,0,"Sourced from DESE, (previously DEEWR)."
+B,AUCodeSets,Name Usage Type,4253,11,0,0,0,"This code set references AS4590 - Interchange of client information, 2017 - Name Usage Type Code This Australian Standard can be purchased here: https://www.standards.org.au/standards-catalogue/sa-snz/communication/it-004/as--4590-dot-1-colon-2017"
+B,AUCodeSets,Birthdate Verification,4306,13,0,0,0,
+B,AUCodeSets,Australian Citizenship Status,4367,7,0,0,0,
+B,AUCodeSets,English Proficiency,4404,6,0,0,0,"1289.0 - Standards for Statistics on Cultural and Language Diversity, 1999, https://www.abs.gov.au/Ausstats/abs@.nsf/mf/1289.0 Explanation of usage: https://www.ausstats.abs.gov.au/ausstats/subscriber.nsf/0/CA25687100069892CA256889000C9E88/$File/12890_1999.pdf Classification: The standard classification used to code, store and disseminate data collected by Proficiency in Spoken English is a flat classification, having only one level with four categories. These categories are the same as the question response categories (‘Very well’, ‘Well’, ‘Not well’, ‘Not at all’). Two supplementary codes are also provided in the classification for ‘Not stated’ and ‘Not applicable’ responses (see Coding Procedures), which makes the classification applicable to all persons. However, it should be noted that this is a coding convention and that, setting aside these special codes, the scope of the classification, along with the variable, is people who speak a language other than English. See Also: https://meteor.aihw.gov.au/content/index.phtml/itemId/695981"
+B,AUCodeSets,Australian Standard Classification Of Languages (ASCL),4442,1061,0,0,0,"ABS 1267.0 - Australian Standard Classification of Languages (ASCL), 2016 Updated to correspond to ACARA Data Standards Manual, 2017 Source Data: http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument This extract contains all 4 digit classifications and supplementary codes."
+B,AUCodeSets,Language Type,5522,7,0,0,0,
+B,AUCodeSets,Dwelling Arrangement,5559,19,0,0,0,
+B,AUCodeSets,Indigenous Status,5644,5,0,0,0,Reference: ACARA Data Standards Manual - Indigenous status https://www.acara.edu.au/reporting/data-standards-manual-student-background-characteristics
+B,AUCodeSets,Permanent Resident Status,5674,4,0,0,0,
+B,AUCodeSets,Visa Sub Class,5699,239,0,0,0,"From http://www.border.gov.au/ Australian Government - Department of Immigration and Border Protection: Updated from Source Data on 15 November, 2023 - Refer to: https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing. Supplemented by https://www.deinternational.nsw.edu.au/__data/assets/pdf_file/0012/16410/Visa-Subclasses-and-Enrolment-Conditions.pdf"
+B,AUCodeSets,Immunisation Certificate Status,5950,7,0,0,0,
+B,AUCodeSets,Progress Level,5986,3,0,0,0,
+B,AUCodeSets,Education Agency Type,6007,4,0,0,0,
+B,AUCodeSets,School Enrollment Type,6032,3,0,0,0,
+B,AUCodeSets,Relationship To Student,6053,21,0,0,0,
+B,AUCodeSets,Employment Type,6146,6,0,0,0,Reference: ACARA Data Standards Manual - Parental occupation group https://www.acara.edu.au/reporting/data-standards-manual-student-background-characteristics
+B,AUCodeSets,School Education Level Type,6180,5,0,0,0,Reference: ACARA Data Standards Manual - Parental school education https://www.acara.edu.au/reporting/data-standards-manual-student-background-characteristics
+B,AUCodeSets,Non-School Education,6212,5,0,0,0,Reference: ACARA Data Standards Manual - Parental non-school education https://www.acara.edu.au/reporting/data-standards-manual-student-background-characteristics
+B,AUCodeSets,Yes Or No Category,6244,4,0,0,0,
+B,AUCodeSets,Student/Family Program Type,6269,49,0,0,0,
+B,AUCodeSets,Source Code Type,6474,5,0,0,0,
+B,AUCodeSets,Program Funding Source Code,6503,6,0,0,0,
+B,AUCodeSets,Enrollment Time Frame,6536,3,0,0,0,
+B,AUCodeSets,Entry Type,6557,22,0,0,0,
+B,AUCodeSets,Day Value Code,6654,5,0,0,0,
+B,AUCodeSets,Exit/Withdrawal Status,6683,3,0,0,0,
+B,AUCodeSets,Exit/Withdrawal Type,6704,35,0,0,0,
+B,AUCodeSets,FTPT Status Code,6854,3,0,0,0,"Based on ABS: 1288.0 - Standards for Labour Force Statistics, 2018 https://www.abs.gov.au/ausstats/abs@.nsf/mf/1288.0 For more context for coding refer to: https://meteor.aihw.gov.au/content/index.phtml/itemId/691891"
+B,AUCodeSets,FFPOS Status Code,6876,3,0,0,0,Acceptable Values for Enrolled Full-fee Paying Overseas Student (FFPOS) Status. Source Data: NSSC Data Collection Manual 2012
+B,AUCodeSets,Public School Catchment Status,6898,3,0,0,0,
+B,AUCodeSets,Picture Source,6919,8,0,0,0,
+B,AUCodeSets,Calendar Event,6960,13,0,0,0,A code indicating the type of school day
+B,AUCodeSets,Electronic Id Type,7021,4,0,0,0,
+B,AUCodeSets,Sex Code,7044,5,0,0,1,Reference:ACARA Data Standards Manual - Technical Specs - Sex https://www.acara.edu.au/reporting/data-standards-manual-student-background-characteristics Vic DET - https://www.vic.gov.au/victorian-family-violence-data-collection-framework/data-collection-standards-lesbian-gay-bisexual
+B,AUCodeSets,Year Level Code,7075,27,0,0,1,
+B,AUCodeSets,Attendance Status,7193,4,0,0,0,
+B,AUCodeSets,Activity Type,7218,3,0,0,0,
+B,AUCodeSets,Marital Status AIHW,7239,6,0,0,0,"MaritalStatus - AIHW http://meteor.aihw.gov.au/content/index.phtml/itemId/291045 From Meteor - Australian Institute of Health and Welfare Source Reference: 1286.0 - Family, Household and Income Unit Variables, 2014 https://www.abs.gov.au/ausstats/abs@.nsf/Lookup/by%20Subject/1286.0~2014~Main%20Features~Classification%20and%20Coding~46"
+B,AUCodeSets,0792 Identification Procedure,7275,7,0,0,0,
+B,AUCodeSets,0211 Program Availability,7309,9,0,0,0,
+B,AUCodeSets,Staff Activity,7351,189,0,0,0,Describes the Activity of a Staff Member in a StaffAssignment Proposed by SIF AU for 1.1
+B,AUCodeSets,Assessment Type,8117,20,0,0,0,
+B,AUCodeSets,LearningStandardItem Relationship Types,8206,4,0,0,0,
+B,AUCodeSets,ACStrand,8231,17,0,2,0,Australian education vocabularies This vocabulary describes a curriculum framework organised into structural units. Source: http://vocabulary.esa.edu.au/framework/ Note: Religious Studies and Other have been added to enable interoperability where the subject matter is not covered in the Australian Curriculum.
+B,AUCodeSets,Assessment Reporting Method,8306,22,0,0,0,
+B,AUCodeSets,Resource Usage Content Type,8403,2,0,0,0,Set of the types of resource to be tracked by the ResourceUsage Object
+B,AUCodeSets,Staff Status,8420,6,0,0,0,Set of possible values of Staff Status with employing organisation.
+B,AUCodeSets,Teacher Cover Credit,8452,4,0,0,0,Source: SIF-AU (Scheduled Activity)
+B,AUCodeSets,Teacher Cover Supervision,8477,3,0,0,0,Source: SIF-AU (Scheduled Activity)
+B,AUCodeSets,Scheduled Activity Type,8498,11,0,0,0,Source: SIF-AU (Scheduled Activity)
+B,AUCodeSets,Equipment Type,8551,7,0,0,0,Source: SIF-AU (EquipmentInfo)
+B,AUCodeSets,Medium Of Instruction,8588,8,0,0,0,Source: US 2.6 0209 Medium Of Instruction
+B,AUCodeSets,Receiving Location Of Instruction,8629,10,0,0,0,Source: US 2.6 0171 Receiving Location Of Instruction/Service
+B,AUCodeSets,Permission Category Code,8678,9,0,0,0,A set of permissions available for media usage
+B,AUCodeSets,Group Category Code,8722,5,0,0,0,A set of possible school groupings
+B,AUCodeSets,AG Submission Status,8750,11,0,0,0,Status Codes associated with an AG Collection Submission. Source: Australian Government - Schools Hub
+B,AUCodeSets,Education Level,8802,3,0,0,0,"Education Level - Primary, Secondary or Combined, Associated with AG Student Collections"
+B,AUCodeSets,Pre Primary Hours,8822,4,0,0,0,Pre-Primary Education Hours
+B,AUCodeSets,Boarding,8846,2,0,0,0,Student Boarding Status
+B,AUCodeSets,AG Context Question,8863,2,0,0,2,AG Collection Contextual Question Codes
+B,AUCodeSets,AG Collection,8881,4,0,0,0,Which AG Collection do these Rounds refer to?
+B,AUCodeSets,Contact Method,8905,5,0,0,0,Preferred method of contact
+B,AUCodeSets,Visa Study Entitlement,8933,3,0,0,0,Visa-Holder study entitlement. Source: VEVO
+B,AUCodeSets,NCCD Adjustment,8953,5,0,0,0,NCCD Level of adjustment. Source: https://www.nccd.edu.au/tools/nccd-quick-guide-0
+B,AUCodeSets,NCCD Disability,8982,5,0,0,0,NCCD Category of disability. Source: https://www.nccd.edu.au/tools/nccd-quick-guide-0
+B,AUCodeSets,Time Table Change Type,9011,6,0,0,0,Rationale for updating a timetable (e.g. via ScheduledActivity)
+B,AUCodeSets,Grade Progress Level,9044,3,0,0,0,Reporting of grade as Below Level/At Level/Above Level
+B,AUCodeSets,Early Childhood Provider Type,9065,8,0,0,0,"Type of provider management responsible for a childcare service, taken from ACECQA"
+C,ISO,4217 Currency Names And Code Elements,6,181,0,0,0,

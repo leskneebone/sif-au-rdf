@@ -1,0 +1,54 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sifx: <https://example.org/sif-au-rdf/terms/> .
+
+<https://example.org/sif-au-rdf/release/3.6.4/extract> a prov:Activity ;
+    dcterms:title "Unofficial experimental SpecGen XML to SKOS extraction and DataModel comparison"@en ;
+    prov:used <https://example.org/sif-au-rdf/config/pilot.json>,
+        <https://example.org/sif-au-rdf/scripts/extract.py>,
+        <https://files.a4l.org/Implementation/AU/3.6.4/XSD/DataModelNoIncludesAnnotated/SIF_Message.xsd>,
+        <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/02_Introduction/custom/ChangeLog-Datamodel.xml#L57>,
+        <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> .
+
+<https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> dcterms:provenance "Education Services Australia, Australian Education Vocabularies framework, extended in SIF. Source edition unspecified."@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    sifx:introXML """<Intro>
+			<p>Australian education vocabularies</p>
+			<p>This vocabulary describes a curriculum framework organised into structural units.</p>
+			<p>Source: http://vocabulary.esa.edu.au/framework/ </p>
+			<p>Note: Religious Studies and Other have been added to enable interoperability where the subject matter is not covered in the Australian Curriculum.</p>
+		</Intro>""" ;
+    sifx:xsdType "AUCodeSetsACStrandType" .
+
+<https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    sifx:introXML "<Intro>Accompaniment - Introduced by CEM to indicate whether or not the student is accompanied to/from school.  Initial release in 3.4.8</Intro>" ;
+    sifx:xsdType "AUCodeSetsAccompanimentType" .
+
+<https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> dcterms:provenance "Australian Bureau of Statistics, ASCL 2016 and 2025 as reported by SIF-AU. Edition groups follow the change log and release comparison. No direct ABS equivalence verified."@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    sifx:introXML """<Intro>
+			<p>ABS 1267.0 - Australian Standard Classification of Languages (ASCL), 2016</p>
+			<p>Updated to correspond to ACARA Data Standards Manual, 2017</p>
+			<p>Source Data: http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument</p>
+			<p>This extract contains all 4 digit classifications and supplementary codes.</p>
+		</Intro>""" ;
+    sifx:xsdType "AUCodeSetsAustralianStandardClassificationOfLanguagesASCLType" .
+
+<https://files.a4l.org/Implementation/AU/3.6.4/> dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:rights "Access 4 Learning Community / SIF Association. Human-readable specification CC BY-SA 4.0. Machine-readable specification artefacts Apache 2.0."@en .
+
+<https://example.org/sif-au-rdf/config/pilot.json> sifx:sha256 "a0681bc97917d66ef5d11bb07fa1f6397e76a5937b030e99660ff92c9a341aa8" .
+
+<https://example.org/sif-au-rdf/scripts/extract.py> sifx:sha256 "42c72df063eb972ca6a42587aadd63e95eb7cbc849e5f45572b7faa6eda996fc" .
+
+<https://files.a4l.org/Implementation/AU/3.6.4/XSD/DataModelNoIncludesAnnotated/SIF_Message.xsd> a prov:Entity ;
+    dcterms:license <https://www.apache.org/licenses/LICENSE-2.0> ;
+    sifx:sha256 "3f55c03d523080589bb6b7a15be224fafc9679e0c3f8d0ff2392e5348bfff6c8" .
+
+<https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/02_Introduction/custom/ChangeLog-Datamodel.xml#L57> a prov:Entity .
+
+<https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> a prov:Entity ;
+    dcterms:identifier "0435042dd352a769a10c3a252b02c4af40cec40e" ;
+    dcterms:rights "NSIP SpecGen input. No standalone repository licence located. See SIF-AU section 1.4 and third-party terms."@en ;
+    sifx:sha256 "e805a481378c0c293287d8c67087205fb39aa8c60900639cd6d3d245641223ca" .
+

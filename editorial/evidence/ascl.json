@@ -1,0 +1,12478 @@
+[
+ {
+  "title": "1267.0 Australian Standard Classification of Languages (2025)",
+  "filename": "2025 ASCL structure 1.0.xlsx",
+  "sha256": "e61d84e0f8ef104d010e270f4ff10e33c352369f2a746144b7294e2e1eafc4d3",
+  "copyright": "Commonwealth of Australia",
+  "records": {
+   "11111111": [
+    [
+     "Table 1.4",
+     6,
+     "Adnyamathanha",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111112": [
+    [
+     "Table 1.4",
+     7,
+     "Barngarla",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111113": [
+    [
+     "Table 1.4",
+     8,
+     "Kaurna",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111114": [
+    [
+     "Table 1.4",
+     9,
+     "Narungga",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111115": [
+    [
+     "Table 1.4",
+     10,
+     "Nukunu",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111211": [
+    [
+     "Table 1.4",
+     11,
+     "Antikarinya",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111212": [
+    [
+     "Table 1.4",
+     12,
+     "Kokatha",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111213": [
+    [
+     "Table 1.4",
+     13,
+     "Kukatja",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111214": [
+    [
+     "Table 1.4",
+     14,
+     "Luritja",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111215": [
+    [
+     "Table 1.4",
+     15,
+     "Manyjilyjarra",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111216": [
+    [
+     "Table 1.4",
+     16,
+     "Martu Wangka",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111217": [
+    [
+     "Table 1.4",
+     17,
+     "Ngaanyatjarra",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111218": [
+    [
+     "Table 1.4",
+     18,
+     "Pintupi",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111221": [
+    [
+     "Table 1.4",
+     19,
+     "Pitjantjatjara",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111222": [
+    [
+     "Table 1.4",
+     20,
+     "Tjupan",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111223": [
+    [
+     "Table 1.4",
+     21,
+     "Wangkajunga",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111224": [
+    [
+     "Table 1.4",
+     22,
+     "Wangkatha",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111225": [
+    [
+     "Table 1.4",
+     23,
+     "Warnman",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111226": [
+    [
+     "Table 1.4",
+     24,
+     "Yankunytjatjara",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111227": [
+    [
+     "Table 1.4",
+     25,
+     "Yulparija",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111299": [
+    [
+     "Table 1.4",
+     26,
+     "South West Languages, Western Desert, nec",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111311": [
+    [
+     "Table 1.4",
+     27,
+     "Banyjima",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111312": [
+    [
+     "Table 1.4",
+     28,
+     "Kariyarra",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111313": [
+    [
+     "Table 1.4",
+     29,
+     "Ngarla",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111314": [
+    [
+     "Table 1.4",
+     30,
+     "Ngarluma",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111315": [
+    [
+     "Table 1.4",
+     31,
+     "Nyamal",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111316": [
+    [
+     "Table 1.4",
+     32,
+     "Palyku",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111317": [
+    [
+     "Table 1.4",
+     33,
+     "Yindjibarndi",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111318": [
+    [
+     "Table 1.4",
+     34,
+     "Yinhawangka",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111411": [
+    [
+     "Table 1.4",
+     35,
+     "Mangala",
+     [
+      111114,
+      "South West Languages, Marngu",
+      35
+     ]
+    ]
+   ],
+   "11111412": [
+    [
+     "Table 1.4",
+     36,
+     "Karajarri",
+     [
+      111114,
+      "South West Languages, Marngu",
+      35
+     ]
+    ]
+   ],
+   "11111413": [
+    [
+     "Table 1.4",
+     37,
+     "Nyangumarta",
+     [
+      111114,
+      "South West Languages, Marngu",
+      35
+     ]
+    ]
+   ],
+   "11111511": [
+    [
+     "Table 1.4",
+     38,
+     "Gurindji",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111512": [
+    [
+     "Table 1.4",
+     39,
+     "Jaru",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111513": [
+    [
+     "Table 1.4",
+     40,
+     "Mudburra",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111514": [
+    [
+     "Table 1.4",
+     41,
+     "Ngarinyman",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111515": [
+    [
+     "Table 1.4",
+     42,
+     "Walmajarri",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111516": [
+    [
+     "Table 1.4",
+     43,
+     "Warlmanpa",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111517": [
+    [
+     "Table 1.4",
+     44,
+     "Warlpiri",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111599": [
+    [
+     "Table 1.4",
+     45,
+     "South West Languages, Northern Desert Fringe, nec",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111611": [
+    [
+     "Table 1.4",
+     46,
+     "Mirniny",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111612": [
+    [
+     "Table 1.4",
+     47,
+     "Noongar",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111613": [
+    [
+     "Table 1.4",
+     48,
+     "Thalandji",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111699": [
+    [
+     "Table 1.4",
+     49,
+     "Other South West Languages, nec\n",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111711": [
+    [
+     "Table 1.4",
+     50,
+     "Badimaya",
+     [
+      111117,
+      "Wadjari Languages",
+      50
+     ]
+    ]
+   ],
+   "11111712": [
+    [
+     "Table 1.4",
+     51,
+     "Wajarri",
+     [
+      111117,
+      "Wadjari Languages",
+      50
+     ]
+    ]
+   ],
+   "11111811": [
+    [
+     "Table 1.4",
+     52,
+     "Alyawarr",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111812": [
+    [
+     "Table 1.4",
+     53,
+     "Anmatyerr",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111813": [
+    [
+     "Table 1.4",
+     54,
+     "Arrernte",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111814": [
+    [
+     "Table 1.4",
+     55,
+     "Kaytetye",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111815": [
+    [
+     "Table 1.4",
+     56,
+     "Western Arrarnta",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11112111": [
+    [
+     "Table 1.4",
+     57,
+     "Dhay'yi",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112112": [
+    [
+     "Table 1.4",
+     58,
+     "Dhuwal",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112113": [
+    [
+     "Table 1.4",
+     59,
+     "Dhuwaya",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112114": [
+    [
+     "Table 1.4",
+     60,
+     "Djambarrpuyngu",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112115": [
+    [
+     "Table 1.4",
+     61,
+     "Djinang",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112116": [
+    [
+     "Table 1.4",
+     62,
+     "Djinba",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112117": [
+    [
+     "Table 1.4",
+     63,
+     "Golpa",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112118": [
+    [
+     "Table 1.4",
+     64,
+     "Gumatj",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112121": [
+    [
+     "Table 1.4",
+     65,
+     "Gupapuyngu",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112122": [
+    [
+     "Table 1.4",
+     66,
+     "Ritharrngu",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112123": [
+    [
+     "Table 1.4",
+     67,
+     "Yan-nhangu ",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112124": [
+    [
+     "Table 1.4",
+     68,
+     "Yolngu Matha\n",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112199": [
+    [
+     "Table 1.4",
+     69,
+     "Yolngu Languages, nec\n",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112211": [
+    [
+     "Table 1.4",
+     70,
+     "Kayardild",
+     [
+      111122,
+      "Tangic Languages",
+      70
+     ]
+    ]
+   ],
+   "11112212": [
+    [
+     "Table 1.4",
+     71,
+     "Lardil",
+     [
+      111122,
+      "Tangic Languages",
+      70
+     ]
+    ]
+   ],
+   "11112213": [
+    [
+     "Table 1.4",
+     72,
+     "Ganggalidda",
+     [
+      111122,
+      "Tangic Languages",
+      70
+     ]
+    ]
+   ],
+   "11112311": [
+    [
+     "Table 1.4",
+     73,
+     "Bandjalung",
+     [
+      111123,
+      "Bandjalangic Languages",
+      73
+     ]
+    ]
+   ],
+   "11112312": [
+    [
+     "Table 1.4",
+     74,
+     "Yugambeh",
+     [
+      111123,
+      "Bandjalangic Languages",
+      73
+     ]
+    ]
+   ],
+   "11112411": [
+    [
+     "Table 1.4",
+     75,
+     "Koko-Bera",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112412": [
+    [
+     "Table 1.4",
+     76,
+     "Kugu Nganhcara ",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112413": [
+    [
+     "Table 1.4",
+     77,
+     "Kuuk Thayorre",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112414": [
+    [
+     "Table 1.4",
+     78,
+     "Kuuku-Ya'u",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112415": [
+    [
+     "Table 1.4",
+     79,
+     "Morrobalama",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112416": [
+    [
+     "Table 1.4",
+     80,
+     "Wik Mungkan",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112417": [
+    [
+     "Table 1.4",
+     81,
+     "Wik Ngathan",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112418": [
+    [
+     "Table 1.4",
+     82,
+     "Yir Yoront",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112499": [
+    [
+     "Table 1.4",
+     83,
+     "Paman Languages, nec",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112511": [
+    [
+     "Table 1.4",
+     84,
+     "Guugu Yimidhirr",
+     [
+      111125,
+      "Yalandyic Languages",
+      84
+     ]
+    ]
+   ],
+   "11112512": [
+    [
+     "Table 1.4",
+     85,
+     "Kuku Yalanji",
+     [
+      111125,
+      "Yalandyic Languages",
+      84
+     ]
+    ]
+   ],
+   "11112611": [
+    [
+     "Table 1.4",
+     86,
+     "Djabugay",
+     [
+      111126,
+      "Yidinyic Languages",
+      86
+     ]
+    ]
+   ],
+   "11112612": [
+    [
+     "Table 1.4",
+     87,
+     "Yidiny",
+     [
+      111126,
+      "Yidinyic Languages",
+      86
+     ]
+    ]
+   ],
+   "11112711": [
+    [
+     "Table 1.4",
+     88,
+     "Dyirbal",
+     [
+      111127,
+      "Dyirbalic Languages",
+      88
+     ]
+    ]
+   ],
+   "11112712": [
+    [
+     "Table 1.4",
+     89,
+     "Warrgamay",
+     [
+      111127,
+      "Dyirbalic Languages",
+      88
+     ]
+    ]
+   ],
+   "11112811": [
+    [
+     "Table 1.4",
+     90,
+     "Biri",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112812": [
+    [
+     "Table 1.4",
+     91,
+     "Gudjal",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112813": [
+    [
+     "Table 1.4",
+     92,
+     "Gunggari",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112814": [
+    [
+     "Table 1.4",
+     93,
+     "Mandandanji",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112815": [
+    [
+     "Table 1.4",
+     94,
+     "Yirendali",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112899": [
+    [
+     "Table 1.4",
+     95,
+     "Maric Languages, nec",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11113111": [
+    [
+     "Table 1.4",
+     96,
+     "Butchulla",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113112": [
+    [
+     "Table 1.4",
+     97,
+     "Kabi Kabi",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113113": [
+    [
+     "Table 1.4",
+     98,
+     "Wakka Wakka",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113199": [
+    [
+     "Table 1.4",
+     99,
+     "Waka-Kabic Languages, nec",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113211": [
+    [
+     "Table 1.4",
+     100,
+     "Arabana",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113212": [
+    [
+     "Table 1.4",
+     101,
+     "Bidjara",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113213": [
+    [
+     "Table 1.4",
+     102,
+     "Dieri",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113214": [
+    [
+     "Table 1.4",
+     103,
+     "Karuwali",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113215": [
+    [
+     "Table 1.4",
+     104,
+     "Kullilli",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113216": [
+    [
+     "Table 1.4",
+     105,
+     "Wangkangurru",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113299": [
+    [
+     "Table 1.4",
+     106,
+     "Karnic Languages, nec",
+     [
+      111132,
+      "Karnic Languages",
+      100
+     ]
+    ]
+   ],
+   "11113311": [
+    [
+     "Table 1.4",
+     107,
+     "Jandai",
+     [
+      111133,
+      "Durubulic Languages",
+      107
+     ]
+    ]
+   ],
+   "11113312": [
+    [
+     "Table 1.4",
+     108,
+     "Yuggera",
+     [
+      111133,
+      "Durubulic Languages",
+      107
+     ]
+    ]
+   ],
+   "11113399": [
+    [
+     "Table 1.4",
+     109,
+     "Durubulic Languages, nec",
+     [
+      111133,
+      "Durubulic Languages",
+      107
+     ]
+    ]
+   ],
+   "11113411": [
+    [
+     "Table 1.4",
+     110,
+     "Gumbaynggir",
+     [
+      111134,
+      "Gumbaynggaric Languages",
+      110
+     ]
+    ]
+   ],
+   "11113412": [
+    [
+     "Table 1.4",
+     111,
+     "Yaygirr",
+     [
+      111134,
+      "Gumbaynggaric Languages",
+      110
+     ]
+    ]
+   ],
+   "11113511": [
+    [
+     "Table 1.4",
+     112,
+     "Bigambul",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113512": [
+    [
+     "Table 1.4",
+     113,
+     "Gamilaraay",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113513": [
+    [
+     "Table 1.4",
+     114,
+     "Ngiyampaa",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113514": [
+    [
+     "Table 1.4",
+     115,
+     "Wiradjuri",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113611": [
+    [
+     "Table 1.4",
+     116,
+     "Anaiwan",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113612": [
+    [
+     "Table 1.4",
+     117,
+     "Awabakal",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113613": [
+    [
+     "Table 1.4",
+     118,
+     "Darkinyung",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113614": [
+    [
+     "Table 1.4",
+     119,
+     "Dhanggatti",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113615": [
+    [
+     "Table 1.4",
+     120,
+     "Dharawal",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113616": [
+    [
+     "Table 1.4",
+     121,
+     "Dharug",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113617": [
+    [
+     "Table 1.4",
+     122,
+     "Dhurga",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113618": [
+    [
+     "Table 1.4",
+     123,
+     "Gathang (Birrbay/Worimi)",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113621": [
+    [
+     "Table 1.4",
+     124,
+     "Gundungurra/Gandangara",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113622": [
+    [
+     "Table 1.4",
+     125,
+     "Ngunawal",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113699": [
+    [
+     "Table 1.4",
+     126,
+     "Yuin-Kuric Languages, nec",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113711": [
+    [
+     "Table 1.4",
+     127,
+     "Djab Wurrung",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113712": [
+    [
+     "Table 1.4",
+     128,
+     "Keerray-Woorroong",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113713": [
+    [
+     "Table 1.4",
+     129,
+     "Wemba Wemba",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113714": [
+    [
+     "Table 1.4",
+     130,
+     "Wergaia",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113715": [
+    [
+     "Table 1.4",
+     131,
+     "Woiwurrung",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113799": [
+    [
+     "Table 1.4",
+     132,
+     "Kulinic Languages, nec\n",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11119911": [
+    [
+     "Table 1.4",
+     133,
+     "Kalaw Lagaw Ya",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119912": [
+    [
+     "Table 1.4",
+     134,
+     "Kalkatungu/Kalkadoon",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119913": [
+    [
+     "Table 1.4",
+     135,
+     "Kurnai",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119914": [
+    [
+     "Table 1.4",
+     136,
+     "Mununjali",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119915": [
+    [
+     "Table 1.4",
+     137,
+     "Muruwari",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119916": [
+    [
+     "Table 1.4",
+     138,
+     "Ngarrindjeri",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119917": [
+    [
+     "Table 1.4",
+     139,
+     "Paakantyi",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119918": [
+    [
+     "Table 1.4",
+     140,
+     "Warumungu",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119921": [
+    [
+     "Table 1.4",
+     141,
+     "Yanyuwa",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119922": [
+    [
+     "Table 1.4",
+     142,
+     "Yorta Yorta",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119999": [
+    [
+     "Table 1.4",
+     143,
+     "Other Pama-Nyungan Languages, nec\n",
+     [
+      111199,
+      "Other Pama-Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11121111": [
+    [
+     "Table 1.4",
+     144,
+     "Bardi",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121112": [
+    [
+     "Table 1.4",
+     145,
+     "Jugun",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121113": [
+    [
+     "Table 1.4",
+     146,
+     "Nyikina",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121114": [
+    [
+     "Table 1.4",
+     147,
+     "Yawuru",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121199": [
+    [
+     "Table 1.4",
+     148,
+     "Nyulnyulan Languages, nec",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11131111": [
+    [
+     "Table 1.4",
+     149,
+     "Bunuba",
+     [
+      111311,
+      "Bunabic Languages",
+      149
+     ]
+    ]
+   ],
+   "11131112": [
+    [
+     "Table 1.4",
+     150,
+     "Gooniyandi",
+     [
+      111311,
+      "Bunabic Languages",
+      149
+     ]
+    ]
+   ],
+   "11141111": [
+    [
+     "Table 1.4",
+     151,
+     "Ngarinyin",
+     [
+      111411,
+      "Worrorran Languages",
+      151
+     ]
+    ]
+   ],
+   "11141112": [
+    [
+     "Table 1.4",
+     152,
+     "Worrorra",
+     [
+      111411,
+      "Worrorran Languages",
+      151
+     ]
+    ]
+   ],
+   "11141113": [
+    [
+     "Table 1.4",
+     153,
+     "Wunambal",
+     [
+      111411,
+      "Worrorran Languages",
+      151
+     ]
+    ]
+   ],
+   "11151111": [
+    [
+     "Table 1.4",
+     154,
+     "Gija",
+     [
+      111511,
+      "Djeragan Languages",
+      154
+     ]
+    ]
+   ],
+   "11151112": [
+    [
+     "Table 1.4",
+     155,
+     "Miriwoong",
+     [
+      111511,
+      "Djeragan Languages",
+      154
+     ]
+    ]
+   ],
+   "11161111": [
+    [
+     "Table 1.4",
+     156,
+     "Jaminjung",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161112": [
+    [
+     "Table 1.4",
+     157,
+     "Jingulu",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161113": [
+    [
+     "Table 1.4",
+     158,
+     "Ngaliwurru",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161114": [
+    [
+     "Table 1.4",
+     159,
+     "Nungali",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161115": [
+    [
+     "Table 1.4",
+     160,
+     "Wambayan",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11171111": [
+    [
+     "Table 1.4",
+     161,
+     "Mari Ngarr",
+     [
+      111711,
+      "Bringen-Wagaydy Languages",
+      161
+     ]
+    ]
+   ],
+   "11171112": [
+    [
+     "Table 1.4",
+     162,
+     "Marramaninyshi",
+     [
+      111711,
+      "Bringen-Wagaydy Languages",
+      161
+     ]
+    ]
+   ],
+   "11171113": [
+    [
+     "Table 1.4",
+     163,
+     "Marrithiyel",
+     [
+      111711,
+      "Bringen-Wagaydy Languages",
+      161
+     ]
+    ]
+   ],
+   "11171211": [
+    [
+     "Table 1.4",
+     164,
+     "Murrinh Patha",
+     [
+      111712,
+      "Murrinh-Patha Languages",
+      164
+     ]
+    ]
+   ],
+   "11171212": [
+    [
+     "Table 1.4",
+     165,
+     "Ngan'gi",
+     [
+      111712,
+      "Murrinh-Patha Languages",
+      164
+     ]
+    ]
+   ],
+   "11179911": [
+    [
+     "Table 1.4",
+     166,
+     "Malak Malak",
+     [
+      111799,
+      "Other Daly Languages",
+      166
+     ]
+    ]
+   ],
+   "11179999": [
+    [
+     "Table 1.4",
+     167,
+     "Other Daly Languages, nec",
+     [
+      111799,
+      "Other Daly Languages",
+      166
+     ]
+    ]
+   ],
+   "11181111": [
+    [
+     "Table 1.4",
+     168,
+     "Gundjeihmi",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181112": [
+    [
+     "Table 1.4",
+     169,
+     "Kune",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181113": [
+    [
+     "Table 1.4",
+     170,
+     "Kuninjku",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181114": [
+    [
+     "Table 1.4",
+     171,
+     "Kunwinjku",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181115": [
+    [
+     "Table 1.4",
+     172,
+     "Mayali",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181211": [
+    [
+     "Table 1.4",
+     173,
+     "Anindilyakwa",
+     [
+      111812,
+      "Enindhilyagwa Languages",
+      173
+     ]
+    ]
+   ],
+   "11181212": [
+    [
+     "Table 1.4",
+     174,
+     "Ngandi",
+     [
+      111812,
+      "Enindhilyagwa Languages",
+      173
+     ]
+    ]
+   ],
+   "11181213": [
+    [
+     "Table 1.4",
+     175,
+     "Wubuy",
+     [
+      111812,
+      "Enindhilyagwa Languages",
+      173
+     ]
+    ]
+   ],
+   "11189911": [
+    [
+     "Table 1.4",
+     176,
+     "Dalabon",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189912": [
+    [
+     "Table 1.4",
+     177,
+     "Jawoyn",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189913": [
+    [
+     "Table 1.4",
+     178,
+     "Kunbarlang",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189914": [
+    [
+     "Table 1.4",
+     179,
+     "Ngalakgan",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189915": [
+    [
+     "Table 1.4",
+     180,
+     "Rembarrnga",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189999": [
+    [
+     "Table 1.4",
+     181,
+     "Other Gunwinyguan Languages, nec",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11211111": [
+    [
+     "Table 1.4",
+     182,
+     "Amurdak",
+     [
+      112111,
+      "Iwaidjan Languages",
+      182
+     ]
+    ]
+   ],
+   "11211112": [
+    [
+     "Table 1.4",
+     183,
+     "Iwaidja",
+     [
+      112111,
+      "Iwaidjan Languages",
+      182
+     ]
+    ]
+   ],
+   "11211113": [
+    [
+     "Table 1.4",
+     184,
+     "Maung",
+     [
+      112111,
+      "Iwaidjan Languages",
+      182
+     ]
+    ]
+   ],
+   "11221111": [
+    [
+     "Table 1.4",
+     185,
+     "Burarra",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11221112": [
+    [
+     "Table 1.4",
+     186,
+     "Gurr-goni",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11221113": [
+    [
+     "Table 1.4",
+     187,
+     "Nakkara",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11221114": [
+    [
+     "Table 1.4",
+     188,
+     "Ndjébbana (Gunavidji)",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11231111": [
+    [
+     "Table 1.4",
+     189,
+     "Garrwa",
+     [
+      112311,
+      "Garawan Languages ",
+      189
+     ]
+    ]
+   ],
+   "11231112": [
+    [
+     "Table 1.4",
+     190,
+     "Waanyi",
+     [
+      112311,
+      "Garawan Languages ",
+      189
+     ]
+    ]
+   ],
+   "11811111": [
+    [
+     "Table 1.4",
+     191,
+     "Cape York Creole",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811112": [
+    [
+     "Table 1.4",
+     192,
+     "Gurindji Kriol",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811113": [
+    [
+     "Table 1.4",
+     193,
+     "Kriol",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811114": [
+    [
+     "Table 1.4",
+     194,
+     "Lockhart River Creole",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811115": [
+    [
+     "Table 1.4",
+     195,
+     "Ngukurr Kriol",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811116": [
+    [
+     "Table 1.4",
+     196,
+     "Yumplatok",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811117": [
+    [
+     "Table 1.4",
+     197,
+     "Yarrie Lingo",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811198": [
+    [
+     "Table 1.4",
+     198,
+     "Aboriginal English, so described",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811199": [
+    [
+     "Table 1.4",
+     199,
+     "New and Contact Languages, nec",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11999911": [
+    [
+     "Table 1.4",
+     200,
+     "Alawa",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999912": [
+    [
+     "Table 1.4",
+     201,
+     "Larrakia",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999913": [
+    [
+     "Table 1.4",
+     202,
+     "Mangarrayi",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999914": [
+    [
+     "Table 1.4",
+     203,
+     "Marra",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999915": [
+    [
+     "Table 1.4",
+     204,
+     "Meriam Mir",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999916": [
+    [
+     "Table 1.4",
+     205,
+     "palawa kani",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999917": [
+    [
+     "Table 1.4",
+     206,
+     "Tiwi",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999918": [
+    [
+     "Table 1.4",
+     207,
+     "Wagiman",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999921": [
+    [
+     "Table 1.4",
+     208,
+     "Wardaman",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999999": [
+    [
+     "Table 1.4",
+     209,
+     "Other Aboriginal and Torres Strait Islander Languages, nec",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "12111111": [
+    [
+     "Table 1.4",
+     210,
+     "Morisyen",
+     [
+      121111,
+      "French based Creoles",
+      210
+     ]
+    ]
+   ],
+   "12111112": [
+    [
+     "Table 1.4",
+     211,
+     "Seychelles Creole",
+     [
+      121111,
+      "French based Creoles",
+      210
+     ]
+    ]
+   ],
+   "12111198": [
+    [
+     "Table 1.4",
+     212,
+     "French creole, so described",
+     [
+      121111,
+      "French based Creoles",
+      210
+     ]
+    ]
+   ],
+   "12111211": [
+    [
+     "Table 1.4",
+     213,
+     "Krio",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111212": [
+    [
+     "Table 1.4",
+     214,
+     "Bislama",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111213": [
+    [
+     "Table 1.4",
+     215,
+     "Norf'k-Pitcairn",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111214": [
+    [
+     "Table 1.4",
+     216,
+     "Pijin",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111215": [
+    [
+     "Table 1.4",
+     217,
+     "Tok Pisin (Neomelanesian)",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12119997": [
+    [
+     "Table 1.4",
+     218,
+     "Portuguese creole, so described",
+     [
+      121199,
+      "Other Creoles",
+      218
+     ]
+    ]
+   ],
+   "12119998": [
+    [
+     "Table 1.4",
+     219,
+     "Spanish creole, so described",
+     [
+      121199,
+      "Other Creoles",
+      218
+     ]
+    ]
+   ],
+   "12119999": [
+    [
+     "Table 1.4",
+     220,
+     "Other Creoles, nec",
+     [
+      121199,
+      "Other Creoles",
+      218
+     ]
+    ]
+   ],
+   "12121111": [
+    [
+     "Table 1.4",
+     221,
+     "Liberian (Liberian English)",
+     [
+      121211,
+      "Pidgin Languages",
+      221
+     ]
+    ]
+   ],
+   "12121198": [
+    [
+     "Table 1.4",
+     222,
+     "Pidgin, so described",
+     [
+      121211,
+      "Pidgin Languages",
+      221
+     ]
+    ]
+   ],
+   "12121199": [
+    [
+     "Table 1.4",
+     223,
+     "Pidgins, nec",
+     [
+      121211,
+      "Pidgin Languages",
+      221
+     ]
+    ]
+   ],
+   "13111111": [
+    [
+     "Table 1.4",
+     224,
+     "Gaelic (Scotland)",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13111112": [
+    [
+     "Table 1.4",
+     225,
+     "Irish",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13111113": [
+    [
+     "Table 1.4",
+     226,
+     "Welsh",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13111199": [
+    [
+     "Table 1.4",
+     227,
+     "Insular Languages, nec",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13121111": [
+    [
+     "Table 1.4",
+     228,
+     "Afrikaans",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121112": [
+    [
+     "Table 1.4",
+     229,
+     "Dutch",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121113": [
+    [
+     "Table 1.4",
+     230,
+     "English",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121114": [
+    [
+     "Table 1.4",
+     231,
+     "Frisian",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121115": [
+    [
+     "Table 1.4",
+     232,
+     "German",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121116": [
+    [
+     "Table 1.4",
+     233,
+     "Luxembourgish",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121117": [
+    [
+     "Table 1.4",
+     234,
+     "Yiddish",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121199": [
+    [
+     "Table 1.4",
+     235,
+     "West Germanic Languages, nec",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121211": [
+    [
+     "Table 1.4",
+     236,
+     "Danish",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121212": [
+    [
+     "Table 1.4",
+     237,
+     "Icelandic",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121213": [
+    [
+     "Table 1.4",
+     238,
+     "Norwegian",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121214": [
+    [
+     "Table 1.4",
+     239,
+     "Swedish",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121299": [
+    [
+     "Table 1.4",
+     240,
+     "North Germanic Languages, nec",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13131111": [
+    [
+     "Table 1.4",
+     241,
+     "Aromanian",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131112": [
+    [
+     "Table 1.4",
+     242,
+     "Catalan",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131113": [
+    [
+     "Table 1.4",
+     243,
+     "French",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131114": [
+    [
+     "Table 1.4",
+     244,
+     "Italian",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131115": [
+    [
+     "Table 1.4",
+     245,
+     "Portuguese",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131116": [
+    [
+     "Table 1.4",
+     246,
+     "Romanian",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131117": [
+    [
+     "Table 1.4",
+     247,
+     "Spanish",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13139911": [
+    [
+     "Table 1.4",
+     248,
+     "Latin",
+     [
+      131399,
+      "Other Italic Languages",
+      248
+     ]
+    ]
+   ],
+   "13139999": [
+    [
+     "Table 1.4",
+     249,
+     "Other Italic Languages, nec",
+     [
+      131399,
+      "Other Italic Languages",
+      248
+     ]
+    ]
+   ],
+   "13141111": [
+    [
+     "Table 1.4",
+     250,
+     "Greek",
+     [
+      131411,
+      "Greek Languages",
+      250
+     ]
+    ]
+   ],
+   "13141199": [
+    [
+     "Table 1.4",
+     251,
+     "Greek Languages, nec",
+     [
+      131411,
+      "Greek Languages",
+      250
+     ]
+    ]
+   ],
+   "13151111": [
+    [
+     "Table 1.4",
+     252,
+     "Latvian",
+     [
+      131511,
+      "Baltic Languages",
+      252
+     ]
+    ]
+   ],
+   "13151112": [
+    [
+     "Table 1.4",
+     253,
+     "Lithuanian",
+     [
+      131511,
+      "Baltic Languages",
+      252
+     ]
+    ]
+   ],
+   "13151211": [
+    [
+     "Table 1.4",
+     254,
+     "Belorussian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151212": [
+    [
+     "Table 1.4",
+     255,
+     "Bosnian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151213": [
+    [
+     "Table 1.4",
+     256,
+     "Bulgarian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151214": [
+    [
+     "Table 1.4",
+     257,
+     "Croatian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151215": [
+    [
+     "Table 1.4",
+     258,
+     "Czech",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151216": [
+    [
+     "Table 1.4",
+     259,
+     "Macedonian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151217": [
+    [
+     "Table 1.4",
+     260,
+     "Polish",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151218": [
+    [
+     "Table 1.4",
+     261,
+     "Russian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151221": [
+    [
+     "Table 1.4",
+     262,
+     "Serbian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151222": [
+    [
+     "Table 1.4",
+     263,
+     "Slovak",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151223": [
+    [
+     "Table 1.4",
+     264,
+     "Slovene",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151224": [
+    [
+     "Table 1.4",
+     265,
+     "Ukrainian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13159997": [
+    [
+     "Table 1.4",
+     266,
+     "Czechoslovakian, so described",
+     [
+      131599,
+      "Other Balto-Slavic Languages",
+      266
+     ]
+    ]
+   ],
+   "13159998": [
+    [
+     "Table 1.4",
+     267,
+     "Serbo-Croatian/Yugoslavian, so described",
+     [
+      131599,
+      "Other Balto-Slavic Languages",
+      266
+     ]
+    ]
+   ],
+   "13159999": [
+    [
+     "Table 1.4",
+     268,
+     "Other Balto-Slavic Languages, nec",
+     [
+      131599,
+      "Other Balto-Slavic Languages",
+      266
+     ]
+    ]
+   ],
+   "13161111": [
+    [
+     "Table 1.4",
+     269,
+     "Balochi",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161112": [
+    [
+     "Table 1.4",
+     270,
+     "Dari",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161113": [
+    [
+     "Table 1.4",
+     271,
+     "Hazaragi",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161114": [
+    [
+     "Table 1.4",
+     272,
+     "Northern Kurdish (Kurmanji)",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161115": [
+    [
+     "Table 1.4",
+     273,
+     "Pashto",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161116": [
+    [
+     "Table 1.4",
+     274,
+     "Persian (excluding Dari)",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161211": [
+    [
+     "Table 1.4",
+     275,
+     "Assamese",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161212": [
+    [
+     "Table 1.4",
+     276,
+     "Bengali",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161213": [
+    [
+     "Table 1.4",
+     277,
+     "Dhivehi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161214": [
+    [
+     "Table 1.4",
+     278,
+     "Fiji Hindi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161215": [
+    [
+     "Table 1.4",
+     279,
+     "Gujarati",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161216": [
+    [
+     "Table 1.4",
+     280,
+     "Haryanvi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161217": [
+    [
+     "Table 1.4",
+     281,
+     "Hindi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161218": [
+    [
+     "Table 1.4",
+     282,
+     "Kashmiri",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161221": [
+    [
+     "Table 1.4",
+     283,
+     "Konkani",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161222": [
+    [
+     "Table 1.4",
+     284,
+     "Marathi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161223": [
+    [
+     "Table 1.4",
+     285,
+     "Nepali",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161224": [
+    [
+     "Table 1.4",
+     286,
+     "Oriya",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161225": [
+    [
+     "Table 1.4",
+     287,
+     "Punjabi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161226": [
+    [
+     "Table 1.4",
+     288,
+     "Rohingya",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161227": [
+    [
+     "Table 1.4",
+     289,
+     "Romany",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161228": [
+    [
+     "Table 1.4",
+     290,
+     "Sindhi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161231": [
+    [
+     "Table 1.4",
+     291,
+     "Sinhalese",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161232": [
+    [
+     "Table 1.4",
+     292,
+     "Urdu",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13169999": [
+    [
+     "Table 1.4",
+     293,
+     "Other Indo-Iranian Languages, nec",
+     [
+      131699,
+      "Other Indo-Iranian Languages",
+      293
+     ]
+    ]
+   ],
+   "13999911": [
+    [
+     "Table 1.4",
+     294,
+     "Albanian",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "13999912": [
+    [
+     "Table 1.4",
+     295,
+     "Armenian",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "13999998": [
+    [
+     "Table 1.4",
+     296,
+     "Swiss, so described",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "13999999": [
+    [
+     "Table 1.4",
+     297,
+     "Other Indo-European Languages, nec",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "14111111": [
+    [
+     "Table 1.4",
+     298,
+     "Estonian",
+     [
+      141111,
+      "Finnic Languages",
+      298
+     ]
+    ]
+   ],
+   "14111112": [
+    [
+     "Table 1.4",
+     299,
+     "Finnish",
+     [
+      141111,
+      "Finnic Languages",
+      298
+     ]
+    ]
+   ],
+   "14999911": [
+    [
+     "Table 1.4",
+     300,
+     "Hungarian",
+     [
+      149999,
+      "Other Uralic Languages",
+      300
+     ]
+    ]
+   ],
+   "14999999": [
+    [
+     "Table 1.4",
+     301,
+     "Other Uralic Languages, nec",
+     [
+      149999,
+      "Other Uralic Languages",
+      300
+     ]
+    ]
+   ],
+   "15111111": [
+    [
+     "Table 1.4",
+     302,
+     "Arabic",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111112": [
+    [
+     "Table 1.4",
+     303,
+     "Assyrian Neo-Aramaic",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111113": [
+    [
+     "Table 1.4",
+     304,
+     "Chaldean Neo-Aramaic",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111114": [
+    [
+     "Table 1.4",
+     305,
+     "Hebrew",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111115": [
+    [
+     "Table 1.4",
+     306,
+     "Maltese",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111116": [
+    [
+     "Table 1.4",
+     307,
+     "Mandaean (Mandaic)",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111117": [
+    [
+     "Table 1.4",
+     308,
+     "Syriac",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111199": [
+    [
+     "Table 1.4",
+     309,
+     "Central Semitic Languages, nec",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111211": [
+    [
+     "Table 1.4",
+     310,
+     "Amharic",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111212": [
+    [
+     "Table 1.4",
+     311,
+     "Harari",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111213": [
+    [
+     "Table 1.4",
+     312,
+     "Tigré",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111214": [
+    [
+     "Table 1.4",
+     313,
+     "Tigrinya",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111299": [
+    [
+     "Table 1.4",
+     314,
+     "South Semitic Languages, nec",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15121111": [
+    [
+     "Table 1.4",
+     315,
+     "Oromo",
+     [
+      151211,
+      "East Cushitic Languages",
+      315
+     ]
+    ]
+   ],
+   "15121112": [
+    [
+     "Table 1.4",
+     316,
+     "Somali",
+     [
+      151211,
+      "East Cushitic Languages",
+      315
+     ]
+    ]
+   ],
+   "15129999": [
+    [
+     "Table 1.4",
+     317,
+     "Other Cushitic Languages, nec",
+     [
+      151299,
+      "Other Cushitic Languages",
+      317
+     ]
+    ]
+   ],
+   "15999911": [
+    [
+     "Table 1.4",
+     318,
+     "Hausa",
+     [
+      159999,
+      "Other Afro-Asiatic Languages",
+      318
+     ]
+    ]
+   ],
+   "15999999": [
+    [
+     "Table 1.4",
+     319,
+     "Other Afro-Asiatic Languages, nec",
+     [
+      159999,
+      "Other Afro-Asiatic Languages",
+      318
+     ]
+    ]
+   ],
+   "16111111": [
+    [
+     "Table 1.4",
+     320,
+     "Azeri",
+     [
+      161111,
+      "Southern Turkic Languages",
+      320
+     ]
+    ]
+   ],
+   "16111112": [
+    [
+     "Table 1.4",
+     321,
+     "Turkish",
+     [
+      161111,
+      "Southern Turkic Languages",
+      320
+     ]
+    ]
+   ],
+   "16111113": [
+    [
+     "Table 1.4",
+     322,
+     "Turkmen",
+     [
+      161111,
+      "Southern Turkic Languages",
+      320
+     ]
+    ]
+   ],
+   "16121111": [
+    [
+     "Table 1.4",
+     323,
+     "Uyghur",
+     [
+      161211,
+      "Eastern Turkic Languages",
+      323
+     ]
+    ]
+   ],
+   "16121112": [
+    [
+     "Table 1.4",
+     324,
+     "Uzbek",
+     [
+      161211,
+      "Eastern Turkic Languages",
+      323
+     ]
+    ]
+   ],
+   "16999911": [
+    [
+     "Table 1.4",
+     325,
+     "Tatar",
+     [
+      169999,
+      "Other Turkic Languages",
+      325
+     ]
+    ]
+   ],
+   "16999999": [
+    [
+     "Table 1.4",
+     326,
+     "Other Turkic Languages, nec",
+     [
+      169999,
+      "Other Turkic Languages",
+      325
+     ]
+    ]
+   ],
+   "17111111": [
+    [
+     "Table 1.4",
+     327,
+     "Akan",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111112": [
+    [
+     "Table 1.4",
+     328,
+     "Bassa",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111113": [
+    [
+     "Table 1.4",
+     329,
+     "Bemba",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111114": [
+    [
+     "Table 1.4",
+     330,
+     "Edo",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111115": [
+    [
+     "Table 1.4",
+     331,
+     "Ewe",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111116": [
+    [
+     "Table 1.4",
+     332,
+     "Ga",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111117": [
+    [
+     "Table 1.4",
+     333,
+     "Igbo",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111118": [
+    [
+     "Table 1.4",
+     334,
+     "Kikuyu",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111121": [
+    [
+     "Table 1.4",
+     335,
+     "Kinyarwanda (Rwanda)",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111122": [
+    [
+     "Table 1.4",
+     336,
+     "Kirundi (Rundi)",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111123": [
+    [
+     "Table 1.4",
+     337,
+     "Krahn",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111124": [
+    [
+     "Table 1.4",
+     338,
+     "Lingala",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111125": [
+    [
+     "Table 1.4",
+     339,
+     "Luganda",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111126": [
+    [
+     "Table 1.4",
+     340,
+     "Ndebele",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111127": [
+    [
+     "Table 1.4",
+     341,
+     "Nyanja (Chichewa)",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111128": [
+    [
+     "Table 1.4",
+     342,
+     "Shona",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111131": [
+    [
+     "Table 1.4",
+     343,
+     "Swahili",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111132": [
+    [
+     "Table 1.4",
+     344,
+     "Tswana",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111133": [
+    [
+     "Table 1.4",
+     345,
+     "Xhosa",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111134": [
+    [
+     "Table 1.4",
+     346,
+     "Yoruba",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111135": [
+    [
+     "Table 1.4",
+     347,
+     "Zulu",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17119911": [
+    [
+     "Table 1.4",
+     348,
+     "Fulfulde",
+     [
+      171199,
+      "Other Atlantic Congo Languages",
+      348
+     ]
+    ]
+   ],
+   "17119912": [
+    [
+     "Table 1.4",
+     349,
+     "Kissi",
+     [
+      171199,
+      "Other Atlantic Congo Languages",
+      348
+     ]
+    ]
+   ],
+   "17119999": [
+    [
+     "Table 1.4",
+     350,
+     "Other Atlantic Congo Languages, nec",
+     [
+      171199,
+      "Other Atlantic Congo Languages",
+      348
+     ]
+    ]
+   ],
+   "17121111": [
+    [
+     "Table 1.4",
+     351,
+     "Kpelle",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121112": [
+    [
+     "Table 1.4",
+     352,
+     "Loma (Lorma)",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121113": [
+    [
+     "Table 1.4",
+     353,
+     "Mandinka",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121114": [
+    [
+     "Table 1.4",
+     354,
+     "Mende",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121199": [
+    [
+     "Table 1.4",
+     355,
+     "Western Mande Languages, nec",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121211": [
+    [
+     "Table 1.4",
+     356,
+     "Dan (Gio-Dan)",
+     [
+      171212,
+      "Eastern Mande Languages",
+      356
+     ]
+    ]
+   ],
+   "17121212": [
+    [
+     "Table 1.4",
+     357,
+     "Maan",
+     [
+      171212,
+      "Eastern Mande Languages",
+      356
+     ]
+    ]
+   ],
+   "17121299": [
+    [
+     "Table 1.4",
+     358,
+     "Eastern Mande Languages, nec",
+     [
+      171212,
+      "Eastern Mande Languages",
+      356
+     ]
+    ]
+   ],
+   "17999911": [
+    [
+     "Table 1.4",
+     359,
+     "Moro (Nuba Moro)",
+     [
+      179999,
+      "Other Niger Congo Languages",
+      359
+     ]
+    ]
+   ],
+   "17999999": [
+    [
+     "Table 1.4",
+     360,
+     "Other Niger Congo Languages, nec",
+     [
+      179999,
+      "Other Niger Congo Languages",
+      359
+     ]
+    ]
+   ],
+   "18111111": [
+    [
+     "Table 1.4",
+     361,
+     "Acholi",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111112": [
+    [
+     "Table 1.4",
+     362,
+     "Anuak",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111113": [
+    [
+     "Table 1.4",
+     363,
+     "Bari",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111114": [
+    [
+     "Table 1.4",
+     364,
+     "Dinka",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111115": [
+    [
+     "Table 1.4",
+     365,
+     "Luo",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111116": [
+    [
+     "Table 1.4",
+     366,
+     "Madi",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111117": [
+    [
+     "Table 1.4",
+     367,
+     "Nuer",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111118": [
+    [
+     "Table 1.4",
+     368,
+     "Shilluk",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18999999": [
+    [
+     "Table 1.4",
+     369,
+     "Other Nilo-Saharan Languages, nec",
+     [
+      189999,
+      "Other Nilo-Saharan Languages",
+      369
+     ]
+    ]
+   ],
+   "21111111": [
+    [
+     "Table 1.4",
+     370,
+     "Kannada",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21111112": [
+    [
+     "Table 1.4",
+     371,
+     "Malayalam",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21111113": [
+    [
+     "Table 1.4",
+     372,
+     "Tamil",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21111114": [
+    [
+     "Table 1.4",
+     373,
+     "Tulu",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21999911": [
+    [
+     "Table 1.4",
+     374,
+     "Telugu",
+     [
+      219999,
+      "Other Dravidian Languages",
+      374
+     ]
+    ]
+   ],
+   "21999999": [
+    [
+     "Table 1.4",
+     375,
+     "Other Dravidian Languages, nec",
+     [
+      219999,
+      "Other Dravidian Languages",
+      374
+     ]
+    ]
+   ],
+   "22111111": [
+    [
+     "Table 1.4",
+     376,
+     "Basque",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111112": [
+    [
+     "Table 1.4",
+     377,
+     "Georgian",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111113": [
+    [
+     "Table 1.4",
+     378,
+     "Japanese",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111114": [
+    [
+     "Table 1.4",
+     379,
+     "Korean",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111115": [
+    [
+     "Table 1.4",
+     380,
+     "Mongolian",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "23111111": [
+    [
+     "Table 1.4",
+     381,
+     "Hakka",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111112": [
+    [
+     "Table 1.4",
+     382,
+     "Mandarin",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111113": [
+    [
+     "Table 1.4",
+     383,
+     "Min Nan (Teochew)",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111114": [
+    [
+     "Table 1.4",
+     384,
+     "Wu (Shanghainese)",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111115": [
+    [
+     "Table 1.4",
+     385,
+     "Yue (Cantonese)",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111199": [
+    [
+     "Table 1.4",
+     386,
+     "Chinese Languages, nec",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23121111": [
+    [
+     "Table 1.4",
+     387,
+     "Falam Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121112": [
+    [
+     "Table 1.4",
+     388,
+     "Hakha Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121113": [
+    [
+     "Table 1.4",
+     389,
+     "Kachin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121114": [
+    [
+     "Table 1.4",
+     390,
+     "Matu Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121115": [
+    [
+     "Table 1.4",
+     391,
+     "Mizo",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121116": [
+    [
+     "Table 1.4",
+     392,
+     "Siyin Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121117": [
+    [
+     "Table 1.4",
+     393,
+     "Tedim Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121118": [
+    [
+     "Table 1.4",
+     394,
+     "Zophei",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121121": [
+    [
+     "Table 1.4",
+     395,
+     "Zotung Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121211": [
+    [
+     "Table 1.4",
+     396,
+     "Karenni",
+     [
+      231212,
+      "Karenic Languages",
+      396
+     ]
+    ]
+   ],
+   "23121212": [
+    [
+     "Table 1.4",
+     397,
+     "Pwo Karen",
+     [
+      231212,
+      "Karenic Languages",
+      396
+     ]
+    ]
+   ],
+   "23121213": [
+    [
+     "Table 1.4",
+     398,
+     "S'gaw Karen",
+     [
+      231212,
+      "Karenic Languages",
+      396
+     ]
+    ]
+   ],
+   "23121311": [
+    [
+     "Table 1.4",
+     399,
+     "Dzongkha",
+     [
+      231213,
+      "Western Tibeto-Burman Languages",
+      399
+     ]
+    ]
+   ],
+   "23121312": [
+    [
+     "Table 1.4",
+     400,
+     "Central Tibetan",
+     [
+      231213,
+      "Western Tibeto-Burman Languages",
+      399
+     ]
+    ]
+   ],
+   "23129911": [
+    [
+     "Table 1.4",
+     401,
+     "Burmese",
+     [
+      231299,
+      "Other Tibeto-Burman Languages",
+      401
+     ]
+    ]
+   ],
+   "23129999": [
+    [
+     "Table 1.4",
+     402,
+     "Other Tibeto-Burman Languages, nec",
+     [
+      231299,
+      "Other Tibeto-Burman Languages",
+      401
+     ]
+    ]
+   ],
+   "24111111": [
+    [
+     "Table 1.4",
+     403,
+     "Hmong",
+     [
+      241111,
+      "Hmong-Mien Languages",
+      403
+     ]
+    ]
+   ],
+   "24111199": [
+    [
+     "Table 1.4",
+     404,
+     "Hmong-Mien Languages, nec",
+     [
+      241111,
+      "Hmong-Mien Languages",
+      403
+     ]
+    ]
+   ],
+   "25111111": [
+    [
+     "Table 1.4",
+     405,
+     "Khmer",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "25111112": [
+    [
+     "Table 1.4",
+     406,
+     "Mon",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "25111113": [
+    [
+     "Table 1.4",
+     407,
+     "Vietnamese",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "25111199": [
+    [
+     "Table 1.4",
+     408,
+     "Austro-Asiatic Languages, nec",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "26111111": [
+    [
+     "Table 1.4",
+     409,
+     "Lao",
+     [
+      261111,
+      "Kra-Dai Languages",
+      409
+     ]
+    ]
+   ],
+   "26111112": [
+    [
+     "Table 1.4",
+     410,
+     "Thai",
+     [
+      261111,
+      "Kra-Dai Languages",
+      409
+     ]
+    ]
+   ],
+   "26119999": [
+    [
+     "Table 1.4",
+     411,
+     "Other Kra-Dai Languages, nec",
+     [
+      261111,
+      "Kra-Dai Languages",
+      409
+     ]
+    ]
+   ],
+   "27111111": [
+    [
+     "Table 1.4",
+     412,
+     "Bikol",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111112": [
+    [
+     "Table 1.4",
+     413,
+     "Bisaya",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111113": [
+    [
+     "Table 1.4",
+     414,
+     "Cebuano",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111114": [
+    [
+     "Table 1.4",
+     415,
+     "Filipino",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111115": [
+    [
+     "Table 1.4",
+     416,
+     "Tagalog",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111211": [
+    [
+     "Table 1.4",
+     417,
+     "IIocano",
+     [
+      271112,
+      "Northern Luzon Languages",
+      417
+     ]
+    ]
+   ],
+   "27111212": [
+    [
+     "Table 1.4",
+     418,
+     "Ilonggo (Hiligaynon)",
+     [
+      271112,
+      "Northern Luzon Languages",
+      417
+     ]
+    ]
+   ],
+   "27111311": [
+    [
+     "Table 1.4",
+     419,
+     "Acehnese",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111312": [
+    [
+     "Table 1.4",
+     420,
+     "Iban",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111313": [
+    [
+     "Table 1.4",
+     421,
+     "Indonesian",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111314": [
+    [
+     "Table 1.4",
+     422,
+     "Malay",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111411": [
+    [
+     "Table 1.4",
+     423,
+     "Fijian",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111412": [
+    [
+     "Table 1.4",
+     424,
+     "Kiribati",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111413": [
+    [
+     "Table 1.4",
+     425,
+     "Cook Islands Maori",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111414": [
+    [
+     "Table 1.4",
+     426,
+     "Māori (New Zealand)",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111415": [
+    [
+     "Table 1.4",
+     427,
+     "Meto",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111416": [
+    [
+     "Table 1.4",
+     428,
+     "Motu (Hiri Motu)",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111417": [
+    [
+     "Table 1.4",
+     429,
+     "Nauruan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111418": [
+    [
+     "Table 1.4",
+     430,
+     "Niue",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111421": [
+    [
+     "Table 1.4",
+     431,
+     "Rotuman",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111422": [
+    [
+     "Table 1.4",
+     432,
+     "Samoan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111423": [
+    [
+     "Table 1.4",
+     433,
+     "Tetun",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111424": [
+    [
+     "Table 1.4",
+     434,
+     "Tokelauan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111425": [
+    [
+     "Table 1.4",
+     435,
+     "Tongan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111426": [
+    [
+     "Table 1.4",
+     436,
+     "Tuvaluan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27119911": [
+    [
+     "Table 1.4",
+     437,
+     "Balinese",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27119912": [
+    [
+     "Table 1.4",
+     438,
+     "Javanese",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27119913": [
+    [
+     "Table 1.4",
+     439,
+     "Pampangan",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27119999": [
+    [
+     "Table 1.4",
+     440,
+     "Other Malayo-Polynesian Languages, nec",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27999999": [
+    [
+     "Table 1.4",
+     441,
+     "Other Austronesian Languages, nec",
+     [
+      279999,
+      "Other Austronesian Languages",
+      441
+     ]
+    ]
+   ],
+   "91111111": [
+    [
+     "Table 1.4",
+     442,
+     "American Languages",
+     [
+      911111,
+      "Other Languages",
+      442
+     ]
+    ]
+   ],
+   "91111198": [
+    [
+     "Table 1.4",
+     443,
+     "Cypriot, so described",
+     [
+      911111,
+      "Other Languages",
+      442
+     ]
+    ]
+   ],
+   "91111199": [
+    [
+     "Table 1.4",
+     444,
+     "Other Languages, nec",
+     [
+      911111,
+      "Other Languages",
+      442
+     ]
+    ]
+   ],
+   "91711111": [
+    [
+     "Table 1.4",
+     445,
+     "Auslan",
+     [
+      917111,
+      "Sign Languages",
+      445
+     ]
+    ]
+   ],
+   "91711112": [
+    [
+     "Table 1.4",
+     446,
+     "Key Word Sign Australia",
+     [
+      917111,
+      "Sign Languages",
+      445
+     ]
+    ]
+   ],
+   "91711199": [
+    [
+     "Table 1.4",
+     447,
+     "Sign Languages, nec",
+     [
+      917111,
+      "Sign Languages",
+      445
+     ]
+    ]
+   ],
+   "91981111": [
+    [
+     "Table 1.4",
+     448,
+     "Invented Languages",
+     [
+      919811,
+      "Invented Languages",
+      448
+     ]
+    ]
+   ],
+   "91991111": [
+    [
+     "Table 1.4",
+     449,
+     "Non verbal, so described",
+     [
+      919911,
+      "Non verbal, so described",
+      449
+     ]
+    ]
+   ],
+   "00000000": [
+    [
+     "Table 2",
+     5,
+     "Inadequately Described",
+     null
+    ]
+   ],
+   "00000002": [
+    [
+     "Table 2",
+     6,
+     "Not Stated",
+     null
+    ]
+   ],
+   "11110000": [
+    [
+     "Table 2",
+     7,
+     "Pama-Nyungan Languages, nfd",
+     null
+    ]
+   ],
+   "11111100": [
+    [
+     "Table 2",
+     8,
+     "Thura-Yura Languages, nfd",
+     null
+    ]
+   ],
+   "11111200": [
+    [
+     "Table 2",
+     9,
+     "South West Languages, Western Desert, nfd",
+     null
+    ]
+   ],
+   "11111300": [
+    [
+     "Table 2",
+     10,
+     "South West Languages, Coastal and Inland Ngayarta, nfd",
+     null
+    ]
+   ],
+   "11111400": [
+    [
+     "Table 2",
+     11,
+     "South West Languages, Marngu, nfd",
+     null
+    ]
+   ],
+   "11111500": [
+    [
+     "Table 2",
+     12,
+     "South West Languages, Northern Desert Fringe, nfd",
+     null
+    ]
+   ],
+   "11111600": [
+    [
+     "Table 2",
+     13,
+     "Other South West Languages, nfd",
+     null
+    ]
+   ],
+   "11111700": [
+    [
+     "Table 2",
+     14,
+     "Wadjari Languages, nfd",
+     null
+    ]
+   ],
+   "11111800": [
+    [
+     "Table 2",
+     15,
+     "Arandic Languages, nfd",
+     null
+    ]
+   ],
+   "11112100": [
+    [
+     "Table 2",
+     16,
+     "Yolngu Languages, nfd",
+     null
+    ]
+   ],
+   "11112200": [
+    [
+     "Table 2",
+     17,
+     "Tangic Languages, nfd",
+     null
+    ]
+   ],
+   "11112300": [
+    [
+     "Table 2",
+     18,
+     "Bandjalangic Languages, nfd",
+     null
+    ]
+   ],
+   "11112400": [
+    [
+     "Table 2",
+     19,
+     "Paman Languages, nfd",
+     null
+    ]
+   ],
+   "11112500": [
+    [
+     "Table 2",
+     20,
+     "Yalandyic Languages, nfd",
+     null
+    ]
+   ],
+   "11112600": [
+    [
+     "Table 2",
+     21,
+     "Yidinyic Languages, nfd",
+     null
+    ]
+   ],
+   "11112700": [
+    [
+     "Table 2",
+     22,
+     "Dyirbalic Languages, nfd",
+     null
+    ]
+   ],
+   "11112800": [
+    [
+     "Table 2",
+     23,
+     "Maric Languages, nfd",
+     null
+    ]
+   ],
+   "11113100": [
+    [
+     "Table 2",
+     24,
+     "Waka-Kabic Languages, nfd",
+     null
+    ]
+   ],
+   "11113200": [
+    [
+     "Table 2",
+     25,
+     "Karnic Languages, nfd",
+     null
+    ]
+   ],
+   "11113300": [
+    [
+     "Table 2",
+     26,
+     "Durubulic Languages, nfd",
+     null
+    ]
+   ],
+   "11113400": [
+    [
+     "Table 2",
+     27,
+     "Gumbaynggaric Languages, nfd",
+     null
+    ]
+   ],
+   "11113500": [
+    [
+     "Table 2",
+     28,
+     "Wiradhuric Languages, nfd",
+     null
+    ]
+   ],
+   "11113600": [
+    [
+     "Table 2",
+     29,
+     "Yuin-Kuric Languages, nfd",
+     null
+    ]
+   ],
+   "11113700": [
+    [
+     "Table 2",
+     30,
+     "Kulinic Languages, nfd",
+     null
+    ]
+   ],
+   "11119900": [
+    [
+     "Table 2",
+     31,
+     "Other Pama-Nyungan Languages, nfd",
+     null
+    ]
+   ],
+   "11121100": [
+    [
+     "Table 2",
+     32,
+     "Nyulnyulan Languages, nfd",
+     null
+    ]
+   ],
+   "11131100": [
+    [
+     "Table 2",
+     33,
+     "Bunabic Languages, nfd",
+     null
+    ]
+   ],
+   "11141100": [
+    [
+     "Table 2",
+     34,
+     "Worrorran Languages, nfd",
+     null
+    ]
+   ],
+   "11151100": [
+    [
+     "Table 2",
+     35,
+     "Djeragan Languages, nfd",
+     null
+    ]
+   ],
+   "11161100": [
+    [
+     "Table 2",
+     36,
+     "Mirndi Languages, nfd",
+     null
+    ]
+   ],
+   "11170000": [
+    [
+     "Table 2",
+     37,
+     "Daly Languages, nfd",
+     null
+    ]
+   ],
+   "11171100": [
+    [
+     "Table 2",
+     38,
+     "Bringen-Wagaydy Languages, nfd",
+     null
+    ]
+   ],
+   "11171200": [
+    [
+     "Table 2",
+     39,
+     "Murrinh-Patha Languages, nfd",
+     null
+    ]
+   ],
+   "11179900": [
+    [
+     "Table 2",
+     40,
+     "Other Daly Languages, nfd",
+     null
+    ]
+   ],
+   "11180000": [
+    [
+     "Table 2",
+     41,
+     "Gunwinyguan Languages, nfd",
+     null
+    ]
+   ],
+   "11181100": [
+    [
+     "Table 2",
+     42,
+     "Bininj Kunwok Languages, nfd",
+     null
+    ]
+   ],
+   "11181200": [
+    [
+     "Table 2",
+     43,
+     "Enindhilyagwa Languages, nfd",
+     null
+    ]
+   ],
+   "11189900": [
+    [
+     "Table 2",
+     44,
+     "Other Gunwinyguan Languages, nfd",
+     null
+    ]
+   ],
+   "11211100": [
+    [
+     "Table 2",
+     45,
+     "Iwaidjan Languages, nfd",
+     null
+    ]
+   ],
+   "11221100": [
+    [
+     "Table 2",
+     46,
+     "Maningrida Languages, nfd",
+     null
+    ]
+   ],
+   "11230000": [
+    [
+     "Table 2",
+     47,
+     "Yanyi Languages, nfd",
+     null
+    ]
+   ],
+   "11231100": [
+    [
+     "Table 2",
+     48,
+     "Garawan Languages, nfd",
+     null
+    ]
+   ],
+   "11811100": [
+    [
+     "Table 2",
+     49,
+     "New and Contact Languages, nfd",
+     null
+    ]
+   ],
+   "11999900": [
+    [
+     "Table 2",
+     50,
+     "Other Aboriginal and Torres Strait Islander Languages, nfd",
+     null
+    ]
+   ],
+   "12110000": [
+    [
+     "Table 2",
+     51,
+     "Creoles, nfd",
+     null
+    ]
+   ],
+   "12111100": [
+    [
+     "Table 2",
+     52,
+     "French based Creoles, nfd",
+     null
+    ]
+   ],
+   "12111200": [
+    [
+     "Table 2",
+     53,
+     "English based Creoles, nfd",
+     null
+    ]
+   ],
+   "12119900": [
+    [
+     "Table 2",
+     54,
+     "Other Creoles, nfd",
+     null
+    ]
+   ],
+   "12121100": [
+    [
+     "Table 2",
+     55,
+     "Pidgin Languages, nfd",
+     null
+    ]
+   ],
+   "13110000": [
+    [
+     "Table 2",
+     56,
+     "Celtic Languages, nfd",
+     null
+    ]
+   ],
+   "13111100": [
+    [
+     "Table 2",
+     57,
+     "Insular Languages, nfd",
+     null
+    ]
+   ],
+   "13120000": [
+    [
+     "Table 2",
+     58,
+     "Germanic Languages, nfd",
+     null
+    ]
+   ],
+   "13121100": [
+    [
+     "Table 2",
+     59,
+     "West Germanic Languages, nfd",
+     null
+    ]
+   ],
+   "13121200": [
+    [
+     "Table 2",
+     60,
+     "North Germanic Languages, nfd",
+     null
+    ]
+   ],
+   "13130000": [
+    [
+     "Table 2",
+     61,
+     "Italic Languages, nfd",
+     null
+    ]
+   ],
+   "13131100": [
+    [
+     "Table 2",
+     62,
+     "Romance Languages, nfd",
+     null
+    ]
+   ],
+   "13139900": [
+    [
+     "Table 2",
+     63,
+     "Other Italic Languages, nfd",
+     null
+    ]
+   ],
+   "13141100": [
+    [
+     "Table 2",
+     64,
+     "Greek Languages, nfd",
+     null
+    ]
+   ],
+   "13150000": [
+    [
+     "Table 2",
+     65,
+     "Balto-Slavic Languages, nfd",
+     null
+    ]
+   ],
+   "13151100": [
+    [
+     "Table 2",
+     66,
+     "Baltic Languages, nfd",
+     null
+    ]
+   ],
+   "13151200": [
+    [
+     "Table 2",
+     67,
+     "Slavic Languages, nfd",
+     null
+    ]
+   ],
+   "13159900": [
+    [
+     "Table 2",
+     68,
+     "Other Balto-Slavic Languages, nfd",
+     null
+    ]
+   ],
+   "13160000": [
+    [
+     "Table 2",
+     69,
+     "Indo-Iranian Languages, nfd",
+     null
+    ]
+   ],
+   "13161100": [
+    [
+     "Table 2",
+     70,
+     "Iranian Languages, nfd",
+     null
+    ]
+   ],
+   "13161200": [
+    [
+     "Table 2",
+     71,
+     "Indo-Aryan Languages, nfd",
+     null
+    ]
+   ],
+   "13169900": [
+    [
+     "Table 2",
+     72,
+     "Other Indo-Iranian Languages, nfd",
+     null
+    ]
+   ],
+   "13999900": [
+    [
+     "Table 2",
+     73,
+     "Other Indo-European Languages, nfd",
+     null
+    ]
+   ],
+   "14110000": [
+    [
+     "Table 2",
+     74,
+     "Uralic Languages, nfd",
+     null
+    ]
+   ],
+   "14111100": [
+    [
+     "Table 2",
+     75,
+     "Finnic Languages, nfd",
+     null
+    ]
+   ],
+   "14999900": [
+    [
+     "Table 2",
+     76,
+     "Other Uralic Languages, nfd",
+     null
+    ]
+   ],
+   "15110000": [
+    [
+     "Table 2",
+     77,
+     "Semitic Languages, nfd",
+     null
+    ]
+   ],
+   "15111100": [
+    [
+     "Table 2",
+     78,
+     "Central Semitic Languages, nfd",
+     null
+    ]
+   ],
+   "15111200": [
+    [
+     "Table 2",
+     79,
+     "South Semitic Languages, nfd",
+     null
+    ]
+   ],
+   "15120000": [
+    [
+     "Table 2",
+     80,
+     "Cushitic Languages, nfd",
+     null
+    ]
+   ],
+   "15121100": [
+    [
+     "Table 2",
+     81,
+     "East Cushitic Languages, nfd",
+     null
+    ]
+   ],
+   "15129900": [
+    [
+     "Table 2",
+     82,
+     "Other Cushitic Languages, nfd",
+     null
+    ]
+   ],
+   "15999900": [
+    [
+     "Table 2",
+     83,
+     "Other Afro-Asiatic Languages, nfd",
+     null
+    ]
+   ],
+   "16111100": [
+    [
+     "Table 2",
+     84,
+     "Southern Turkic Languages, nfd",
+     null
+    ]
+   ],
+   "16121100": [
+    [
+     "Table 2",
+     85,
+     "Eastern Turkic Languages, nfd",
+     null
+    ]
+   ],
+   "16999900": [
+    [
+     "Table 2",
+     86,
+     "Other Turkic Languages, nfd",
+     null
+    ]
+   ],
+   "17110000": [
+    [
+     "Table 2",
+     87,
+     "Atlantic Congo Languages, nfd",
+     null
+    ]
+   ],
+   "17111100": [
+    [
+     "Table 2",
+     88,
+     "Volta Congo Languages, nfd",
+     null
+    ]
+   ],
+   "17119900": [
+    [
+     "Table 2",
+     89,
+     "Other Atlantic Congo Languages, nfd",
+     null
+    ]
+   ],
+   "17120000": [
+    [
+     "Table 2",
+     90,
+     "Mande Languages, nfd",
+     null
+    ]
+   ],
+   "17121100": [
+    [
+     "Table 2",
+     91,
+     "Western Mande Languages, nfd",
+     null
+    ]
+   ],
+   "17121200": [
+    [
+     "Table 2",
+     92,
+     "Eastern Mande Languages, nfd",
+     null
+    ]
+   ],
+   "17999900": [
+    [
+     "Table 2",
+     93,
+     "Other Niger Congo Languages, nfd",
+     null
+    ]
+   ],
+   "18111100": [
+    [
+     "Table 2",
+     94,
+     "Satellite Core Languages, nfd",
+     null
+    ]
+   ],
+   "18999900": [
+    [
+     "Table 2",
+     95,
+     "Other Nilo-Saharan Languages, nfd",
+     null
+    ]
+   ],
+   "21111100": [
+    [
+     "Table 2",
+     96,
+     "Southern Dravidian Languages, nfd",
+     null
+    ]
+   ],
+   "21999900": [
+    [
+     "Table 2",
+     97,
+     "Other Dravidian Languages, nfd",
+     null
+    ]
+   ],
+   "22111100": [
+    [
+     "Table 2",
+     98,
+     "Language isolates, nfd",
+     null
+    ]
+   ],
+   "23111100": [
+    [
+     "Table 2",
+     99,
+     "Chinese Languages, nfd",
+     null
+    ]
+   ],
+   "23120000": [
+    [
+     "Table 2",
+     100,
+     "Tibeto-Burman Languages, nfd",
+     null
+    ]
+   ],
+   "23121100": [
+    [
+     "Table 2",
+     101,
+     "Kuki Chin Languages, nfd",
+     null
+    ]
+   ],
+   "23121200": [
+    [
+     "Table 2",
+     102,
+     "Karenic Languages, nfd",
+     null
+    ]
+   ],
+   "23121300": [
+    [
+     "Table 2",
+     103,
+     "Western Tibeto-Burman Languages, nfd",
+     null
+    ]
+   ],
+   "23129900": [
+    [
+     "Table 2",
+     104,
+     "Other Tibeto-Burman Languages, nfd",
+     null
+    ]
+   ],
+   "24111100": [
+    [
+     "Table 2",
+     105,
+     "Hmong-Mien Languages, nfd",
+     null
+    ]
+   ],
+   "25111100": [
+    [
+     "Table 2",
+     106,
+     "Austro-Asiatic Languages, nfd",
+     null
+    ]
+   ],
+   "26111100": [
+    [
+     "Table 2",
+     107,
+     "Kra-Dai Languages, nfd",
+     null
+    ]
+   ],
+   "27110000": [
+    [
+     "Table 2",
+     108,
+     "Malayo-Polynesian Languages, nfd",
+     null
+    ]
+   ],
+   "27111100": [
+    [
+     "Table 2",
+     109,
+     "Greater Central Philippine Languages, nfd",
+     null
+    ]
+   ],
+   "27111200": [
+    [
+     "Table 2",
+     110,
+     "Northern Luzon Languages, nfd",
+     null
+    ]
+   ],
+   "27111300": [
+    [
+     "Table 2",
+     111,
+     "Malayo-Chamic Languages, nfd",
+     null
+    ]
+   ],
+   "27111400": [
+    [
+     "Table 2",
+     112,
+     "Central-Eastern Malayo-Polynesian Languages, nfd",
+     null
+    ]
+   ],
+   "27119900": [
+    [
+     "Table 2",
+     113,
+     "Other Malayo-Polynesian Languages, nfd",
+     null
+    ]
+   ],
+   "27999900": [
+    [
+     "Table 2",
+     114,
+     "Other Austronesian Languages, nfd",
+     null
+    ]
+   ],
+   "91711100": [
+    [
+     "Table 2",
+     115,
+     "Sign Languages, nfd",
+     null
+    ]
+   ],
+   "91981100": [
+    [
+     "Table 2",
+     116,
+     "Invented Languages, nfd",
+     null
+    ]
+   ],
+   "91991100": [
+    [
+     "Table 2",
+     117,
+     "Non verbal, so described, nfd",
+     null
+    ]
+   ]
+  }
+ },
+ {
+  "title": "1267.0 Australian Standard Classification of Languages (2025)",
+  "filename": "ASCL structure.xlsx",
+  "sha256": "de9882832840e90fd1b97cf4dfb560f9309cb2828d4fced47c17b4bbd7a0cbad",
+  "copyright": "Commonwealth of Australia",
+  "records": {
+   "11111111": [
+    [
+     "Table 1.4",
+     6,
+     "Adnyamathanha",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111112": [
+    [
+     "Table 1.4",
+     7,
+     "Barngarla",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111113": [
+    [
+     "Table 1.4",
+     8,
+     "Kaurna",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111114": [
+    [
+     "Table 1.4",
+     9,
+     "Narungga",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111115": [
+    [
+     "Table 1.4",
+     10,
+     "Nukunu",
+     [
+      111111,
+      "Thura-Yura Languages",
+      6
+     ]
+    ]
+   ],
+   "11111211": [
+    [
+     "Table 1.4",
+     11,
+     "Antikarinya",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111212": [
+    [
+     "Table 1.4",
+     12,
+     "Kokatha",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111213": [
+    [
+     "Table 1.4",
+     13,
+     "Kukatja",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111214": [
+    [
+     "Table 1.4",
+     14,
+     "Luritja",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111215": [
+    [
+     "Table 1.4",
+     15,
+     "Manyjilyjarra",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111216": [
+    [
+     "Table 1.4",
+     16,
+     "Martu Wangka",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111217": [
+    [
+     "Table 1.4",
+     17,
+     "Ngaanyatjarra",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111218": [
+    [
+     "Table 1.4",
+     18,
+     "Pintupi",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111221": [
+    [
+     "Table 1.4",
+     19,
+     "Pitjantjatjara",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111222": [
+    [
+     "Table 1.4",
+     20,
+     "Tjupan",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111223": [
+    [
+     "Table 1.4",
+     21,
+     "Wangkajunga",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111224": [
+    [
+     "Table 1.4",
+     22,
+     "Wangkatha",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111225": [
+    [
+     "Table 1.4",
+     23,
+     "Warnman",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111226": [
+    [
+     "Table 1.4",
+     24,
+     "Yankunytjatjara",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111227": [
+    [
+     "Table 1.4",
+     25,
+     "Yulparija",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111299": [
+    [
+     "Table 1.4",
+     26,
+     "South West Languages, Western Desert, nec",
+     [
+      111112,
+      "South West Languages, Western Desert",
+      11
+     ]
+    ]
+   ],
+   "11111311": [
+    [
+     "Table 1.4",
+     27,
+     "Banyjima",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111312": [
+    [
+     "Table 1.4",
+     28,
+     "Kariyarra",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111313": [
+    [
+     "Table 1.4",
+     29,
+     "Ngarla",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111314": [
+    [
+     "Table 1.4",
+     30,
+     "Ngarluma",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111315": [
+    [
+     "Table 1.4",
+     31,
+     "Nyamal",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111316": [
+    [
+     "Table 1.4",
+     32,
+     "Palyku",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111317": [
+    [
+     "Table 1.4",
+     33,
+     "Yindjibarndi",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111318": [
+    [
+     "Table 1.4",
+     34,
+     "Yinhawangka",
+     [
+      111113,
+      "South West Languages, Coastal and Inland Ngayarta",
+      27
+     ]
+    ]
+   ],
+   "11111411": [
+    [
+     "Table 1.4",
+     35,
+     "Mangala",
+     [
+      111114,
+      "South West Languages, Marngu",
+      35
+     ]
+    ]
+   ],
+   "11111412": [
+    [
+     "Table 1.4",
+     36,
+     "Karajarri",
+     [
+      111114,
+      "South West Languages, Marngu",
+      35
+     ]
+    ]
+   ],
+   "11111413": [
+    [
+     "Table 1.4",
+     37,
+     "Nyangumarta",
+     [
+      111114,
+      "South West Languages, Marngu",
+      35
+     ]
+    ]
+   ],
+   "11111511": [
+    [
+     "Table 1.4",
+     38,
+     "Gurindji",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111512": [
+    [
+     "Table 1.4",
+     39,
+     "Jaru",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111513": [
+    [
+     "Table 1.4",
+     40,
+     "Mudburra",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111514": [
+    [
+     "Table 1.4",
+     41,
+     "Ngarinyman",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111515": [
+    [
+     "Table 1.4",
+     42,
+     "Walmajarri",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111516": [
+    [
+     "Table 1.4",
+     43,
+     "Warlmanpa",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111517": [
+    [
+     "Table 1.4",
+     44,
+     "Warlpiri",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111599": [
+    [
+     "Table 1.4",
+     45,
+     "South West Languages, Northern Desert Fringe, nec",
+     [
+      111115,
+      "South West Languages, Northern Desert Fringe",
+      38
+     ]
+    ]
+   ],
+   "11111611": [
+    [
+     "Table 1.4",
+     46,
+     "Mirniny",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111612": [
+    [
+     "Table 1.4",
+     47,
+     "Noongar",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111613": [
+    [
+     "Table 1.4",
+     48,
+     "Thalandji",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111699": [
+    [
+     "Table 1.4",
+     49,
+     "Other South West Languages, nec\n",
+     [
+      111116,
+      "Other South West Languages",
+      46
+     ]
+    ]
+   ],
+   "11111711": [
+    [
+     "Table 1.4",
+     50,
+     "Badimaya",
+     [
+      111117,
+      "Wadjari Languages",
+      50
+     ]
+    ]
+   ],
+   "11111712": [
+    [
+     "Table 1.4",
+     51,
+     "Wajarri",
+     [
+      111117,
+      "Wadjari Languages",
+      50
+     ]
+    ]
+   ],
+   "11111811": [
+    [
+     "Table 1.4",
+     52,
+     "Alyawarr",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111812": [
+    [
+     "Table 1.4",
+     53,
+     "Anmatyerr",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111813": [
+    [
+     "Table 1.4",
+     54,
+     "Arrernte",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111814": [
+    [
+     "Table 1.4",
+     55,
+     "Kaytetye",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11111815": [
+    [
+     "Table 1.4",
+     56,
+     "Western Arrarnta",
+     [
+      111118,
+      "Arandic Languages",
+      52
+     ]
+    ]
+   ],
+   "11112111": [
+    [
+     "Table 1.4",
+     57,
+     "Dhay'yi",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112112": [
+    [
+     "Table 1.4",
+     58,
+     "Dhuwal",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112113": [
+    [
+     "Table 1.4",
+     59,
+     "Dhuwaya",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112114": [
+    [
+     "Table 1.4",
+     60,
+     "Djambarrpuyngu",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112115": [
+    [
+     "Table 1.4",
+     61,
+     "Djinang",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112116": [
+    [
+     "Table 1.4",
+     62,
+     "Djinba",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112117": [
+    [
+     "Table 1.4",
+     63,
+     "Golpa",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112118": [
+    [
+     "Table 1.4",
+     64,
+     "Gumatj",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112121": [
+    [
+     "Table 1.4",
+     65,
+     "Gupapuyngu",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112122": [
+    [
+     "Table 1.4",
+     66,
+     "Ritharrngu",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112123": [
+    [
+     "Table 1.4",
+     67,
+     "Yan-nhangu ",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112124": [
+    [
+     "Table 1.4",
+     68,
+     "Yolngu Matha\n",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112199": [
+    [
+     "Table 1.4",
+     69,
+     "Yolngu Languages, nec\n",
+     [
+      111121,
+      "Yolngu Languages",
+      57
+     ]
+    ]
+   ],
+   "11112211": [
+    [
+     "Table 1.4",
+     70,
+     "Kayardild",
+     [
+      111122,
+      "Tangic Languages",
+      70
+     ]
+    ]
+   ],
+   "11112212": [
+    [
+     "Table 1.4",
+     71,
+     "Lardil",
+     [
+      111122,
+      "Tangic Languages",
+      70
+     ]
+    ]
+   ],
+   "11112213": [
+    [
+     "Table 1.4",
+     72,
+     "Ganggalidda",
+     [
+      111122,
+      "Tangic Languages",
+      70
+     ]
+    ]
+   ],
+   "11112311": [
+    [
+     "Table 1.4",
+     73,
+     "Bandjalung",
+     [
+      111123,
+      "Bandjalangic Languages",
+      73
+     ]
+    ]
+   ],
+   "11112312": [
+    [
+     "Table 1.4",
+     74,
+     "Yugambeh",
+     [
+      111123,
+      "Bandjalangic Languages",
+      73
+     ]
+    ]
+   ],
+   "11112411": [
+    [
+     "Table 1.4",
+     75,
+     "Koko-Bera",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112412": [
+    [
+     "Table 1.4",
+     76,
+     "Kugu Nganhcara ",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112413": [
+    [
+     "Table 1.4",
+     77,
+     "Kuuk Thayorre",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112414": [
+    [
+     "Table 1.4",
+     78,
+     "Kuuku-Ya'u",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112415": [
+    [
+     "Table 1.4",
+     79,
+     "Morrobalama",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112416": [
+    [
+     "Table 1.4",
+     80,
+     "Wik Mungkan",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112417": [
+    [
+     "Table 1.4",
+     81,
+     "Wik Ngathan",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112418": [
+    [
+     "Table 1.4",
+     82,
+     "Yir Yoront",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112499": [
+    [
+     "Table 1.4",
+     83,
+     "Paman Languages, nec",
+     [
+      111124,
+      "Paman Languages",
+      75
+     ]
+    ]
+   ],
+   "11112511": [
+    [
+     "Table 1.4",
+     84,
+     "Guugu Yimidhirr",
+     [
+      111125,
+      "Yalandyic Languages",
+      84
+     ]
+    ]
+   ],
+   "11112512": [
+    [
+     "Table 1.4",
+     85,
+     "Kuku Yalanji",
+     [
+      111125,
+      "Yalandyic Languages",
+      84
+     ]
+    ]
+   ],
+   "11112611": [
+    [
+     "Table 1.4",
+     86,
+     "Djabugay",
+     [
+      111126,
+      "Yidinyic Languages",
+      86
+     ]
+    ]
+   ],
+   "11112612": [
+    [
+     "Table 1.4",
+     87,
+     "Yidiny",
+     [
+      111126,
+      "Yidinyic Languages",
+      86
+     ]
+    ]
+   ],
+   "11112711": [
+    [
+     "Table 1.4",
+     88,
+     "Dyirbal",
+     [
+      111127,
+      "Dyirbalic Languages",
+      88
+     ]
+    ]
+   ],
+   "11112712": [
+    [
+     "Table 1.4",
+     89,
+     "Warrgamay",
+     [
+      111127,
+      "Dyirbalic Languages",
+      88
+     ]
+    ]
+   ],
+   "11112811": [
+    [
+     "Table 1.4",
+     90,
+     "Biri",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112812": [
+    [
+     "Table 1.4",
+     91,
+     "Gudjal",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112813": [
+    [
+     "Table 1.4",
+     92,
+     "Gunggari",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112814": [
+    [
+     "Table 1.4",
+     93,
+     "Mandandanji",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112815": [
+    [
+     "Table 1.4",
+     94,
+     "Yirendali",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11112899": [
+    [
+     "Table 1.4",
+     95,
+     "Maric Languages, nec",
+     [
+      111128,
+      "Maric Languages",
+      90
+     ]
+    ]
+   ],
+   "11113111": [
+    [
+     "Table 1.4",
+     96,
+     "Butchulla",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113112": [
+    [
+     "Table 1.4",
+     97,
+     "Kabi Kabi",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113113": [
+    [
+     "Table 1.4",
+     98,
+     "Wakka Wakka",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113199": [
+    [
+     "Table 1.4",
+     99,
+     "Waka-Kabic Languages, nec",
+     [
+      111131,
+      "Waka-Kabic Languages",
+      96
+     ]
+    ]
+   ],
+   "11113211": [
+    [
+     "Table 1.4",
+     100,
+     "Arabana",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113212": [
+    [
+     "Table 1.4",
+     101,
+     "Bidjara",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113213": [
+    [
+     "Table 1.4",
+     102,
+     "Dieri",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113214": [
+    [
+     "Table 1.4",
+     103,
+     "Karuwali",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113215": [
+    [
+     "Table 1.4",
+     104,
+     "Kullilli",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113216": [
+    [
+     "Table 1.4",
+     105,
+     "Wangkangurru",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113299": [
+    [
+     "Table 1.4",
+     106,
+     "Karnic Languages, nec",
+     [
+      111132,
+      "Karnic  Languages",
+      100
+     ]
+    ]
+   ],
+   "11113311": [
+    [
+     "Table 1.4",
+     107,
+     "Jandai",
+     [
+      111133,
+      "Durubulic Languages",
+      107
+     ]
+    ]
+   ],
+   "11113312": [
+    [
+     "Table 1.4",
+     108,
+     "Yuggera",
+     [
+      111133,
+      "Durubulic Languages",
+      107
+     ]
+    ]
+   ],
+   "11113399": [
+    [
+     "Table 1.4",
+     109,
+     "Durubulic Languages, nec",
+     [
+      111133,
+      "Durubulic Languages",
+      107
+     ]
+    ]
+   ],
+   "11113411": [
+    [
+     "Table 1.4",
+     110,
+     "Gumbaynggir",
+     [
+      111134,
+      "Gumbaynggaric Languages",
+      110
+     ]
+    ]
+   ],
+   "11113412": [
+    [
+     "Table 1.4",
+     111,
+     "Yaygirr",
+     [
+      111134,
+      "Gumbaynggaric Languages",
+      110
+     ]
+    ]
+   ],
+   "11113511": [
+    [
+     "Table 1.4",
+     112,
+     "Bigambul",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113512": [
+    [
+     "Table 1.4",
+     113,
+     "Gamilaraay",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113513": [
+    [
+     "Table 1.4",
+     114,
+     "Ngiyampaa",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113514": [
+    [
+     "Table 1.4",
+     115,
+     "Wiradjuri",
+     [
+      111135,
+      "Wiradhuric Languages",
+      112
+     ]
+    ]
+   ],
+   "11113611": [
+    [
+     "Table 1.4",
+     116,
+     "Anaiwan",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113612": [
+    [
+     "Table 1.4",
+     117,
+     "Awabakal",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113613": [
+    [
+     "Table 1.4",
+     118,
+     "Darkinyung",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113614": [
+    [
+     "Table 1.4",
+     119,
+     "Dhanggatti",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113615": [
+    [
+     "Table 1.4",
+     120,
+     "Dharawal",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113616": [
+    [
+     "Table 1.4",
+     121,
+     "Dharug",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113617": [
+    [
+     "Table 1.4",
+     122,
+     "Dhurga",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113618": [
+    [
+     "Table 1.4",
+     123,
+     "Gathang (Birrbay/Worimi)",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113621": [
+    [
+     "Table 1.4",
+     124,
+     "Gundungurra/Gandangara",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113622": [
+    [
+     "Table 1.4",
+     125,
+     "Ngunawal",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113699": [
+    [
+     "Table 1.4",
+     126,
+     "Yuin-Kuric Languages, nec",
+     [
+      111136,
+      "Yuin-Kuric Languages",
+      116
+     ]
+    ]
+   ],
+   "11113711": [
+    [
+     "Table 1.4",
+     127,
+     "Djab Wurrung",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113712": [
+    [
+     "Table 1.4",
+     128,
+     "Keerray-Woorroong",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113713": [
+    [
+     "Table 1.4",
+     129,
+     "Wemba Wemba",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113714": [
+    [
+     "Table 1.4",
+     130,
+     "Wergaia",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113715": [
+    [
+     "Table 1.4",
+     131,
+     "Woiwurrung",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11113799": [
+    [
+     "Table 1.4",
+     132,
+     "Kulinic Languages, nec\n",
+     [
+      111137,
+      "Kulinic Languages",
+      127
+     ]
+    ]
+   ],
+   "11119911": [
+    [
+     "Table 1.4",
+     133,
+     "Kalaw Lagaw Ya",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119912": [
+    [
+     "Table 1.4",
+     134,
+     "Kalkatungu/Kalkadoon",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119913": [
+    [
+     "Table 1.4",
+     135,
+     "Kurnai",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119914": [
+    [
+     "Table 1.4",
+     136,
+     "Mununjali",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119915": [
+    [
+     "Table 1.4",
+     137,
+     "Muruwari",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119916": [
+    [
+     "Table 1.4",
+     138,
+     "Ngarrindjeri",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119917": [
+    [
+     "Table 1.4",
+     139,
+     "Paakantyi",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119918": [
+    [
+     "Table 1.4",
+     140,
+     "Warumungu",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119921": [
+    [
+     "Table 1.4",
+     141,
+     "Yanyuwa",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119922": [
+    [
+     "Table 1.4",
+     142,
+     "Yorta Yorta",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11119999": [
+    [
+     "Table 1.4",
+     143,
+     "Other Pama Nyungan Languages, nec\n",
+     [
+      111199,
+      "Other Pama Nyungan Languages",
+      133
+     ]
+    ]
+   ],
+   "11121111": [
+    [
+     "Table 1.4",
+     144,
+     "Bardi",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121112": [
+    [
+     "Table 1.4",
+     145,
+     "Jugun",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121113": [
+    [
+     "Table 1.4",
+     146,
+     "Nyikina",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121114": [
+    [
+     "Table 1.4",
+     147,
+     "Yawuru",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11121199": [
+    [
+     "Table 1.4",
+     148,
+     "Nyulnyulan Languages, nec",
+     [
+      111211,
+      "Nyulnyulan Languages",
+      144
+     ]
+    ]
+   ],
+   "11131111": [
+    [
+     "Table 1.4",
+     149,
+     "Bunuba",
+     [
+      111311,
+      "Bunabic Languages",
+      149
+     ]
+    ]
+   ],
+   "11131112": [
+    [
+     "Table 1.4",
+     150,
+     "Gooniyandi",
+     [
+      111311,
+      "Bunabic Languages",
+      149
+     ]
+    ]
+   ],
+   "11141111": [
+    [
+     "Table 1.4",
+     151,
+     "Ngarinyin",
+     [
+      111411,
+      "Worrorran Languages",
+      151
+     ]
+    ]
+   ],
+   "11141112": [
+    [
+     "Table 1.4",
+     152,
+     "Worrorra",
+     [
+      111411,
+      "Worrorran Languages",
+      151
+     ]
+    ]
+   ],
+   "11141113": [
+    [
+     "Table 1.4",
+     153,
+     "Wunambal",
+     [
+      111411,
+      "Worrorran Languages",
+      151
+     ]
+    ]
+   ],
+   "11151111": [
+    [
+     "Table 1.4",
+     154,
+     "Gija",
+     [
+      111511,
+      "Djeragan Languages",
+      154
+     ]
+    ]
+   ],
+   "11151112": [
+    [
+     "Table 1.4",
+     155,
+     "Miriwoong",
+     [
+      111511,
+      "Djeragan Languages",
+      154
+     ]
+    ]
+   ],
+   "11161111": [
+    [
+     "Table 1.4",
+     156,
+     "Jaminjung",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161112": [
+    [
+     "Table 1.4",
+     157,
+     "Jingulu",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161113": [
+    [
+     "Table 1.4",
+     158,
+     "Ngaliwurru",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161114": [
+    [
+     "Table 1.4",
+     159,
+     "Nungali",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11161115": [
+    [
+     "Table 1.4",
+     160,
+     "Wambayan",
+     [
+      111611,
+      "Mirndi Languages",
+      156
+     ]
+    ]
+   ],
+   "11171111": [
+    [
+     "Table 1.4",
+     161,
+     "Mari Ngarr",
+     [
+      111711,
+      "Bringen-Wagaydy Languages",
+      161
+     ]
+    ]
+   ],
+   "11171112": [
+    [
+     "Table 1.4",
+     162,
+     "Marramaninyshi",
+     [
+      111711,
+      "Bringen-Wagaydy Languages",
+      161
+     ]
+    ]
+   ],
+   "11171113": [
+    [
+     "Table 1.4",
+     163,
+     "Marrithiyel",
+     [
+      111711,
+      "Bringen-Wagaydy Languages",
+      161
+     ]
+    ]
+   ],
+   "11171211": [
+    [
+     "Table 1.4",
+     164,
+     "Murrinh Patha",
+     [
+      111712,
+      "Murrinh-Patha Languages",
+      164
+     ]
+    ]
+   ],
+   "11171212": [
+    [
+     "Table 1.4",
+     165,
+     "Ngan'gi",
+     [
+      111712,
+      "Murrinh-Patha Languages",
+      164
+     ]
+    ]
+   ],
+   "11179911": [
+    [
+     "Table 1.4",
+     166,
+     "Malak Malak",
+     [
+      111799,
+      "Other Daly Languages",
+      166
+     ]
+    ]
+   ],
+   "11179999": [
+    [
+     "Table 1.4",
+     167,
+     "Other Daly Languages, nec",
+     [
+      111799,
+      "Other Daly Languages",
+      166
+     ]
+    ]
+   ],
+   "11181111": [
+    [
+     "Table 1.4",
+     168,
+     "Gundjeihmi",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181112": [
+    [
+     "Table 1.4",
+     169,
+     "Kune",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181113": [
+    [
+     "Table 1.4",
+     170,
+     "Kuninjku",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181114": [
+    [
+     "Table 1.4",
+     171,
+     "Kunwinjku",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181115": [
+    [
+     "Table 1.4",
+     172,
+     "Mayali",
+     [
+      111811,
+      "Bininj Kunwok Languages",
+      168
+     ]
+    ]
+   ],
+   "11181211": [
+    [
+     "Table 1.4",
+     173,
+     "Anindilyakwa",
+     [
+      111812,
+      "Enindhilyagwa Languages",
+      173
+     ]
+    ]
+   ],
+   "11181212": [
+    [
+     "Table 1.4",
+     174,
+     "Ngandi",
+     [
+      111812,
+      "Enindhilyagwa Languages",
+      173
+     ]
+    ]
+   ],
+   "11181213": [
+    [
+     "Table 1.4",
+     175,
+     "Wubuy",
+     [
+      111812,
+      "Enindhilyagwa Languages",
+      173
+     ]
+    ]
+   ],
+   "11189911": [
+    [
+     "Table 1.4",
+     176,
+     "Dalabon",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189912": [
+    [
+     "Table 1.4",
+     177,
+     "Jawoyn",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189913": [
+    [
+     "Table 1.4",
+     178,
+     "Kunbarlang",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189914": [
+    [
+     "Table 1.4",
+     179,
+     "Ngalakgan",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189915": [
+    [
+     "Table 1.4",
+     180,
+     "Rembarrnga",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11189999": [
+    [
+     "Table 1.4",
+     181,
+     "Other Gunwinyguan Languages, nec",
+     [
+      111899,
+      "Other Gunwinyguan Languages",
+      176
+     ]
+    ]
+   ],
+   "11211111": [
+    [
+     "Table 1.4",
+     182,
+     "Amurdak",
+     [
+      112111,
+      "Iwaidjan Languages",
+      182
+     ]
+    ]
+   ],
+   "11211112": [
+    [
+     "Table 1.4",
+     183,
+     "Iwaidja",
+     [
+      112111,
+      "Iwaidjan Languages",
+      182
+     ]
+    ]
+   ],
+   "11211113": [
+    [
+     "Table 1.4",
+     184,
+     "Maung",
+     [
+      112111,
+      "Iwaidjan Languages",
+      182
+     ]
+    ]
+   ],
+   "11221111": [
+    [
+     "Table 1.4",
+     185,
+     "Burarra",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11221112": [
+    [
+     "Table 1.4",
+     186,
+     "Gurr-goni",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11221113": [
+    [
+     "Table 1.4",
+     187,
+     "Nakkara",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11221114": [
+    [
+     "Table 1.4",
+     188,
+     "Ndjébbana (Gunavidji)",
+     [
+      112211,
+      "Maningrida Languages",
+      185
+     ]
+    ]
+   ],
+   "11231111": [
+    [
+     "Table 1.4",
+     189,
+     "Garrwa",
+     [
+      112311,
+      "Garawan Languages ",
+      189
+     ]
+    ]
+   ],
+   "11231112": [
+    [
+     "Table 1.4",
+     190,
+     "Waanyi",
+     [
+      112311,
+      "Garawan Languages ",
+      189
+     ]
+    ]
+   ],
+   "11811111": [
+    [
+     "Table 1.4",
+     191,
+     "Cape York Creole",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811112": [
+    [
+     "Table 1.4",
+     192,
+     "Gurindji Kriol",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811113": [
+    [
+     "Table 1.4",
+     193,
+     "Kriol",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811114": [
+    [
+     "Table 1.4",
+     194,
+     "Lockhart River Creole",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811115": [
+    [
+     "Table 1.4",
+     195,
+     "Ngukurr Kriol",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811116": [
+    [
+     "Table 1.4",
+     196,
+     "Yumplatok",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811117": [
+    [
+     "Table 1.4",
+     197,
+     "Yarrie Lingo",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811198": [
+    [
+     "Table 1.4",
+     198,
+     "Aboriginal English, so described",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11811199": [
+    [
+     "Table 1.4",
+     199,
+     "New and Contact Languages, nec",
+     [
+      118111,
+      "New and Contact Languages",
+      191
+     ]
+    ]
+   ],
+   "11999911": [
+    [
+     "Table 1.4",
+     200,
+     "Alawa",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999912": [
+    [
+     "Table 1.4",
+     201,
+     "Larrakia",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999913": [
+    [
+     "Table 1.4",
+     202,
+     "Mangarrayi",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999914": [
+    [
+     "Table 1.4",
+     203,
+     "Marra",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999915": [
+    [
+     "Table 1.4",
+     204,
+     "Meriam Mir",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999916": [
+    [
+     "Table 1.4",
+     205,
+     "palawa kani",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999917": [
+    [
+     "Table 1.4",
+     206,
+     "Tiwi",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999918": [
+    [
+     "Table 1.4",
+     207,
+     "Wagiman",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999921": [
+    [
+     "Table 1.4",
+     208,
+     "Wardaman",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "11999999": [
+    [
+     "Table 1.4",
+     209,
+     "Other Aboriginal and Torres Strait Islander Languages, nec",
+     [
+      119999,
+      "Other Aboriginal and Torres Strait Islander Languages",
+      200
+     ]
+    ]
+   ],
+   "12111111": [
+    [
+     "Table 1.4",
+     210,
+     "Morisyen",
+     [
+      121111,
+      "French based Creoles",
+      210
+     ]
+    ]
+   ],
+   "12111112": [
+    [
+     "Table 1.4",
+     211,
+     "Seychelles Creole",
+     [
+      121111,
+      "French based Creoles",
+      210
+     ]
+    ]
+   ],
+   "12111198": [
+    [
+     "Table 1.4",
+     212,
+     "French creole, so described",
+     [
+      121111,
+      "French based Creoles",
+      210
+     ]
+    ]
+   ],
+   "12111211": [
+    [
+     "Table 1.4",
+     213,
+     "Krio",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111212": [
+    [
+     "Table 1.4",
+     214,
+     "Bislama",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111213": [
+    [
+     "Table 1.4",
+     215,
+     "Norf'k-Pitcairn",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111214": [
+    [
+     "Table 1.4",
+     216,
+     "Pijin",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12111215": [
+    [
+     "Table 1.4",
+     217,
+     "Tok Pisin (Neomelanesian)",
+     [
+      121112,
+      "English based Creoles",
+      213
+     ]
+    ]
+   ],
+   "12119997": [
+    [
+     "Table 1.4",
+     218,
+     "Portuguese creole, so described",
+     [
+      121199,
+      "Other Creoles",
+      218
+     ]
+    ]
+   ],
+   "12119998": [
+    [
+     "Table 1.4",
+     219,
+     "Spanish creole, so described",
+     [
+      121199,
+      "Other Creoles",
+      218
+     ]
+    ]
+   ],
+   "12119999": [
+    [
+     "Table 1.4",
+     220,
+     "Other Creoles, nec",
+     [
+      121199,
+      "Other Creoles",
+      218
+     ]
+    ]
+   ],
+   "12121111": [
+    [
+     "Table 1.4",
+     221,
+     "Liberian (Liberian English)",
+     [
+      121211,
+      "Pidgin Languages",
+      221
+     ]
+    ]
+   ],
+   "12121198": [
+    [
+     "Table 1.4",
+     222,
+     "Pidgin, so described",
+     [
+      121211,
+      "Pidgin Languages",
+      221
+     ]
+    ]
+   ],
+   "12121199": [
+    [
+     "Table 1.4",
+     223,
+     "Pidgins, nec",
+     [
+      121211,
+      "Pidgin Languages",
+      221
+     ]
+    ]
+   ],
+   "13111111": [
+    [
+     "Table 1.4",
+     224,
+     "Gaelic (Scotland)",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13111112": [
+    [
+     "Table 1.4",
+     225,
+     "Irish",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13111113": [
+    [
+     "Table 1.4",
+     226,
+     "Welsh",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13111199": [
+    [
+     "Table 1.4",
+     227,
+     "Insular Languages, nec",
+     [
+      131111,
+      "Insular Languages",
+      224
+     ]
+    ]
+   ],
+   "13121111": [
+    [
+     "Table 1.4",
+     228,
+     "Afrikaans",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121112": [
+    [
+     "Table 1.4",
+     229,
+     "Dutch",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121113": [
+    [
+     "Table 1.4",
+     230,
+     "English",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121114": [
+    [
+     "Table 1.4",
+     231,
+     "Frisian",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121115": [
+    [
+     "Table 1.4",
+     232,
+     "German",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121116": [
+    [
+     "Table 1.4",
+     233,
+     "Luxembourgish",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121117": [
+    [
+     "Table 1.4",
+     234,
+     "Yiddish",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121199": [
+    [
+     "Table 1.4",
+     235,
+     "West Germanic Languages, nec",
+     [
+      131211,
+      "West Germanic Languages",
+      228
+     ]
+    ]
+   ],
+   "13121211": [
+    [
+     "Table 1.4",
+     236,
+     "Danish",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121212": [
+    [
+     "Table 1.4",
+     237,
+     "Icelandic",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121213": [
+    [
+     "Table 1.4",
+     238,
+     "Norwegian",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121214": [
+    [
+     "Table 1.4",
+     239,
+     "Swedish",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13121299": [
+    [
+     "Table 1.4",
+     240,
+     "North Germanic Languages, nec",
+     [
+      131212,
+      "North Germanic Languages",
+      236
+     ]
+    ]
+   ],
+   "13131111": [
+    [
+     "Table 1.4",
+     241,
+     "Aromanian",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131112": [
+    [
+     "Table 1.4",
+     242,
+     "Catalan",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131113": [
+    [
+     "Table 1.4",
+     243,
+     "French",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131114": [
+    [
+     "Table 1.4",
+     244,
+     "Italian",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131115": [
+    [
+     "Table 1.4",
+     245,
+     "Portuguese",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131116": [
+    [
+     "Table 1.4",
+     246,
+     "Romanian",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13131117": [
+    [
+     "Table 1.4",
+     247,
+     "Spanish",
+     [
+      131311,
+      "Romance Languages",
+      241
+     ]
+    ]
+   ],
+   "13139911": [
+    [
+     "Table 1.4",
+     248,
+     "Latin",
+     [
+      131399,
+      "Other Italic Languages",
+      248
+     ]
+    ]
+   ],
+   "13139999": [
+    [
+     "Table 1.4",
+     249,
+     "Other Italic Languages, nec",
+     [
+      131399,
+      "Other Italic Languages",
+      248
+     ]
+    ]
+   ],
+   "13141111": [
+    [
+     "Table 1.4",
+     250,
+     "Greek",
+     [
+      131411,
+      "Greek Languages",
+      250
+     ]
+    ]
+   ],
+   "13141199": [
+    [
+     "Table 1.4",
+     251,
+     "Greek Languages, nec",
+     [
+      131411,
+      "Greek Languages",
+      250
+     ]
+    ]
+   ],
+   "13151111": [
+    [
+     "Table 1.4",
+     252,
+     "Latvian",
+     [
+      131511,
+      "Baltic Languages",
+      252
+     ]
+    ]
+   ],
+   "13151112": [
+    [
+     "Table 1.4",
+     253,
+     "Lithuanian",
+     [
+      131511,
+      "Baltic Languages",
+      252
+     ]
+    ]
+   ],
+   "13151211": [
+    [
+     "Table 1.4",
+     254,
+     "Belorussian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151212": [
+    [
+     "Table 1.4",
+     255,
+     "Bosnian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151213": [
+    [
+     "Table 1.4",
+     256,
+     "Bulgarian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151214": [
+    [
+     "Table 1.4",
+     257,
+     "Croatian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151215": [
+    [
+     "Table 1.4",
+     258,
+     "Czech",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151216": [
+    [
+     "Table 1.4",
+     259,
+     "Macedonian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151217": [
+    [
+     "Table 1.4",
+     260,
+     "Polish",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151218": [
+    [
+     "Table 1.4",
+     261,
+     "Russian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151221": [
+    [
+     "Table 1.4",
+     262,
+     "Serbian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151222": [
+    [
+     "Table 1.4",
+     263,
+     "Slovak",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151223": [
+    [
+     "Table 1.4",
+     264,
+     "Slovene",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13151224": [
+    [
+     "Table 1.4",
+     265,
+     "Ukrainian",
+     [
+      131512,
+      "Slavic Languages",
+      254
+     ]
+    ]
+   ],
+   "13159997": [
+    [
+     "Table 1.4",
+     266,
+     "Czechoslovakian, so described",
+     [
+      131599,
+      "Other Balto-Slavic Languages",
+      266
+     ]
+    ]
+   ],
+   "13159998": [
+    [
+     "Table 1.4",
+     267,
+     "Serbo-Croatian/Yugoslavian, so described",
+     [
+      131599,
+      "Other Balto-Slavic Languages",
+      266
+     ]
+    ]
+   ],
+   "13159999": [
+    [
+     "Table 1.4",
+     268,
+     "Other Balto-Slavic Languages, nec",
+     [
+      131599,
+      "Other Balto-Slavic Languages",
+      266
+     ]
+    ]
+   ],
+   "13161111": [
+    [
+     "Table 1.4",
+     269,
+     "Balochi",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161112": [
+    [
+     "Table 1.4",
+     270,
+     "Dari",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161113": [
+    [
+     "Table 1.4",
+     271,
+     "Hazaragi",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161114": [
+    [
+     "Table 1.4",
+     272,
+     "Northern Kurdish (Kurmanji)",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161115": [
+    [
+     "Table 1.4",
+     273,
+     "Pashto",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161116": [
+    [
+     "Table 1.4",
+     274,
+     "Persian (excluding Dari)",
+     [
+      131611,
+      "Iranian Languages",
+      269
+     ]
+    ]
+   ],
+   "13161211": [
+    [
+     "Table 1.4",
+     275,
+     "Assamese",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161212": [
+    [
+     "Table 1.4",
+     276,
+     "Bengali",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161213": [
+    [
+     "Table 1.4",
+     277,
+     "Dhivehi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161214": [
+    [
+     "Table 1.4",
+     278,
+     "Fiji Hindi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161215": [
+    [
+     "Table 1.4",
+     279,
+     "Gujarati",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161216": [
+    [
+     "Table 1.4",
+     280,
+     "Haryanvi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161217": [
+    [
+     "Table 1.4",
+     281,
+     "Hindi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161218": [
+    [
+     "Table 1.4",
+     282,
+     "Kashmiri",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161221": [
+    [
+     "Table 1.4",
+     283,
+     "Konkani",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161222": [
+    [
+     "Table 1.4",
+     284,
+     "Marathi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161223": [
+    [
+     "Table 1.4",
+     285,
+     "Nepali",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161224": [
+    [
+     "Table 1.4",
+     286,
+     "Oriya",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161225": [
+    [
+     "Table 1.4",
+     287,
+     "Punjabi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161226": [
+    [
+     "Table 1.4",
+     288,
+     "Rohingya",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161227": [
+    [
+     "Table 1.4",
+     289,
+     "Romany",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161228": [
+    [
+     "Table 1.4",
+     290,
+     "Sindhi",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161231": [
+    [
+     "Table 1.4",
+     291,
+     "Sinhalese",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13161232": [
+    [
+     "Table 1.4",
+     292,
+     "Urdu",
+     [
+      131612,
+      "Indo-Aryan Languages",
+      275
+     ]
+    ]
+   ],
+   "13169999": [
+    [
+     "Table 1.4",
+     293,
+     "Other Indo-Iranian Languages, nec",
+     [
+      131699,
+      "Other Indo-Iranian Languages",
+      293
+     ]
+    ]
+   ],
+   "13999911": [
+    [
+     "Table 1.4",
+     294,
+     "Albanian",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "13999912": [
+    [
+     "Table 1.4",
+     295,
+     "Armenian",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "13999998": [
+    [
+     "Table 1.4",
+     296,
+     "Swiss, so described",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "13999999": [
+    [
+     "Table 1.4",
+     297,
+     "Other Indo-European Languages, nec",
+     [
+      139999,
+      "Other Indo-European Languages",
+      294
+     ]
+    ]
+   ],
+   "14111111": [
+    [
+     "Table 1.4",
+     298,
+     "Estonian",
+     [
+      141111,
+      "Finnic Languages",
+      298
+     ]
+    ]
+   ],
+   "14111112": [
+    [
+     "Table 1.4",
+     299,
+     "Finnish",
+     [
+      141111,
+      "Finnic Languages",
+      298
+     ]
+    ]
+   ],
+   "14999911": [
+    [
+     "Table 1.4",
+     300,
+     "Hungarian",
+     [
+      149999,
+      "Other Uralic Languages",
+      300
+     ]
+    ]
+   ],
+   "14999999": [
+    [
+     "Table 1.4",
+     301,
+     "Other Uralic Languages, nec",
+     [
+      149999,
+      "Other Uralic Languages",
+      300
+     ]
+    ]
+   ],
+   "15111111": [
+    [
+     "Table 1.4",
+     302,
+     "Arabic",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111112": [
+    [
+     "Table 1.4",
+     303,
+     "Assyrian Neo-Aramaic",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111113": [
+    [
+     "Table 1.4",
+     304,
+     "Chaldean Neo-Aramaic",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111114": [
+    [
+     "Table 1.4",
+     305,
+     "Hebrew",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111115": [
+    [
+     "Table 1.4",
+     306,
+     "Maltese",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111116": [
+    [
+     "Table 1.4",
+     307,
+     "Mandaean (Mandaic)",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111117": [
+    [
+     "Table 1.4",
+     308,
+     "Syriac",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111199": [
+    [
+     "Table 1.4",
+     309,
+     "Central Semitic Languages, nec",
+     [
+      151111,
+      "Central Semitic Languages",
+      302
+     ]
+    ]
+   ],
+   "15111211": [
+    [
+     "Table 1.4",
+     310,
+     "Amharic",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111212": [
+    [
+     "Table 1.4",
+     311,
+     "Harari",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111213": [
+    [
+     "Table 1.4",
+     312,
+     "Tigre",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111214": [
+    [
+     "Table 1.4",
+     313,
+     "Tigrinya",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15111299": [
+    [
+     "Table 1.4",
+     314,
+     "South Semitic Languages, nec",
+     [
+      151112,
+      "South Semitic Languages",
+      310
+     ]
+    ]
+   ],
+   "15121111": [
+    [
+     "Table 1.4",
+     315,
+     "Oromo",
+     [
+      151211,
+      "East Cushitic Languages",
+      315
+     ]
+    ]
+   ],
+   "15121112": [
+    [
+     "Table 1.4",
+     316,
+     "Somali",
+     [
+      151211,
+      "East Cushitic Languages",
+      315
+     ]
+    ]
+   ],
+   "15129999": [
+    [
+     "Table 1.4",
+     317,
+     "Other Cushitic Languages, nec",
+     [
+      151299,
+      "Other Cushitic Languages",
+      317
+     ]
+    ]
+   ],
+   "15999911": [
+    [
+     "Table 1.4",
+     318,
+     "Hausa",
+     [
+      159999,
+      "Other Afro-Asiatic Languages",
+      318
+     ]
+    ]
+   ],
+   "15999999": [
+    [
+     "Table 1.4",
+     319,
+     "Other Afro-Asiatic Languages, nec",
+     [
+      159999,
+      "Other Afro-Asiatic Languages",
+      318
+     ]
+    ]
+   ],
+   "16111111": [
+    [
+     "Table 1.4",
+     320,
+     "Azeri",
+     [
+      161111,
+      "Southern Turkic Languages",
+      320
+     ]
+    ]
+   ],
+   "16111112": [
+    [
+     "Table 1.4",
+     321,
+     "Turkish",
+     [
+      161111,
+      "Southern Turkic Languages",
+      320
+     ]
+    ]
+   ],
+   "16111113": [
+    [
+     "Table 1.4",
+     322,
+     "Turkmen",
+     [
+      161111,
+      "Southern Turkic Languages",
+      320
+     ]
+    ]
+   ],
+   "16121111": [
+    [
+     "Table 1.4",
+     323,
+     "Uyghur",
+     [
+      161211,
+      "Eastern Turkic Languages",
+      323
+     ]
+    ]
+   ],
+   "16121112": [
+    [
+     "Table 1.4",
+     324,
+     "Uzbek",
+     [
+      161211,
+      "Eastern Turkic Languages",
+      323
+     ]
+    ]
+   ],
+   "16999911": [
+    [
+     "Table 1.4",
+     325,
+     "Tatar",
+     [
+      169999,
+      "Other Turkic Languages",
+      325
+     ]
+    ]
+   ],
+   "16999999": [
+    [
+     "Table 1.4",
+     326,
+     "Other Turkic Languages, nec",
+     [
+      169999,
+      "Other Turkic Languages",
+      325
+     ]
+    ]
+   ],
+   "17111111": [
+    [
+     "Table 1.4",
+     327,
+     "Akan",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111112": [
+    [
+     "Table 1.4",
+     328,
+     "Bassa",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111113": [
+    [
+     "Table 1.4",
+     329,
+     "Bemba",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111114": [
+    [
+     "Table 1.4",
+     330,
+     "Edo",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111115": [
+    [
+     "Table 1.4",
+     331,
+     "Ewe",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111116": [
+    [
+     "Table 1.4",
+     332,
+     "Ga",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111117": [
+    [
+     "Table 1.4",
+     333,
+     "Igbo",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111118": [
+    [
+     "Table 1.4",
+     334,
+     "Kikuyu",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111121": [
+    [
+     "Table 1.4",
+     335,
+     "Kinyarwanda (Rwanda)",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111122": [
+    [
+     "Table 1.4",
+     336,
+     "Kirundi (Rundi)",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111123": [
+    [
+     "Table 1.4",
+     337,
+     "Krahn",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111124": [
+    [
+     "Table 1.4",
+     338,
+     "Lingala",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111125": [
+    [
+     "Table 1.4",
+     339,
+     "Luganda",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111126": [
+    [
+     "Table 1.4",
+     340,
+     "Ndebele",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111127": [
+    [
+     "Table 1.4",
+     341,
+     "Nyanja (Chichewa)",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111128": [
+    [
+     "Table 1.4",
+     342,
+     "Shona",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111131": [
+    [
+     "Table 1.4",
+     343,
+     "Swahili",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111132": [
+    [
+     "Table 1.4",
+     344,
+     "Tswana",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111133": [
+    [
+     "Table 1.4",
+     345,
+     "Xhosa",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111134": [
+    [
+     "Table 1.4",
+     346,
+     "Yoruba",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17111135": [
+    [
+     "Table 1.4",
+     347,
+     "Zulu",
+     [
+      171111,
+      "Volta Congo Languages",
+      327
+     ]
+    ]
+   ],
+   "17119911": [
+    [
+     "Table 1.4",
+     348,
+     "Fulfulde",
+     [
+      171199,
+      "Other Atlantic Congo Languages",
+      348
+     ]
+    ]
+   ],
+   "17119912": [
+    [
+     "Table 1.4",
+     349,
+     "Kissi",
+     [
+      171199,
+      "Other Atlantic Congo Languages",
+      348
+     ]
+    ]
+   ],
+   "17119999": [
+    [
+     "Table 1.4",
+     350,
+     "Other Atlantic Congo Languages, nec",
+     [
+      171199,
+      "Other Atlantic Congo Languages",
+      348
+     ]
+    ]
+   ],
+   "17121112": [
+    [
+     "Table 1.4",
+     351,
+     "Kpelle",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ],
+    [
+     "Table 1.4",
+     357,
+     "Maan",
+     [
+      171212,
+      "Eastern Mande Languages",
+      356
+     ]
+    ]
+   ],
+   "17121113": [
+    [
+     "Table 1.4",
+     352,
+     "Loma (Lorma)",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121114": [
+    [
+     "Table 1.4",
+     353,
+     "Mandinka",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121115": [
+    [
+     "Table 1.4",
+     354,
+     "Mende",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ]
+   ],
+   "17121199": [
+    [
+     "Table 1.4",
+     355,
+     "Western Mande Languages, nec",
+     [
+      171211,
+      "Western Mande Languages",
+      351
+     ]
+    ],
+    [
+     "Table 1.4",
+     358,
+     "Eastern Mande Languages, nec",
+     [
+      171212,
+      "Eastern Mande Languages",
+      356
+     ]
+    ]
+   ],
+   "17121111": [
+    [
+     "Table 1.4",
+     356,
+     "Dan (Gio-Dan)",
+     [
+      171212,
+      "Eastern Mande Languages",
+      356
+     ]
+    ]
+   ],
+   "17999911": [
+    [
+     "Table 1.4",
+     359,
+     "Moro (Nuba Moro)",
+     [
+      179999,
+      "Other Niger Congo Languages",
+      359
+     ]
+    ]
+   ],
+   "17999999": [
+    [
+     "Table 1.4",
+     360,
+     "Other Niger Congo Languages, nec",
+     [
+      179999,
+      "Other Niger Congo Languages",
+      359
+     ]
+    ]
+   ],
+   "18111111": [
+    [
+     "Table 1.4",
+     361,
+     "Acholi",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111112": [
+    [
+     "Table 1.4",
+     362,
+     "Anuak",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111113": [
+    [
+     "Table 1.4",
+     363,
+     "Bari",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111114": [
+    [
+     "Table 1.4",
+     364,
+     "Dinka",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111115": [
+    [
+     "Table 1.4",
+     365,
+     "Luo",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111116": [
+    [
+     "Table 1.4",
+     366,
+     "Madi",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111117": [
+    [
+     "Table 1.4",
+     367,
+     "Nuer",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18111118": [
+    [
+     "Table 1.4",
+     368,
+     "Shilluk",
+     [
+      181111,
+      "Satellite Core Languages",
+      361
+     ]
+    ]
+   ],
+   "18999999": [
+    [
+     "Table 1.4",
+     369,
+     "Other Nilo-Saharan Languages, nec",
+     [
+      189999,
+      "Other Nilo-Saharan Languages",
+      369
+     ]
+    ]
+   ],
+   "21111111": [
+    [
+     "Table 1.4",
+     370,
+     "Kannada",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21111112": [
+    [
+     "Table 1.4",
+     371,
+     "Malayalam",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21111113": [
+    [
+     "Table 1.4",
+     372,
+     "Tamil",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21111114": [
+    [
+     "Table 1.4",
+     373,
+     "Tulu",
+     [
+      211111,
+      "Southern Dravidian Languages",
+      370
+     ]
+    ]
+   ],
+   "21999911": [
+    [
+     "Table 1.4",
+     374,
+     "Telugu",
+     [
+      219999,
+      "Other Dravidian Languages",
+      374
+     ]
+    ]
+   ],
+   "21999999": [
+    [
+     "Table 1.4",
+     375,
+     "Other Dravidian Languages, nec",
+     [
+      219999,
+      "Other Dravidian Languages",
+      374
+     ]
+    ]
+   ],
+   "22111111": [
+    [
+     "Table 1.4",
+     376,
+     "Basque",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111112": [
+    [
+     "Table 1.4",
+     377,
+     "Georgian",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111113": [
+    [
+     "Table 1.4",
+     378,
+     "Japanese",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111114": [
+    [
+     "Table 1.4",
+     379,
+     "Korean",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "22111115": [
+    [
+     "Table 1.4",
+     380,
+     "Mongolian",
+     [
+      221111,
+      "Language isolates",
+      376
+     ]
+    ]
+   ],
+   "23111111": [
+    [
+     "Table 1.4",
+     381,
+     "Hakka",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111112": [
+    [
+     "Table 1.4",
+     382,
+     "Mandarin",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111113": [
+    [
+     "Table 1.4",
+     383,
+     "Min Nan (Teochew)",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111114": [
+    [
+     "Table 1.4",
+     384,
+     "Wu (Shanghainese)",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111115": [
+    [
+     "Table 1.4",
+     385,
+     "Yue (Cantonese)",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23111199": [
+    [
+     "Table 1.4",
+     386,
+     "Chinese Languages, nec",
+     [
+      231111,
+      "Chinese Languages",
+      381
+     ]
+    ]
+   ],
+   "23121111": [
+    [
+     "Table 1.4",
+     387,
+     "Falam Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121112": [
+    [
+     "Table 1.4",
+     388,
+     "Hakha Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121113": [
+    [
+     "Table 1.4",
+     389,
+     "Kachin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121114": [
+    [
+     "Table 1.4",
+     390,
+     "Matu Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121115": [
+    [
+     "Table 1.4",
+     391,
+     "Mizo",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121116": [
+    [
+     "Table 1.4",
+     392,
+     "Siyin Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121117": [
+    [
+     "Table 1.4",
+     393,
+     "Tedim Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121118": [
+    [
+     "Table 1.4",
+     394,
+     "Zophei",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121121": [
+    [
+     "Table 1.4",
+     395,
+     "Zotung Chin",
+     [
+      231211,
+      "Kuki Chin Languages",
+      387
+     ]
+    ]
+   ],
+   "23121211": [
+    [
+     "Table 1.4",
+     396,
+     "Karenni",
+     [
+      231212,
+      "Karenic Languages",
+      396
+     ]
+    ]
+   ],
+   "23121212": [
+    [
+     "Table 1.4",
+     397,
+     "Pwo Karen",
+     [
+      231212,
+      "Karenic Languages",
+      396
+     ]
+    ]
+   ],
+   "23121213": [
+    [
+     "Table 1.4",
+     398,
+     "S'gaw Karen",
+     [
+      231212,
+      "Karenic Languages",
+      396
+     ]
+    ]
+   ],
+   "23121311": [
+    [
+     "Table 1.4",
+     399,
+     "Dzongkha",
+     [
+      231213,
+      "Western Tibeto-Burman Languages",
+      399
+     ]
+    ]
+   ],
+   "23121312": [
+    [
+     "Table 1.4",
+     400,
+     "Central Tibetan",
+     [
+      231213,
+      "Western Tibeto-Burman Languages",
+      399
+     ]
+    ]
+   ],
+   "23129911": [
+    [
+     "Table 1.4",
+     401,
+     "Burmese",
+     [
+      231299,
+      "Other Tibeto-Burman Languages",
+      401
+     ]
+    ]
+   ],
+   "23129999": [
+    [
+     "Table 1.4",
+     402,
+     "Other Tibeto-Burman Languages, nec",
+     [
+      231299,
+      "Other Tibeto-Burman Languages",
+      401
+     ]
+    ]
+   ],
+   "24111111": [
+    [
+     "Table 1.4",
+     403,
+     "Hmong",
+     [
+      241111,
+      "Hmong-Mien Languages",
+      403
+     ]
+    ]
+   ],
+   "24111199": [
+    [
+     "Table 1.4",
+     404,
+     "Hmong-Mien Languages, nec",
+     [
+      241111,
+      "Hmong-Mien Languages",
+      403
+     ]
+    ]
+   ],
+   "25111111": [
+    [
+     "Table 1.4",
+     405,
+     "Khmer",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "25111112": [
+    [
+     "Table 1.4",
+     406,
+     "Mon",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "25111113": [
+    [
+     "Table 1.4",
+     407,
+     "Vietnamese",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "25111199": [
+    [
+     "Table 1.4",
+     408,
+     "Austro-Asiatic Languages, nec",
+     [
+      251111,
+      "Austro-Asiatic Languages",
+      405
+     ]
+    ]
+   ],
+   "26111111": [
+    [
+     "Table 1.4",
+     409,
+     "Lao",
+     [
+      261111,
+      "Kra-Dai Languages",
+      409
+     ]
+    ]
+   ],
+   "26111112": [
+    [
+     "Table 1.4",
+     410,
+     "Thai",
+     [
+      261111,
+      "Kra-Dai Languages",
+      409
+     ]
+    ]
+   ],
+   "26119999": [
+    [
+     "Table 1.4",
+     411,
+     "Other Kra-Dai Languages, nec",
+     [
+      261111,
+      "Kra-Dai Languages",
+      409
+     ]
+    ]
+   ],
+   "27111111": [
+    [
+     "Table 1.4",
+     412,
+     "Bikol",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111112": [
+    [
+     "Table 1.4",
+     413,
+     "Bisaya",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111113": [
+    [
+     "Table 1.4",
+     414,
+     "Cebuano",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111114": [
+    [
+     "Table 1.4",
+     415,
+     "Filipino",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111115": [
+    [
+     "Table 1.4",
+     416,
+     "Tagalog",
+     [
+      271111,
+      "Greater Central Philippine Languages",
+      412
+     ]
+    ]
+   ],
+   "27111211": [
+    [
+     "Table 1.4",
+     417,
+     "IIocano",
+     [
+      271112,
+      "Northern Luzon Languages",
+      417
+     ]
+    ]
+   ],
+   "27111212": [
+    [
+     "Table 1.4",
+     418,
+     "Ilonggo (Hiligaynon)",
+     [
+      271112,
+      "Northern Luzon Languages",
+      417
+     ]
+    ]
+   ],
+   "27111311": [
+    [
+     "Table 1.4",
+     419,
+     "Acehnese",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111312": [
+    [
+     "Table 1.4",
+     420,
+     "Iban",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111313": [
+    [
+     "Table 1.4",
+     421,
+     "Indonesian",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111314": [
+    [
+     "Table 1.4",
+     422,
+     "Malay",
+     [
+      271113,
+      "Malayo-Chamic Languages",
+      419
+     ]
+    ]
+   ],
+   "27111411": [
+    [
+     "Table 1.4",
+     423,
+     "Fijian",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111412": [
+    [
+     "Table 1.4",
+     424,
+     "Kiribati",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111413": [
+    [
+     "Table 1.4",
+     425,
+     "Cook Islands Maori",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111414": [
+    [
+     "Table 1.4",
+     426,
+     "Māori (New Zealand)",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111415": [
+    [
+     "Table 1.4",
+     427,
+     "Meto",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111416": [
+    [
+     "Table 1.4",
+     428,
+     "Motu (Hiri Motu)",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111417": [
+    [
+     "Table 1.4",
+     429,
+     "Nauruan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111418": [
+    [
+     "Table 1.4",
+     430,
+     "Niue",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111421": [
+    [
+     "Table 1.4",
+     431,
+     "Rotuman",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111422": [
+    [
+     "Table 1.4",
+     432,
+     "Samoan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111423": [
+    [
+     "Table 1.4",
+     433,
+     "Tetun",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111424": [
+    [
+     "Table 1.4",
+     434,
+     "Tokelauan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111425": [
+    [
+     "Table 1.4",
+     435,
+     "Tongan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27111426": [
+    [
+     "Table 1.4",
+     436,
+     "Tuvaluan",
+     [
+      271114,
+      "Central-Eastern Malayo-Polynesian Languages",
+      423
+     ]
+    ]
+   ],
+   "27119911": [
+    [
+     "Table 1.4",
+     437,
+     "Balinese",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27119912": [
+    [
+     "Table 1.4",
+     438,
+     "Javanese",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27119913": [
+    [
+     "Table 1.4",
+     439,
+     "Pampangan",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27119999": [
+    [
+     "Table 1.4",
+     440,
+     "Other Malayo-Polynesian Languages, nec",
+     [
+      271199,
+      "Other Malayo-Polynesian Languages",
+      437
+     ]
+    ]
+   ],
+   "27999999": [
+    [
+     "Table 1.4",
+     441,
+     "Other Austronesian Languages, nec",
+     [
+      279999,
+      "Other Austronesian Languages",
+      441
+     ]
+    ]
+   ],
+   "91111111": [
+    [
+     "Table 1.4",
+     442,
+     "American Languages",
+     [
+      911111,
+      "Other Languages",
+      442
+     ]
+    ]
+   ],
+   "91111198": [
+    [
+     "Table 1.4",
+     443,
+     "Cypriot, so described",
+     [
+      911111,
+      "Other Languages",
+      442
+     ]
+    ]
+   ],
+   "91111199": [
+    [
+     "Table 1.4",
+     444,
+     "Other Languages, nec",
+     [
+      911111,
+      "Other Languages",
+      442
+     ]
+    ]
+   ],
+   "91711111": [
+    [
+     "Table 1.4",
+     445,
+     "Auslan",
+     [
+      917111,
+      "Sign Languages",
+      445
+     ]
+    ]
+   ],
+   "91711112": [
+    [
+     "Table 1.4",
+     446,
+     "Key Word Sign Australia",
+     [
+      917111,
+      "Sign Languages",
+      445
+     ]
+    ]
+   ],
+   "91711199": [
+    [
+     "Table 1.4",
+     447,
+     "Sign Languages, nec",
+     [
+      917111,
+      "Sign Languages",
+      445
+     ]
+    ]
+   ],
+   "91981111": [
+    [
+     "Table 1.4",
+     448,
+     "Invented Languages",
+     [
+      919811,
+      "Invented Languages",
+      448
+     ]
+    ]
+   ],
+   "91991111": [
+    [
+     "Table 1.4",
+     449,
+     "Non verbal, so described",
+     [
+      919911,
+      "Non verbal, so described",
+      449
+     ]
+    ]
+   ],
+   "00000000": [
+    [
+     "Table 2",
+     5,
+     "Inadequately Described",
+     null
+    ]
+   ],
+   "00000002": [
+    [
+     "Table 2",
+     6,
+     "Not Stated",
+     null
+    ]
+   ],
+   "11110000": [
+    [
+     "Table 2",
+     7,
+     "Pama-Nyungan Languages, nfd",
+     null
+    ]
+   ],
+   "11111100": [
+    [
+     "Table 2",
+     8,
+     "Thura-Yura Languages, nfd",
+     null
+    ]
+   ],
+   "11111200": [
+    [
+     "Table 2",
+     9,
+     "South West Languages, Western Desert, nfd",
+     null
+    ]
+   ],
+   "11111300": [
+    [
+     "Table 2",
+     10,
+     "South West Languages, Coastal and Inland Ngayarta, nfd",
+     null
+    ]
+   ],
+   "11111400": [
+    [
+     "Table 2",
+     11,
+     "South West Languages, Marngu, nfd",
+     null
+    ]
+   ],
+   "11111500": [
+    [
+     "Table 2",
+     12,
+     "South West Languages, Northern Desert Fringe, nfd",
+     null
+    ]
+   ],
+   "11111600": [
+    [
+     "Table 2",
+     13,
+     "Other South West Languages, nfd",
+     null
+    ]
+   ],
+   "11111700": [
+    [
+     "Table 2",
+     14,
+     "Wadjari Languages, nfd",
+     null
+    ]
+   ],
+   "11111800": [
+    [
+     "Table 2",
+     15,
+     "Arandic Languages, nfd",
+     null
+    ]
+   ],
+   "11112100": [
+    [
+     "Table 2",
+     16,
+     "Yolngu Languages, nfd",
+     null
+    ]
+   ],
+   "11112200": [
+    [
+     "Table 2",
+     17,
+     "Tangic Languages, nfd",
+     null
+    ]
+   ],
+   "11112300": [
+    [
+     "Table 2",
+     18,
+     "Bandjalangic Languages, nfd",
+     null
+    ]
+   ],
+   "11112400": [
+    [
+     "Table 2",
+     19,
+     "Paman Languages, nfd",
+     null
+    ]
+   ],
+   "11112500": [
+    [
+     "Table 2",
+     20,
+     "Yalandyic Languages, nfd",
+     null
+    ]
+   ],
+   "11112600": [
+    [
+     "Table 2",
+     21,
+     "Yidinyic Languages, nfd",
+     null
+    ]
+   ],
+   "11112700": [
+    [
+     "Table 2",
+     22,
+     "Dyirbalic Languages, nfd",
+     null
+    ]
+   ],
+   "11112800": [
+    [
+     "Table 2",
+     23,
+     "Maric Languages, nfd",
+     null
+    ]
+   ],
+   "11113100": [
+    [
+     "Table 2",
+     24,
+     "Waka-Kabic Languages, nfd",
+     null
+    ]
+   ],
+   "11113200": [
+    [
+     "Table 2",
+     25,
+     "Karnic  Languages, nfd",
+     null
+    ]
+   ],
+   "11113300": [
+    [
+     "Table 2",
+     26,
+     "Durubulic Languages, nfd",
+     null
+    ]
+   ],
+   "11113400": [
+    [
+     "Table 2",
+     27,
+     "Gumbaynggaric Languages, nfd",
+     null
+    ]
+   ],
+   "11113500": [
+    [
+     "Table 2",
+     28,
+     "Wiradhuric Languages, nfd",
+     null
+    ]
+   ],
+   "11113600": [
+    [
+     "Table 2",
+     29,
+     "Yuin-Kuric Languages, nfd",
+     null
+    ]
+   ],
+   "11113700": [
+    [
+     "Table 2",
+     30,
+     "Kulinic Languages, nfd",
+     null
+    ]
+   ],
+   "11119900": [
+    [
+     "Table 2",
+     31,
+     "Other Pama Nyungan Languages, nfd",
+     null
+    ]
+   ],
+   "11121100": [
+    [
+     "Table 2",
+     32,
+     "Nyulnyulan Languages, nfd",
+     null
+    ]
+   ],
+   "11131100": [
+    [
+     "Table 2",
+     33,
+     "Bunabic Languages, nfd",
+     null
+    ]
+   ],
+   "11141100": [
+    [
+     "Table 2",
+     34,
+     "Worrorran Languages, nfd",
+     null
+    ]
+   ],
+   "11151100": [
+    [
+     "Table 2",
+     35,
+     "Djeragan Languages, nfd",
+     null
+    ]
+   ],
+   "11161100": [
+    [
+     "Table 2",
+     36,
+     "Mirndi Languages, nfd",
+     null
+    ]
+   ],
+   "11170000": [
+    [
+     "Table 2",
+     37,
+     "Daly Languages, nfd",
+     null
+    ]
+   ],
+   "11171100": [
+    [
+     "Table 2",
+     38,
+     "Bringen-Wagaydy Languages, nfd",
+     null
+    ]
+   ],
+   "11171200": [
+    [
+     "Table 2",
+     39,
+     "Murrinh-Patha Languages, nfd",
+     null
+    ]
+   ],
+   "11179900": [
+    [
+     "Table 2",
+     40,
+     "Other Daly Languages, nfd",
+     null
+    ]
+   ],
+   "11180000": [
+    [
+     "Table 2",
+     41,
+     "Gunwinyguan Languages, nfd",
+     null
+    ]
+   ],
+   "11181100": [
+    [
+     "Table 2",
+     42,
+     "Bininj Kunwok Languages, nfd",
+     null
+    ]
+   ],
+   "11181200": [
+    [
+     "Table 2",
+     43,
+     "Enindhilyagwa Languages, nfd",
+     null
+    ]
+   ],
+   "11189900": [
+    [
+     "Table 2",
+     44,
+     "Other Gunwinyguan Languages, nfd",
+     null
+    ]
+   ],
+   "11211100": [
+    [
+     "Table 2",
+     45,
+     "Iwaidjan Languages, nfd",
+     null
+    ]
+   ],
+   "11221100": [
+    [
+     "Table 2",
+     46,
+     "Maningrida Languages, nfd",
+     null
+    ]
+   ],
+   "11230000": [
+    [
+     "Table 2",
+     47,
+     "Yanyi Languages, nfd",
+     null
+    ]
+   ],
+   "11231100": [
+    [
+     "Table 2",
+     48,
+     "Garawan Languages, nfd",
+     null
+    ]
+   ],
+   "11811100": [
+    [
+     "Table 2",
+     49,
+     "New and Contact Languages, nfd",
+     null
+    ]
+   ],
+   "11999900": [
+    [
+     "Table 2",
+     50,
+     "Other Aboriginal and Torres Strait Islander Languages, nfd",
+     null
+    ]
+   ],
+   "12110000": [
+    [
+     "Table 2",
+     51,
+     "Creoles, nfd",
+     null
+    ]
+   ],
+   "12111100": [
+    [
+     "Table 2",
+     52,
+     "French based Creoles, nfd",
+     null
+    ]
+   ],
+   "12111200": [
+    [
+     "Table 2",
+     53,
+     "English based Creoles, nfd",
+     null
+    ]
+   ],
+   "12119900": [
+    [
+     "Table 2",
+     54,
+     "Other Creoles, nfd",
+     null
+    ]
+   ],
+   "12121100": [
+    [
+     "Table 2",
+     55,
+     "Pidgin Languages, nfd",
+     null
+    ]
+   ],
+   "13110000": [
+    [
+     "Table 2",
+     56,
+     "Celtic Languages, nfd",
+     null
+    ]
+   ],
+   "13111100": [
+    [
+     "Table 2",
+     57,
+     "Insular Languages, nfd",
+     null
+    ]
+   ],
+   "13120000": [
+    [
+     "Table 2",
+     58,
+     "Germanic Languages, nfd",
+     null
+    ]
+   ],
+   "13121100": [
+    [
+     "Table 2",
+     59,
+     "West Germanic Languages, nfd",
+     null
+    ]
+   ],
+   "13121200": [
+    [
+     "Table 2",
+     60,
+     "North Germanic Languages, nfd",
+     null
+    ]
+   ],
+   "13130000": [
+    [
+     "Table 2",
+     61,
+     "Italic Languages, nfd",
+     null
+    ]
+   ],
+   "13131100": [
+    [
+     "Table 2",
+     62,
+     "Romance Languages, nfd",
+     null
+    ]
+   ],
+   "13139900": [
+    [
+     "Table 2",
+     63,
+     "Other Italic Languages, nfd",
+     null
+    ]
+   ],
+   "13141100": [
+    [
+     "Table 2",
+     64,
+     "Greek Languages, nfd",
+     null
+    ]
+   ],
+   "13150000": [
+    [
+     "Table 2",
+     65,
+     "Balto-Slavic Languages, nfd",
+     null
+    ]
+   ],
+   "13151100": [
+    [
+     "Table 2",
+     66,
+     "Baltic Languages, nfd",
+     null
+    ]
+   ],
+   "13151200": [
+    [
+     "Table 2",
+     67,
+     "Slavic Languages, nfd",
+     null
+    ]
+   ],
+   "13159900": [
+    [
+     "Table 2",
+     68,
+     "Other Balto-Slavic Languages, nfd",
+     null
+    ]
+   ],
+   "13160000": [
+    [
+     "Table 2",
+     69,
+     "Indo-Iranian Languages, nfd",
+     null
+    ]
+   ],
+   "13161100": [
+    [
+     "Table 2",
+     70,
+     "Iranian Languages, nfd",
+     null
+    ]
+   ],
+   "13161200": [
+    [
+     "Table 2",
+     71,
+     "Indo-Aryan Languages, nfd",
+     null
+    ]
+   ],
+   "13169900": [
+    [
+     "Table 2",
+     72,
+     "Other Indo-Iranian Languages, nfd",
+     null
+    ]
+   ],
+   "13999900": [
+    [
+     "Table 2",
+     73,
+     "Other Indo-European Languages, nfd",
+     null
+    ]
+   ],
+   "14110000": [
+    [
+     "Table 2",
+     74,
+     "Uralic Languages, nfd",
+     null
+    ]
+   ],
+   "14111100": [
+    [
+     "Table 2",
+     75,
+     "Finnic Languages, nfd",
+     null
+    ]
+   ],
+   "14999900": [
+    [
+     "Table 2",
+     76,
+     "Other Uralic Languages, nfd",
+     null
+    ]
+   ],
+   "15110000": [
+    [
+     "Table 2",
+     77,
+     "Semitic Languages, nfd",
+     null
+    ]
+   ],
+   "15111100": [
+    [
+     "Table 2",
+     78,
+     "Central Semitic Languages, nfd",
+     null
+    ]
+   ],
+   "15111200": [
+    [
+     "Table 2",
+     79,
+     "South Semitic Languages, nfd",
+     null
+    ]
+   ],
+   "15120000": [
+    [
+     "Table 2",
+     80,
+     "Cushitic Languages, nfd",
+     null
+    ]
+   ],
+   "15121100": [
+    [
+     "Table 2",
+     81,
+     "East Cushitic Languages, nfd",
+     null
+    ]
+   ],
+   "15129900": [
+    [
+     "Table 2",
+     82,
+     "Other Cushitic Languages, nfd",
+     null
+    ]
+   ],
+   "15999900": [
+    [
+     "Table 2",
+     83,
+     "Other Afro-Asiatic Languages, nfd",
+     null
+    ]
+   ],
+   "16111100": [
+    [
+     "Table 2",
+     84,
+     "Southern Turkic Languages, nfd",
+     null
+    ]
+   ],
+   "16121100": [
+    [
+     "Table 2",
+     85,
+     "Eastern Turkic Languages, nfd",
+     null
+    ]
+   ],
+   "16999900": [
+    [
+     "Table 2",
+     86,
+     "Other Turkic Languages, nfd",
+     null
+    ]
+   ],
+   "17110000": [
+    [
+     "Table 2",
+     87,
+     "Atlantic Congo Languages, nfd",
+     null
+    ]
+   ],
+   "17111100": [
+    [
+     "Table 2",
+     88,
+     "Volta Congo Languages, nfd",
+     null
+    ]
+   ],
+   "17119900": [
+    [
+     "Table 2",
+     89,
+     "Other Atlantic Congo Languages, nfd",
+     null
+    ]
+   ],
+   "17120000": [
+    [
+     "Table 2",
+     90,
+     "Mande Languages, nfd",
+     null
+    ]
+   ],
+   "17121100": [
+    [
+     "Table 2",
+     91,
+     "Western Mande Languages, nfd",
+     null
+    ]
+   ],
+   "17121200": [
+    [
+     "Table 2",
+     92,
+     "Eastern Mande Languages, nfd",
+     null
+    ]
+   ],
+   "17999900": [
+    [
+     "Table 2",
+     93,
+     "Other Niger Congo Languages, nfd",
+     null
+    ]
+   ],
+   "18111100": [
+    [
+     "Table 2",
+     94,
+     "Satellite Core Languages, nfd",
+     null
+    ]
+   ],
+   "18999900": [
+    [
+     "Table 2",
+     95,
+     "Other Nilo-Saharan Languages, nfd",
+     null
+    ]
+   ],
+   "21111100": [
+    [
+     "Table 2",
+     96,
+     "Southern Dravidian Languages, nfd",
+     null
+    ]
+   ],
+   "21999900": [
+    [
+     "Table 2",
+     97,
+     "Other Dravidian Languages, nfd",
+     null
+    ]
+   ],
+   "22111100": [
+    [
+     "Table 2",
+     98,
+     "Language isolates, nfd",
+     null
+    ]
+   ],
+   "23111100": [
+    [
+     "Table 2",
+     99,
+     "Chinese Languages, nfd",
+     null
+    ]
+   ],
+   "23120000": [
+    [
+     "Table 2",
+     100,
+     "Tibeto-Burman Languages, nfd",
+     null
+    ]
+   ],
+   "23121100": [
+    [
+     "Table 2",
+     101,
+     "Kuki Chin Languages, nfd",
+     null
+    ]
+   ],
+   "23121200": [
+    [
+     "Table 2",
+     102,
+     "Karenic Languages, nfd",
+     null
+    ]
+   ],
+   "23121300": [
+    [
+     "Table 2",
+     103,
+     "Western Tibeto-Burman Languages, nfd",
+     null
+    ]
+   ],
+   "23129900": [
+    [
+     "Table 2",
+     104,
+     "Other Tibeto-Burman Languages, nfd",
+     null
+    ]
+   ],
+   "24111100": [
+    [
+     "Table 2",
+     105,
+     "Hmong-Mien Languages, nfd",
+     null
+    ]
+   ],
+   "25111100": [
+    [
+     "Table 2",
+     106,
+     "Austro-Asiatic Languages, nfd",
+     null
+    ]
+   ],
+   "26111100": [
+    [
+     "Table 2",
+     107,
+     "Kra-Dai Languages, nfd",
+     null
+    ]
+   ],
+   "27110000": [
+    [
+     "Table 2",
+     108,
+     "Malayo-Polynesian Languages, nfd",
+     null
+    ]
+   ],
+   "27111100": [
+    [
+     "Table 2",
+     109,
+     "Greater Central Philippine Languages, nfd",
+     null
+    ]
+   ],
+   "27111200": [
+    [
+     "Table 2",
+     110,
+     "Northern Luzon Languages, nfd",
+     null
+    ]
+   ],
+   "27111300": [
+    [
+     "Table 2",
+     111,
+     "Malayo-Chamic Languages, nfd",
+     null
+    ]
+   ],
+   "27111400": [
+    [
+     "Table 2",
+     112,
+     "Central-Eastern Malayo-Polynesian Languages, nfd",
+     null
+    ]
+   ],
+   "27119900": [
+    [
+     "Table 2",
+     113,
+     "Other Malayo-Polynesian Languages, nfd",
+     null
+    ]
+   ],
+   "27999900": [
+    [
+     "Table 2",
+     114,
+     "Other Austronesian Languages, nfd",
+     null
+    ]
+   ],
+   "91711100": [
+    [
+     "Table 2",
+     115,
+     "Sign Languages, nfd",
+     null
+    ]
+   ],
+   "91981100": [
+    [
+     "Table 2",
+     116,
+     "Invented Languages, nfd",
+     null
+    ]
+   ],
+   "91991100": [
+    [
+     "Table 2",
+     117,
+     "Non verbal, so described, nfd",
+     null
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,135 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sifx: <https://example.org/sif-au-rdf/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-A> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "A" ;
+    skos:prefLabel "The arts"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8240> ;
+    sifx:sourcePosition 1 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-B> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "B" ;
+    skos:prefLabel "Economics and business"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8244> ;
+    sifx:sourcePosition 2 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-C> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "C" ;
+    skos:prefLabel "Civics and citizenship"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8248> ;
+    sifx:sourcePosition 3 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-D> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "D" ;
+    skos:prefLabel "Design and technologies"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8252> ;
+    sifx:sourcePosition 4 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-E> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "E" ;
+    skos:prefLabel "English"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8256> ;
+    sifx:sourcePosition 5 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-G> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "G" ;
+    skos:prefLabel "Geography"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8260> ;
+    sifx:sourcePosition 6 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-H> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "H" ;
+    skos:prefLabel "History"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8264> ;
+    sifx:sourcePosition 7 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-I> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "I" ;
+    skos:prefLabel "Digital technologies"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8268> ;
+    sifx:sourcePosition 8 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-L> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "L" ;
+    skos:prefLabel "Languages"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8272> ;
+    sifx:sourcePosition 9 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-M> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "M" ;
+    skos:prefLabel "Mathematics"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8276> ;
+    sifx:sourcePosition 10 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-Other> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "Other" ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8302> ;
+    sifx:sifAddition true ;
+    sifx:sourcePosition 17 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-P> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "P" ;
+    skos:prefLabel "Health and physical education"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8280> ;
+    sifx:sourcePosition 11 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-ReligousStudies> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "ReligousStudies" ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8301> ;
+    sifx:sifAddition true ;
+    sifx:sourcePosition 16 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-S> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "S" ;
+    skos:prefLabel "Science"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8284> ;
+    sifx:sourcePosition 12 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-T> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "T" ;
+    skos:prefLabel "Technologies"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8292> ;
+    sifx:sourcePosition 14 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-U> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "U" ;
+    skos:prefLabel "Humanities and social sciences"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8288> ;
+    sifx:sourcePosition 13 .
+
+<https://example.org/sif-au-rdf/concept/ac-strand/c-W> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> ;
+    skos:notation "W" ;
+    skos:prefLabel "Work Studies"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L8296> ;
+    sifx:sourcePosition 15 .
+
+<https://example.org/sif-au-rdf/release/3.6.4/scheme/ac-strand> a skos:ConceptScheme ;
+    dcterms:isVersionOf <https://example.org/sif-au-rdf/scheme/ac-strand> ;
+    dcterms:rights "Unofficial experimental derivative of SIF-AU 3.6.4, Access 4 Learning Community / SIF Association and NSIP. See accompanying provenance for rights and sources."@en ;
+    dcterms:source <http://vocabulary.esa.edu.au/framework/>,
+        <https://files.a4l.org/Implementation/AU/3.6.4/>,
+        <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    skos:prefLabel "ACStrand"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    prov:wasGeneratedBy <https://example.org/sif-au-rdf/release/3.6.4/extract> .
+

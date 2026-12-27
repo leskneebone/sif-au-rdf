@@ -1,0 +1,121 @@
+{
+  "accompaniment": {
+    "concepts": 3,
+    "decisions": {
+      "synthesis": 2,
+      "tentative": 1
+    },
+    "validation": {
+      "5.1 baseline": {
+        "conforms": false,
+        "severity": {
+          "Violation": 9
+        },
+        "definition_failures": 4
+      },
+      "5.1 draft": {
+        "conforms": false,
+        "severity": {
+          "Violation": 5
+        },
+        "definition_failures": 0
+      },
+      "5.9 baseline": {
+        "conforms": false,
+        "severity": {
+          "Violation": 15,
+          "Warning": 1
+        },
+        "definition_failures": 4
+      },
+      "5.9 draft": {
+        "conforms": false,
+        "severity": {
+          "Violation": 11,
+          "Warning": 1
+        },
+        "definition_failures": 0
+      }
+    }
+  },
+  "ac-strand": {
+    "concepts": 17,
+    "decisions": {
+      "synthesis": 8,
+      "tentative": 9
+    },
+    "validation": {
+      "5.1 baseline": {
+        "conforms": false,
+        "severity": {
+          "Violation": 25
+        },
+        "definition_failures": 18
+      },
+      "5.1 draft": {
+        "conforms": false,
+        "severity": {
+          "Violation": 7
+        },
+        "definition_failures": 0
+      },
+      "5.9 baseline": {
+        "conforms": false,
+        "severity": {
+          "Violation": 59,
+          "Warning": 1
+        },
+        "definition_failures": 18
+      },
+      "5.9 draft": {
+        "conforms": false,
+        "severity": {
+          "Violation": 41,
+          "Warning": 1
+        },
+        "definition_failures": 0
+      }
+    }
+  },
+  "ascl": {
+    "concepts": 1061,
+    "decisions": {
+      "tentative": 401,
+      "adaptation": 267,
+      "insufficient evidence": 6,
+      "synthesis": 387
+    },
+    "validation": {
+      "5.1 baseline": {
+        "conforms": false,
+        "severity": {
+          "Violation": 1067
+        },
+        "definition_failures": 1062
+      },
+      "5.1 draft": {
+        "conforms": false,
+        "severity": {
+          "Violation": 11
+        },
+        "definition_failures": 6
+      },
+      "5.9 baseline": {
+        "conforms": false,
+        "severity": {
+          "Violation": 3189,
+          "Warning": 1
+        },
+        "definition_failures": 1062
+      },
+      "5.9 draft": {
+        "conforms": false,
+        "severity": {
+          "Violation": 2133,
+          "Warning": 1
+        },
+        "definition_failures": 6
+      }
+    }
+  }
+}

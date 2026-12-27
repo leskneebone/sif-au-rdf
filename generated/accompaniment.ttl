@@ -1,0 +1,36 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sifx: <https://example.org/sif-au-rdf/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/sif-au-rdf/concept/accompaniment/c-A> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+    skos:notation "A" ;
+    skos:prefLabel "Adult Accompaniment"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L21> ;
+    sifx:sourcePosition 1 .
+
+<https://example.org/sif-au-rdf/concept/accompaniment/c-I> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+    skos:notation "I" ;
+    skos:prefLabel "Independent"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L22> ;
+    sifx:sourcePosition 2 .
+
+<https://example.org/sif-au-rdf/concept/accompaniment/c-U> a skos:Concept ;
+    skos:inScheme <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+    skos:notation "U" ;
+    skos:prefLabel "Unknown"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml#L23> ;
+    sifx:sourcePosition 3 .
+
+<https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> a skos:ConceptScheme ;
+    dcterms:isVersionOf <https://example.org/sif-au-rdf/scheme/accompaniment> ;
+    dcterms:rights "Unofficial experimental derivative of SIF-AU 3.6.4, Access 4 Learning Community / SIF Association and NSIP. See accompanying provenance for rights and sources."@en ;
+    dcterms:source <https://files.a4l.org/Implementation/AU/3.6.4/>,
+        <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    skos:prefLabel "Accompaniment"@en ;
+    prov:wasDerivedFrom <https://github.com/nsip/specgen_input_au/blob/0435042dd352a769a10c3a252b02c4af40cec40e/80_BackMatter/Custom/DataModel-CodeSets-Custom.xml> ;
+    prov:wasGeneratedBy <https://example.org/sif-au-rdf/release/3.6.4/extract> .
+

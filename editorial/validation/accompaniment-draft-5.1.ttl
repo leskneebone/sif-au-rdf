@@ -1,0 +1,48 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix schema: <https://schema.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.6 Each vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for creator" ;
+            sh:resultPath [ sh:alternativePath ( schema:creator dcterms:creator ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/creator> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.9 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
+            sh:resultPath skos:hasTopConcept ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape [ sh:message "Requirement 2.1.9 Each vocabulary's Concept Scheme MUST link to at least one Concept within the vocabulary with the skos:hasTopConcept predicate" ;
+                    sh:minCount 1 ;
+                    sh:nodeKind sh:IRI ;
+                    sh:path skos:hasTopConcept ] ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.15 - created date - violated" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateCreated dcterms:created ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/created> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.15 - modified date - violated" ;
+            sh:resultPath [ sh:alternativePath ( schema:dateModified dcterms:modified ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/modified> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sif-au-rdf/release/3.6.4/scheme/accompaniment> ;
+            sh:resultMessage "Requirement 2.1.6 Each vocabulary MUST have at least one creator, indicated using schema:creator or dcterms:creator predicate and exactly one publisher, indicated using schema:publisher or dcterms:publisher, all of which MUST be IRIs indicating instances of schema:Person, or schema:Organization. This error message is for publisher" ;
+            sh:resultPath [ sh:alternativePath ( schema:publisher dcterms:publisher ) ] ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape <https://linked.data.gov.au/def/vocpub/validator/publisher> ] .
+

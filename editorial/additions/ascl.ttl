@@ -1,0 +1,2170 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sifx: <https://example.org/sif-au-rdf/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0000> skos:definition "A language response was supplied, but it gives too little information to assign a language category."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-00000000> skos:definition "A language response was supplied, but it gives too little information to assign a language category."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-00000002> skos:definition "No language response was provided."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0001> skos:definition "A response reported as “Non Verbal” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0002> skos:definition "No language response was provided."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0003> skos:definition "A response reported as “Swiss” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0004> skos:definition "A response reported as “Cypriot” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0005> skos:definition "A response identifiable as “Creole” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0006> skos:definition "A response identifiable as “French Creole” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0007> skos:definition "A response identifiable as “Spanish Creole” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0008> skos:definition "A response identifiable as “Portuguese Creole” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-0009> skos:definition "A response identifiable as “Pidgin” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1000> skos:definition "A response identifiable as “Northern European Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1100> skos:definition "A response identifiable as “Celtic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1101> skos:definition "A response identifying Gaelic (Scotland) within the “Celtic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1102> skos:definition "A response identifying Irish within the “Celtic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1103> skos:definition "A response identifying Welsh within the “Celtic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11110000> skos:definition "A response identifiable as “Pama-Nyungan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111100> skos:definition "A response identifiable as “Thura-Yura Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111111> skos:definition "A response identifying Adnyamathanha within the “Thura-Yura Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111112> skos:definition "A response identifying Barngarla within the “Thura-Yura Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111113> skos:definition "A response identifying Kaurna within the “Thura-Yura Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111114> skos:definition "A response identifying Narungga within the “Thura-Yura Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111115> skos:definition "A response identifying Nukunu within the “Thura-Yura Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111200> skos:definition "A response identifiable as “South West Languages, Western Desert” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111211> skos:definition "A response identifying Antikarinya within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111212> skos:definition "A response identifying Kokatha within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111213> skos:definition "A response identifying Kukatja within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111214> skos:definition "A response identifying Luritja within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111215> skos:definition "A response identifying Manyjilyjarra within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111216> skos:definition "A response identifying Martu Wangka within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111217> skos:definition "A response identifying Ngaanyatjarra within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111218> skos:definition "A response identifying Pintupi within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111221> skos:definition "A response identifying Pitjantjatjara within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111222> skos:definition "A response identifying Tjupan within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111223> skos:definition "A response identifying Wangkajunga within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111224> skos:definition "A response identifying Wangkatha within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111225> skos:definition "A response identifying Warnman within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111226> skos:definition "A response identifying Yankunytjatjara within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111227> skos:definition "A response identifying Yulparija within the “South West Languages, Western Desert” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111299> skos:definition "A language within “South West Languages, Western Desert” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111300> skos:definition "A response identifiable as “South West Languages, Coastal and Inland Ngayarta” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111311> skos:definition "A response identifying Banyjima within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111312> skos:definition "A response identifying Kariyarra within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111313> skos:definition "A response identifying Ngarla within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111314> skos:definition "A response identifying Ngarluma within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111315> skos:definition "A response identifying Nyamal within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111316> skos:definition "A response identifying Palyku within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111317> skos:definition "A response identifying Yindjibarndi within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111318> skos:definition "A response identifying Yinhawangka within the “South West Languages, Coastal and Inland Ngayarta” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111400> skos:definition "A response identifiable as “South West Languages, Marngu” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111411> skos:definition "A response identifying Mangala within the “South West Languages, Marngu” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111412> skos:definition "A response identifying Karajarri within the “South West Languages, Marngu” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111413> skos:definition "A response identifying Nyangumarta within the “South West Languages, Marngu” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111500> skos:definition "A response identifiable as “South West Languages, Northern Desert Fringe” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111511> skos:definition "A response identifying Gurindji within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111512> skos:definition "A response identifying Jaru within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111513> skos:definition "A response identifying Mudburra within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111514> skos:definition "A response identifying Ngarinyman within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111515> skos:definition "A response identifying Walmajarri within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111516> skos:definition "A response identifying Warlmanpa within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111517> skos:definition "A response identifying Warlpiri within the “South West Languages, Northern Desert Fringe” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111599> skos:definition "A language within “South West Languages, Northern Desert Fringe” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111600> skos:definition "A response identifiable as “Other South West Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111611> skos:definition "A response identifying Mirniny within the “Other South West Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111612> skos:definition "A response identifying Noongar within the “Other South West Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111613> skos:definition "A response identifying Thalandji within the “Other South West Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111699> skos:definition "A language within “Other South West Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111700> skos:definition "A response identifiable as “Wadjari Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111711> skos:definition "A response identifying Badimaya within the “Wadjari Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111712> skos:definition "A response identifying Wajarri within the “Wadjari Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111800> skos:definition "A response identifiable as “Arandic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111811> skos:definition "A response identifying Alyawarr within the “Arandic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111812> skos:definition "A response identifying Anmatyerr within the “Arandic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111813> skos:definition "A response identifying Arrernte within the “Arandic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111814> skos:definition "A response identifying Kaytetye within the “Arandic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11111815> skos:definition "A response identifying Western Arrarnta within the “Arandic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112100> skos:definition "A response identifiable as “Yolngu Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112111> skos:definition "A response identifying Dhay'yi within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112112> skos:definition "A response identifying Dhuwal within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112113> skos:definition "A response identifying Dhuwaya within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112114> skos:definition "A response identifying Djambarrpuyngu within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112115> skos:definition "A response identifying Djinang within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112116> skos:definition "A response identifying Djinba within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112117> skos:definition "A response identifying Golpa within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112118> skos:definition "A response identifying Gumatj within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112121> skos:definition "A response identifying Gupapuyngu within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112122> skos:definition "A response identifying Ritharrngu within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112123> skos:definition "A response identifying Yan-nhangu within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112124> skos:definition "A response identifying Yolngu Matha within the “Yolngu Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112199> skos:definition "A language within “Yolngu Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112200> skos:definition "A response identifiable as “Tangic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112211> skos:definition "A response identifying Kayardild within the “Tangic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112212> skos:definition "A response identifying Lardil within the “Tangic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112213> skos:definition "A response identifying Ganggalidda within the “Tangic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112300> skos:definition "A response identifiable as “Bandjalangic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112311> skos:definition "A response identifying Bandjalung within the “Bandjalangic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112312> skos:definition "A response identifying Yugambeh within the “Bandjalangic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112400> skos:definition "A response identifiable as “Paman Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112411> skos:definition "A response identifying Koko-Bera within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112412> skos:definition "A response identifying Kugu Nganhcara within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112413> skos:definition "A response identifying Kuuk Thayorre within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112414> skos:definition "A response identifying Kuuku-Ya'u within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112415> skos:definition "A response identifying Morrobalama within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112416> skos:definition "A response identifying Wik Mungkan within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112417> skos:definition "A response identifying Wik Ngathan within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112418> skos:definition "A response identifying Yir Yoront within the “Paman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112499> skos:definition "A language within “Paman Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112500> skos:definition "A response identifiable as “Yalandyic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112511> skos:definition "A response identifying Guugu Yimidhirr within the “Yalandyic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112512> skos:definition "A response identifying Kuku Yalanji within the “Yalandyic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112600> skos:definition "A response identifiable as “Yidinyic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112611> skos:definition "A response identifying Djabugay within the “Yidinyic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112612> skos:definition "A response identifying Yidiny within the “Yidinyic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112700> skos:definition "A response identifiable as “Dyirbalic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112711> skos:definition "A response identifying Dyirbal within the “Dyirbalic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112712> skos:definition "A response identifying Warrgamay within the “Dyirbalic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112800> skos:definition "A response identifiable as “Maric Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112811> skos:definition "A response identifying Biri within the “Maric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112812> skos:definition "A response identifying Gudjal within the “Maric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112813> skos:definition "A response identifying Gunggari within the “Maric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112814> skos:definition "A response identifying Mandandanji within the “Maric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112815> skos:definition "A response identifying Yirendali within the “Maric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11112899> skos:definition "A language within “Maric Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113100> skos:definition "A response identifiable as “Waka-Kabic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113111> skos:definition "A response identifying Butchulla within the “Waka-Kabic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113112> skos:definition "A response identifying Kabi Kabi within the “Waka-Kabic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113113> skos:definition "A response identifying Wakka Wakka within the “Waka-Kabic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113199> skos:definition "A language within “Waka-Kabic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113200> skos:definition "A response identifiable as “Karnic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113211> skos:definition "A response identifying Arabana within the “Karnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113212> skos:definition "A response identifying Bidjara within the “Karnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113213> skos:definition "A response identifying Dieri within the “Karnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113214> skos:definition "A response identifying Karuwali within the “Karnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113215> skos:definition "A response identifying Kullilli within the “Karnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113216> skos:definition "A response identifying Wangkangurru within the “Karnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113299> skos:definition "A language within “Karnic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113300> skos:definition "A response identifiable as “Durubulic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113311> skos:definition "A response identifying Jandai within the “Durubulic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113312> skos:definition "A response identifying Yuggera within the “Durubulic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113399> skos:definition "A language within “Durubulic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113400> skos:definition "A response identifiable as “Gumbaynggaric Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113411> skos:definition "A response identifying Gumbaynggir within the “Gumbaynggaric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113412> skos:definition "A response identifying Yaygirr within the “Gumbaynggaric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113500> skos:definition "A response identifiable as “Wiradhuric Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113511> skos:definition "A response identifying Bigambul within the “Wiradhuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113512> skos:definition "A response identifying Gamilaraay within the “Wiradhuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113513> skos:definition "A response identifying Ngiyampaa within the “Wiradhuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113514> skos:definition "A response identifying Wiradjuri within the “Wiradhuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113600> skos:definition "A response identifiable as “Yuin-Kuric Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113611> skos:definition "A response identifying Anaiwan within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113612> skos:definition "A response identifying Awabakal within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113613> skos:definition "A response identifying Darkinyung within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113614> skos:definition "A response identifying Dhanggatti within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113615> skos:definition "A response identifying Dharawal within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113616> skos:definition "A response identifying Dharug within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113617> skos:definition "A response identifying Dhurga within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113618> skos:definition "A response identifying Gathang (Birrbay/Worimi) within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113621> skos:definition "A response identifying Gundungurra/Gandangara within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113622> skos:definition "A response identifying Ngunawal within the “Yuin-Kuric Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113699> skos:definition "A language within “Yuin-Kuric Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113700> skos:definition "A response identifiable as “Kulinic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113711> skos:definition "A response identifying Djab Wurrung within the “Kulinic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113712> skos:definition "A response identifying Keerray-Woorroong within the “Kulinic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113713> skos:definition "A response identifying Wemba Wemba within the “Kulinic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113714> skos:definition "A response identifying Wergaia within the “Kulinic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113715> skos:definition "A response identifying Woiwurrung within the “Kulinic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11113799> skos:definition "A language within “Kulinic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119900> skos:definition "A response identifiable as “Other Pama Nyungan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119911> skos:definition "A response identifying Kalaw Lagaw Ya within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119912> skos:definition "A response identifying Kalkatungu/Kalkadoon within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119913> skos:definition "A response identifying Kurnai within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119914> skos:definition "A response identifying Mununjali within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119915> skos:definition "A response identifying Muruwari within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119916> skos:definition "A response identifying Ngarrindjeri within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119917> skos:definition "A response identifying Paakantyi within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119918> skos:definition "A response identifying Warumungu within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119921> skos:definition "A response identifying Yanyuwa within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119922> skos:definition "A response identifying Yorta Yorta within the “Other Pama-Nyungan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11119999> skos:definition "A language within “Other Pama Nyungan Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11121100> skos:definition "A response identifiable as “Nyulnyulan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11121111> skos:definition "A response identifying Bardi within the “Nyulnyulan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11121112> skos:definition "A response identifying Jugun within the “Nyulnyulan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11121113> skos:definition "A response identifying Nyikina within the “Nyulnyulan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11121114> skos:definition "A response identifying Yawuru within the “Nyulnyulan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11121199> skos:definition "A language within “Nyulnyulan Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11131100> skos:definition "A response identifiable as “Bunabic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11131111> skos:definition "A response identifying Bunuba within the “Bunabic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11131112> skos:definition "A response identifying Gooniyandi within the “Bunabic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11141100> skos:definition "A response identifiable as “Worrorran Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11141111> skos:definition "A response identifying Ngarinyin within the “Worrorran Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11141112> skos:definition "A response identifying Worrorra within the “Worrorran Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11141113> skos:definition "A response identifying Wunambal within the “Worrorran Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11151100> skos:definition "A response identifiable as “Djeragan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11151111> skos:definition "A response identifying Gija within the “Djeragan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11151112> skos:definition "A response identifying Miriwoong within the “Djeragan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11161100> skos:definition "A response identifiable as “Mirndi Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11161111> skos:definition "A response identifying Jaminjung within the “Mirndi Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11161112> skos:definition "A response identifying Jingulu within the “Mirndi Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11161113> skos:definition "A response identifying Ngaliwurru within the “Mirndi Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11161114> skos:definition "A response identifying Nungali within the “Mirndi Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11161115> skos:definition "A response identifying Wambayan within the “Mirndi Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11170000> skos:definition "A response identifiable as “Daly Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171100> skos:definition "A response identifiable as “Bringen-Wagaydy Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171111> skos:definition "A response identifying Mari Ngarr within the “Bringen-Wagaydy Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171112> skos:definition "A response identifying Marramaninyshi within the “Bringen-Wagaydy Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171113> skos:definition "A response identifying Marrithiyel within the “Bringen-Wagaydy Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171200> skos:definition "A response identifiable as “Murrinh-Patha Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171211> skos:definition "A response identifying Murrinh Patha within the “Murrinh-Patha Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11171212> skos:definition "A response identifying Ngan'gi within the “Murrinh-Patha Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11179900> skos:definition "A response identifiable as “Other Daly Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11179911> skos:definition "A response identifying Malak Malak within the “Other Daly Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11179999> skos:definition "A language within “Other Daly Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11180000> skos:definition "A response identifiable as “Gunwinyguan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181100> skos:definition "A response identifiable as “Bininj Kunwok Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181111> skos:definition "A response identifying Gundjeihmi within the “Bininj Kunwok Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181112> skos:definition "A response identifying Kune within the “Bininj Kunwok Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181113> skos:definition "A response identifying Kuninjku within the “Bininj Kunwok Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181114> skos:definition "A response identifying Kunwinjku within the “Bininj Kunwok Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181115> skos:definition "A response identifying Mayali within the “Bininj Kunwok Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181200> skos:definition "A response identifiable as “Enindhilyagwa Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181211> skos:definition "A response identifying Anindilyakwa within the “Enindhilyagwa Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181212> skos:definition "A response identifying Ngandi within the “Enindhilyagwa Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11181213> skos:definition "A response identifying Wubuy within the “Enindhilyagwa Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189900> skos:definition "A response identifiable as “Other Gunwinyguan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189911> skos:definition "A response identifying Dalabon within the “Other Gunwinyguan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189912> skos:definition "A response identifying Jawoyn within the “Other Gunwinyguan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189913> skos:definition "A response identifying Kunbarlang within the “Other Gunwinyguan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189914> skos:definition "A response identifying Ngalakgan within the “Other Gunwinyguan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189915> skos:definition "A response identifying Rembarrnga within the “Other Gunwinyguan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11189999> skos:definition "A language within “Other Gunwinyguan Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11211100> skos:definition "A response identifiable as “Iwaidjan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11211111> skos:definition "A response identifying Amurdak within the “Iwaidjan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11211112> skos:definition "A response identifying Iwaidja within the “Iwaidjan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11211113> skos:definition "A response identifying Maung within the “Iwaidjan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11221100> skos:definition "A response identifiable as “Maningrida Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11221111> skos:definition "A response identifying Burarra within the “Maningrida Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11221112> skos:definition "A response identifying Gurr-goni within the “Maningrida Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11221113> skos:definition "A response identifying Nakkara within the “Maningrida Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11221114> skos:definition "A response identifying Ndjébbana (Gunavidji) within the “Maningrida Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11230000> skos:definition "A response identifiable as “Yanyi Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11231100> skos:definition "A response identifiable as “Garawan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11231111> skos:definition "A response identifying Garrwa within the “Garawan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11231112> skos:definition "A response identifying Waanyi within the “Garawan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811100> skos:definition "A response identifiable as “New and Contact Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811111> skos:definition "A response identifying Cape York Creole within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811112> skos:definition "A response identifying Gurindji Kriol within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811113> skos:definition "A response identifying Kriol within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811114> skos:definition "A response identifying Lockhart River Creole within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811115> skos:definition "A response identifying Ngukurr Kriol within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811116> skos:definition "A response identifying Yumplatok within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811117> skos:definition "A response identifying Yarrie Lingo within the “New and Contact Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811198> skos:definition "A response reported as “Aboriginal English” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11811199> skos:definition "A language within “New and Contact Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1199> skos:definition "A language within “Celtic” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999900> skos:definition "A response identifiable as “Other Aboriginal and Torres Strait Islander Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999911> skos:definition "A response identifying Alawa within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999912> skos:definition "A response identifying Larrakia within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999913> skos:definition "A response identifying Mangarrayi within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999914> skos:definition "A response identifying Marra within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999915> skos:definition "A response identifying Meriam Mir within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999916> skos:definition "A response identifying palawa kani within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999917> skos:definition "A response identifying Tiwi within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999918> skos:definition "A response identifying Wagiman within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999921> skos:definition "A response identifying Wardaman within the “Other Aboriginal and Torres Strait Islander Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-11999999> skos:definition "A language within “Other Aboriginal and Torres Strait Islander Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1201> skos:definition "A response identifying English within the “Northern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12110000> skos:definition "A response identifiable as “Creoles” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111100> skos:definition "A response identifiable as “French based Creoles” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111111> skos:definition "A response identifying Morisyen within the “French based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111112> skos:definition "A response identifying Seychelles Creole within the “French based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111198> skos:definition "A response reported as “French creole” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111200> skos:definition "A response identifiable as “English based Creoles” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111211> skos:definition "A response identifying Krio within the “English based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111212> skos:definition "A response identifying Bislama within the “English based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111213> skos:definition "A response identifying Norf'k-Pitcairn within the “English based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111214> skos:definition "A response identifying Pijin within the “English based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12111215> skos:definition "A response identifying Tok Pisin (Neomelanesian) within the “English based Creoles” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12119900> skos:definition "A response identifiable as “Other Creoles” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12119997> skos:definition "A response reported as “Portuguese creole” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12119998> skos:definition "A response reported as “Spanish creole” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12119999> skos:definition "A language within “Other Creoles” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12121100> skos:definition "A response identifiable as “Pidgin Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12121111> skos:definition "A response identifying Liberian (Liberian English) within the “Pidgin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12121198> skos:definition "A response reported as “Pidgin” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-12121199> skos:definition "A language within “Pidgins” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1300> skos:definition "A response identifiable as “German and Related Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1301> skos:definition "A response identifying German within the “German and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1302> skos:definition "A response identifying Letzeburgish within the “German and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1303> skos:definition "A response identifying Yiddish within the “German and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13110000> skos:definition "A response identifiable as “Celtic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13111100> skos:definition "A response identifiable as “Insular Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13111111> skos:definition "A response identifying Gaelic (Scotland) within the “Insular Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13111112> skos:definition "A response identifying Irish within the “Insular Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13111113> skos:definition "A response identifying Welsh within the “Insular Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13111199> skos:definition "A language within “Insular Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13120000> skos:definition "A response identifiable as “Germanic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121100> skos:definition "A response identifiable as “West Germanic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121111> skos:definition "A response identifying Afrikaans within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121112> skos:definition "A response identifying Dutch within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121113> skos:definition "A response identifying English within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121114> skos:definition "A response identifying Frisian within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121115> skos:definition "A response identifying German within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121116> skos:definition "A response identifying Luxembourgish within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121117> skos:definition "A response identifying Yiddish within the “West Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121199> skos:definition "A language within “West Germanic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121200> skos:definition "A response identifiable as “North Germanic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121211> skos:definition "A response identifying Danish within the “North Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121212> skos:definition "A response identifying Icelandic within the “North Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121213> skos:definition "A response identifying Norwegian within the “North Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121214> skos:definition "A response identifying Swedish within the “North Germanic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13121299> skos:definition "A language within “North Germanic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13130000> skos:definition "A response identifiable as “Italic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131100> skos:definition "A response identifiable as “Romance Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131111> skos:definition "A response identifying Aromanian within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131112> skos:definition "A response identifying Catalan within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131113> skos:definition "A response identifying French within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131114> skos:definition "A response identifying Italian within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131115> skos:definition "A response identifying Portuguese within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131116> skos:definition "A response identifying Romanian within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13131117> skos:definition "A response identifying Spanish within the “Romance Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13139900> skos:definition "A response identifiable as “Other Italic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13139911> skos:definition "A response identifying Latin within the “Other Italic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13139999> skos:definition "A language within “Other Italic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13141100> skos:definition "A response identifiable as “Greek Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13141111> skos:definition "A response identifying Greek within the “Greek Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13141199> skos:definition "A language within “Greek Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13150000> skos:definition "A response identifiable as “Balto-Slavic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151100> skos:definition "A response identifiable as “Baltic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151111> skos:definition "A response identifying Latvian within the “Baltic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151112> skos:definition "A response identifying Lithuanian within the “Baltic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151200> skos:definition "A response identifiable as “Slavic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151211> skos:definition "A response identifying Belorussian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151212> skos:definition "A response identifying Bosnian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151213> skos:definition "A response identifying Bulgarian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151214> skos:definition "A response identifying Croatian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151215> skos:definition "A response identifying Czech within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151216> skos:definition "A response identifying Macedonian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151217> skos:definition "A response identifying Polish within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151218> skos:definition "A response identifying Russian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151221> skos:definition "A response identifying Serbian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151222> skos:definition "A response identifying Slovak within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151223> skos:definition "A response identifying Slovene within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13151224> skos:definition "A response identifying Ukrainian within the “Slavic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13159900> skos:definition "A response identifiable as “Other Balto-Slavic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13159997> skos:definition "A response reported as “Czechoslovakian” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13159998> skos:definition "A response reported as “Serbo-Croatian/Yugoslavian” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13159999> skos:definition "A language within “Other Balto-Slavic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13160000> skos:definition "A response identifiable as “Indo-Iranian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161100> skos:definition "A response identifiable as “Iranian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161111> skos:definition "A response identifying Balochi within the “Iranian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161112> skos:definition "A response identifying Dari within the “Iranian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161113> skos:definition "A response identifying Hazaragi within the “Iranian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161114> skos:definition "A response identifying Northern Kurdish (Kurmanji) within the “Iranian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161115> skos:definition "A response identifying Pashto within the “Iranian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161116> skos:definition "A response identifying Persian (excluding Dari) within the “Iranian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161200> skos:definition "A response identifiable as “Indo-Aryan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161211> skos:definition "A response identifying Assamese within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161212> skos:definition "A response identifying Bengali within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161213> skos:definition "A response identifying Dhivehi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161214> skos:definition "A response identifying Fiji Hindi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161215> skos:definition "A response identifying Gujarati within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161216> skos:definition "A response identifying Haryanvi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161217> skos:definition "A response identifying Hindi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161218> skos:definition "A response identifying Kashmiri within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161221> skos:definition "A response identifying Konkani within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161222> skos:definition "A response identifying Marathi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161223> skos:definition "A response identifying Nepali within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161224> skos:definition "A response identifying Oriya within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161225> skos:definition "A response identifying Punjabi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161226> skos:definition "A response identifying Rohingya within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161227> skos:definition "A response identifying Romany within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161228> skos:definition "A response identifying Sindhi within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161231> skos:definition "A response identifying Sinhalese within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13161232> skos:definition "A response identifying Urdu within the “Indo-Aryan Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13169900> skos:definition "A response identifiable as “Other Indo-Iranian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13169999> skos:definition "A language within “Other Indo-Iranian Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13999900> skos:definition "A response identifiable as “Other Indo-European Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13999911> skos:definition "A response identifying Albanian within the “Other Indo-European Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13999912> skos:definition "A response identifying Armenian within the “Other Indo-European Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13999998> skos:definition "A response reported as “Swiss” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-13999999> skos:definition "A language within “Other Indo-European Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1400> skos:definition "A response identifiable as “Dutch and Related Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1401> skos:definition "A response identifying Dutch within the “Dutch and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1402> skos:definition "A response identifying Frisian within the “Dutch and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1403> skos:definition "A response identifying Afrikaans within the “Dutch and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14110000> skos:definition "A response identifiable as “Uralic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14111100> skos:definition "A response identifiable as “Finnic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14111111> skos:definition "A response identifying Estonian within the “Finnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14111112> skos:definition "A response identifying Finnish within the “Finnic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14999900> skos:definition "A response identifiable as “Other Uralic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14999911> skos:definition "A response identifying Hungarian within the “Other Uralic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-14999999> skos:definition "A language within “Other Uralic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1500> skos:definition "A response identifiable as “Scandinavian” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1501> skos:definition "A response identifying Danish within the “Scandinavian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1502> skos:definition "A response identifying Icelandic within the “Scandinavian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1503> skos:definition "A response identifying Norwegian within the “Scandinavian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1504> skos:definition "A response identifying Swedish within the “Scandinavian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15110000> skos:definition "A response identifiable as “Semitic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111100> skos:definition "A response identifiable as “Central Semitic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111111> skos:definition "A response identifying Arabic within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111112> skos:definition "A response identifying Assyrian Neo-Aramaic within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111113> skos:definition "A response identifying Chaldean Neo-Aramaic within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111114> skos:definition "A response identifying Hebrew within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111115> skos:definition "A response identifying Maltese within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111116> skos:definition "A response identifying Mandaean (Mandaic) within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111117> skos:definition "A response identifying Syriac within the “Central Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111199> skos:definition "A language within “Central Semitic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111200> skos:definition "A response identifiable as “South Semitic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111211> skos:definition "A response identifying Amharic within the “South Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111212> skos:definition "A response identifying Harari within the “South Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111213> skos:definition "A response identifying Tigré within the “South Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111214> skos:definition "A response identifying Tigrinya within the “South Semitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15111299> skos:definition "A language within “South Semitic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15120000> skos:definition "A response identifiable as “Cushitic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15121100> skos:definition "A response identifiable as “East Cushitic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15121111> skos:definition "A response identifying Oromo within the “East Cushitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15121112> skos:definition "A response identifying Somali within the “East Cushitic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15129900> skos:definition "A response identifiable as “Other Cushitic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15129999> skos:definition "A language within “Other Cushitic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1599> skos:definition "A language within “Scandinavian” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15999900> skos:definition "A response identifiable as “Other Afro-Asiatic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15999911> skos:definition "A response identifying Hausa within the “Other Afro-Asiatic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-15999999> skos:definition "A language within “Other Afro-Asiatic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1600> skos:definition "A response identifiable as “Finnish and Related Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1601> skos:definition "A response identifying Estonian within the “Finnish and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1602> skos:definition "A response identifying Finnish within the “Finnish and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16111100> skos:definition "A response identifiable as “Southern Turkic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16111111> skos:definition "A response identifying Azeri within the “Southern Turkic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16111112> skos:definition "A response identifying Turkish within the “Southern Turkic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16111113> skos:definition "A response identifying Turkmen within the “Southern Turkic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16121100> skos:definition "A response identifiable as “Eastern Turkic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16121111> skos:definition "A response identifying Uyghur within the “Eastern Turkic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16121112> skos:definition "A response identifying Uzbek within the “Eastern Turkic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-1699> skos:definition "A language within “Finnish and Related Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16999900> skos:definition "A response identifiable as “Other Turkic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16999911> skos:definition "A response identifying Tatar within the “Other Turkic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-16999999> skos:definition "A language within “Other Turkic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17110000> skos:definition "A response identifiable as “Atlantic Congo Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111100> skos:definition "A response identifiable as “Volta Congo Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111111> skos:definition "A response identifying Akan within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111112> skos:definition "A response identifying Bassa within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111113> skos:definition "A response identifying Bemba within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111114> skos:definition "A response identifying Edo within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111115> skos:definition "A response identifying Ewe within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111116> skos:definition "A response identifying Ga within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111117> skos:definition "A response identifying Igbo within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111118> skos:definition "A response identifying Kikuyu within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111121> skos:definition "A response identifying Kinyarwanda (Rwanda) within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111122> skos:definition "A response identifying Kirundi (Rundi) within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111123> skos:definition "A response identifying Krahn within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111124> skos:definition "A response identifying Lingala within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111125> skos:definition "A response identifying Luganda within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111126> skos:definition "A response identifying Ndebele within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111127> skos:definition "A response identifying Nyanja (Chichewa) within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111128> skos:definition "A response identifying Shona within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111131> skos:definition "A response identifying Swahili within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111132> skos:definition "A response identifying Tswana within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111133> skos:definition "A response identifying Xhosa within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111134> skos:definition "A response identifying Yoruba within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17111135> skos:definition "A response identifying Zulu within the “Volta Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17119900> skos:definition "A response identifiable as “Other Atlantic Congo Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17119911> skos:definition "A response identifying Fulfulde within the “Other Atlantic Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17119912> skos:definition "A response identifying Kissi within the “Other Atlantic Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17119999> skos:definition "A language within “Other Atlantic Congo Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17120000> skos:definition "A response identifiable as “Mande Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121100> skos:definition "A response identifiable as “Western Mande Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121111> skos:definition "A response identifying Kpelle within the “Western Mande Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121112> skos:definition "A response identifying Loma (Lorma) within the “Western Mande Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121113> skos:definition "A response identifying Mandinka within the “Western Mande Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121114> skos:definition "A response identifying Mende within the “Western Mande Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121199> skos:definition "A language within “Western Mande Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121200> skos:definition "A response identifiable as “Eastern Mande Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121211> skos:definition "A response identifying Dan (Gio-Dan) within the “Eastern Mande Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121212> skos:definition "A response identifying Maan within the “Eastern Mande Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17121299> skos:definition "A language within “Eastern Mande Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17999900> skos:definition "A response identifiable as “Other Niger Congo Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17999911> skos:definition "A response identifying Moro (Nuba Moro) within the “Other Niger Congo Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-17999999> skos:definition "A language within “Other Niger Congo Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111100> skos:definition "A response identifiable as “Satellite Core Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111111> skos:definition "A response identifying Acholi within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111112> skos:definition "A response identifying Anuak within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111113> skos:definition "A response identifying Bari within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111114> skos:definition "A response identifying Dinka within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111115> skos:definition "A response identifying Luo within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111116> skos:definition "A response identifying Madi within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111117> skos:definition "A response identifying Nuer within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18111118> skos:definition "A response identifying Shilluk within the “Satellite Core Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18999900> skos:definition "A response identifiable as “Other Nilo-Saharan Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-18999999> skos:definition "A language within “Other Nilo-Saharan Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2000> skos:definition "A response identifiable as “Southern European Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2101> skos:definition "A response identifying French within the “Southern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21111100> skos:definition "A response identifiable as “Southern Dravidian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21111111> skos:definition "A response identifying Kannada within the “Southern Dravidian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21111112> skos:definition "A response identifying Malayalam within the “Southern Dravidian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21111113> skos:definition "A response identifying Tamil within the “Southern Dravidian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21111114> skos:definition "A response identifying Tulu within the “Southern Dravidian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21999900> skos:definition "A response identifiable as “Other Dravidian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21999911> skos:definition "A response identifying Telugu within the “Other Dravidian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-21999999> skos:definition "A language within “Other Dravidian Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2201> skos:definition "A response identifying Greek within the “Southern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-22111100> skos:definition "A response identifiable as “Language isolates” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-22111111> skos:definition "A response identifying Basque within the “Language isolates” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-22111112> skos:definition "A response identifying Georgian within the “Language isolates” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-22111113> skos:definition "A response identifying Japanese within the “Language isolates” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-22111114> skos:definition "A response identifying Korean within the “Language isolates” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-22111115> skos:definition "A response identifying Mongolian within the “Language isolates” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2300> skos:definition "A response identifiable as “Iberian Romance” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2301> skos:definition "A response identifying Catalan within the “Iberian Romance” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2302> skos:definition "A response identifying Portuguese within the “Iberian Romance” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2303> skos:definition "A response identifying Spanish within the “Iberian Romance” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111100> skos:definition "A response identifiable as “Chinese Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111111> skos:definition "A response identifying Hakka within the “Chinese Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111112> skos:definition "A response identifying Mandarin within the “Chinese Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111113> skos:definition "A response identifying Min Nan (Teochew) within the “Chinese Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111114> skos:definition "A response identifying Wu (Shanghainese) within the “Chinese Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111115> skos:definition "A response identifying Yue (Cantonese) within the “Chinese Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23111199> skos:definition "A language within “Chinese Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23120000> skos:definition "A response identifiable as “Tibeto-Burman Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121100> skos:definition "A response identifiable as “Kuki Chin Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121111> skos:definition "A response identifying Falam Chin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121112> skos:definition "A response identifying Hakha Chin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121113> skos:definition "A response identifying Kachin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121114> skos:definition "A response identifying Matu Chin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121115> skos:definition "A response identifying Mizo within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121116> skos:definition "A response identifying Siyin Chin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121117> skos:definition "A response identifying Tedim Chin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121118> skos:definition "A response identifying Zophei within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121121> skos:definition "A response identifying Zotung Chin within the “Kuki Chin Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121200> skos:definition "A response identifiable as “Karenic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121211> skos:definition "A response identifying Karenni within the “Karenic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121212> skos:definition "A response identifying Pwo Karen within the “Karenic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121213> skos:definition "A response identifying S'gaw Karen within the “Karenic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121300> skos:definition "A response identifiable as “Western Tibeto-Burman Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121311> skos:definition "A response identifying Dzongkha within the “Western Tibeto-Burman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23121312> skos:definition "A response identifying Central Tibetan within the “Western Tibeto-Burman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23129900> skos:definition "A response identifiable as “Other Tibeto-Burman Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23129911> skos:definition "A response identifying Burmese within the “Other Tibeto-Burman Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-23129999> skos:definition "A language within “Other Tibeto-Burman Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2399> skos:definition "A language within “Iberian Romance” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2401> skos:definition "A response identifying Italian within the “Southern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-24111100> skos:definition "A response identifiable as “Hmong-Mien Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-24111111> skos:definition "A response identifying Hmong within the “Hmong-Mien Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-24111199> skos:definition "A language within “Hmong-Mien Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2501> skos:definition "A response identifying Maltese within the “Southern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-25111100> skos:definition "A response identifiable as “Austro-Asiatic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-25111111> skos:definition "A response identifying Khmer within the “Austro-Asiatic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-25111112> skos:definition "A response identifying Mon within the “Austro-Asiatic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-25111113> skos:definition "A response identifying Vietnamese within the “Austro-Asiatic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-25111199> skos:definition "A language within “Austro-Asiatic Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-26111100> skos:definition "A response identifiable as “Kra-Dai Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-26111111> skos:definition "A response identifying Lao within the “Kra-Dai Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-26111112> skos:definition "A response identifying Thai within the “Kra-Dai Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-26119999> skos:definition "A language within “Other Kra-Dai Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27110000> skos:definition "A response identifiable as “Malayo-Polynesian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111100> skos:definition "A response identifiable as “Greater Central Philippine Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111111> skos:definition "A response identifying Bikol within the “Greater Central Philippine Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111112> skos:definition "A response identifying Bisaya within the “Greater Central Philippine Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111113> skos:definition "A response identifying Cebuano within the “Greater Central Philippine Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111114> skos:definition "A response identifying Filipino within the “Greater Central Philippine Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111115> skos:definition "A response identifying Tagalog within the “Greater Central Philippine Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111200> skos:definition "A response identifiable as “Northern Luzon Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111212> skos:definition "A response identifying Ilonggo (Hiligaynon) within the “Northern Luzon Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111300> skos:definition "A response identifiable as “Malayo-Chamic Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111311> skos:definition "A response identifying Acehnese within the “Malayo-Chamic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111312> skos:definition "A response identifying Iban within the “Malayo-Chamic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111313> skos:definition "A response identifying Indonesian within the “Malayo-Chamic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111314> skos:definition "A response identifying Malay within the “Malayo-Chamic Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111400> skos:definition "A response identifiable as “Central-Eastern Malayo-Polynesian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111411> skos:definition "A response identifying Fijian within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111412> skos:definition "A response identifying Kiribati within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111413> skos:definition "A response identifying Cook Islands Maori within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111414> skos:definition "A response identifying Māori (New Zealand) within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111415> skos:definition "A response identifying Meto within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111416> skos:definition "A response identifying Motu (Hiri Motu) within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111417> skos:definition "A response identifying Nauruan within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111418> skos:definition "A response identifying Niue within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111421> skos:definition "A response identifying Rotuman within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111422> skos:definition "A response identifying Samoan within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111423> skos:definition "A response identifying Tetun within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111424> skos:definition "A response identifying Tokelauan within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111425> skos:definition "A response identifying Tongan within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27111426> skos:definition "A response identifying Tuvaluan within the “Central-Eastern Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27119900> skos:definition "A response identifiable as “Other Malayo-Polynesian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27119911> skos:definition "A response identifying Balinese within the “Other Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27119912> skos:definition "A response identifying Javanese within the “Other Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27119913> skos:definition "A response identifying Pampangan within the “Other Malayo-Polynesian Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27119999> skos:definition "A language within “Other Malayo-Polynesian Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27999900> skos:definition "A response identifiable as “Other Austronesian Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-27999999> skos:definition "A language within “Other Austronesian Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2900> skos:definition "A response identifiable as “Other Southern European Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2901> skos:definition "A response identifying Basque within the “Other Southern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2902> skos:definition "A response identifying Latin within the “Other Southern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-2999> skos:definition "A language within “Other Southern European Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3000> skos:definition "A response identifiable as “Eastern European Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3100> skos:definition "A response identifiable as “Baltic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3101> skos:definition "A response identifying Latvian within the “Baltic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3102> skos:definition "A response identifying Lithuanian within the “Baltic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3301> skos:definition "A response identifying Hungarian within the “Eastern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3400> skos:definition "A response identifiable as “East Slavic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3401> skos:definition "A response identifying Belorussian within the “East Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3402> skos:definition "A response identifying Russian within the “East Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3403> skos:definition "A response identifying Ukrainian within the “East Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3500> skos:definition "A response identifiable as “South Slavic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3501> skos:definition "A response identifying Bosnian within the “South Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3502> skos:definition "A response identifying Bulgarian within the “South Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3503> skos:definition "A response identifying Croatian within the “South Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3504> skos:definition "A response identifying Macedonian within the “South Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3505> skos:definition "A response identifying Serbian within the “South Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3506> skos:definition "A response identifying Slovene within the “South Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3507> skos:definition "A response reported as “Serbo-Croatian/Yugoslavian” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3600> skos:definition "A response identifiable as “West Slavic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3601> skos:definition "A response identifying Czech within the “West Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3602> skos:definition "A response identifying Polish within the “West Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3603> skos:definition "A response identifying Slovak within the “West Slavic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3604> skos:definition "A response reported as “Czechoslovakian” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3900> skos:definition "A response identifiable as “Other Eastern European Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3901> skos:definition "A response identifying Albanian within the “Other Eastern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3903> skos:definition "A response identifying Aromunian (Macedo-Romanian) within the “Other Eastern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3904> skos:definition "A response identifying Romanian within the “Other Eastern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3905> skos:definition "A response identifying Romany within the “Other Eastern European Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-3999> skos:definition "A language within “Other Eastern European Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4000> skos:definition "A response identifiable as “Southwest and Central Asian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4100> skos:definition "A response identifiable as “Iranic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4101> skos:definition "A response identifying Kurdish within the “Iranic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4102> skos:definition "A response identifying Pashto within the “Iranic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4104> skos:definition "A response identifying Balochi within the “Iranic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4105> skos:definition "A response identifying Dari within the “Iranic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4106> skos:definition "A response identifying Persian (excluding Dari) within the “Iranic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4107> skos:definition "A response identifying Hazaraghi within the “Iranic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4199> skos:definition "A language within “Iranic” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4200> skos:definition "A response identifiable as “Middle Eastern Semitic Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4202> skos:definition "A response identifying Arabic within the “Middle Eastern Semitic Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4204> skos:definition "A response identifying Hebrew within the “Middle Eastern Semitic Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4206> skos:definition "A response identifying Assyrian Neo-Aramaic within the “Middle Eastern Semitic Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4207> skos:definition "A response identifying Chaldean Neo-Aramaic within the “Middle Eastern Semitic Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4208> skos:definition "A response identifying Mandaean (Mandaic) within the “Middle Eastern Semitic Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4299> skos:definition "A language within “Middle Eastern Semitic Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4300> skos:definition "A response identifiable as “Turkic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4301> skos:definition "A response identifying Turkish within the “Turkic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4302> skos:definition "A response identifying Azeri within the “Turkic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4303> skos:definition "A response identifying Tatar within the “Turkic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4304> skos:definition "A response identifying Turkmen within the “Turkic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4305> skos:definition "A response identifying Uygur within the “Turkic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4306> skos:definition "A response identifying Uzbek within the “Turkic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4399> skos:definition "A language within “Turkic” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4900> skos:definition "A response identifiable as “Other Southwest and Central Asian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4901> skos:definition "A response identifying Armenian within the “Other Southwest and Central Asian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4902> skos:definition "A response identifying Georgian within the “Other Southwest and Central Asian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-4999> skos:definition "A language within “Other Southwest and Central Asian Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5000> skos:definition "A response identifiable as “Southern Asian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5100> skos:definition "A response identifiable as “Dravidian” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5101> skos:definition "A response identifying Kannada within the “Dravidian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5102> skos:definition "A response identifying Malayalam within the “Dravidian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5103> skos:definition "A response identifying Tamil within the “Dravidian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5104> skos:definition "A response identifying Telugu within the “Dravidian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5105> skos:definition "A response identifying Tulu within the “Dravidian” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5199> skos:definition "A language within “Dravidian” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5200> skos:definition "A response identifiable as “Indo-Aryan” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5201> skos:definition "A response identifying Bengali within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5202> skos:definition "A response identifying Gujarati within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5203> skos:definition "A response identifying Hindi within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5204> skos:definition "A response identifying Konkani within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5205> skos:definition "A response identifying Marathi within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5206> skos:definition "A response identifying Nepali within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5207> skos:definition "A response identifying Punjabi within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5208> skos:definition "A response identifying Sindhi within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5211> skos:definition "A response identifying Sinhalese within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5212> skos:definition "A response identifying Urdu within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5213> skos:definition "A response identifying Assamese within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5214> skos:definition "A response identifying Dhivehi within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5215> skos:definition "A response identifying Kashmiri within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5216> skos:definition "A response identifying Oriya within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5217> skos:definition "A response identifying Fijian Hindustani within the “Indo-Aryan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-5299> skos:definition "A language within “Indo-Aryan” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6000> skos:definition "A response identifiable as “Southeast Asian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6100> skos:definition "A response identifiable as “Burmese and Related Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6101> skos:definition "A response identifying Burmese within the “Burmese and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6102> skos:definition "A response identifying Chin Haka within the “Burmese and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6103> skos:definition "A response identifying Karen within the “Burmese and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6104> skos:definition "A response identifying Rohingya within the “Burmese and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6105> skos:definition "A response identifying Zomi within the “Burmese and Related Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6199> skos:definition "A language within “Burmese and Related Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6200> skos:definition "A response identifiable as “Hmong-Mien” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6201> skos:definition "A response identifying Hmong within the “Hmong-Mien” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6299> skos:definition "A language within “Hmong-Mien” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6300> skos:definition "A response identifiable as “Mon-Khmer” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6301> skos:definition "A response identifying Khmer within the “Mon-Khmer” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6302> skos:definition "A response identifying Vietnamese within the “Mon-Khmer” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6303> skos:definition "A response identifying Mon within the “Mon-Khmer” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6399> skos:definition "A language within “Mon-Khmer” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6400> skos:definition "A response identifiable as “Tai” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6401> skos:definition "A response identifying Lao within the “Tai” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6402> skos:definition "A response identifying Thai within the “Tai” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6499> skos:definition "A language within “Tai” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6500> skos:definition "A response identifiable as “Southeast Asian Austronesian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6501> skos:definition "A response identifying Bisaya within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6502> skos:definition "A response identifying Cebuano within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6503> skos:definition "A response identifying IIokano within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6504> skos:definition "A response identifying Indonesian within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6505> skos:definition "A response identifying Malay within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6507> skos:definition "A response identifying Tetum within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6508> skos:definition "A response identifying Timorese within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6511> skos:definition "A response identifying Tagalog within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6512> skos:definition "A response identifying Filipino within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6513> skos:definition "A response identifying Acehnese within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6514> skos:definition "A response identifying Balinese within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6515> skos:definition "A response identifying Bikol within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6516> skos:definition "A response identifying Iban within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6517> skos:definition "A response identifying Ilonggo (Hiligaynon) within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6518> skos:definition "A response identifying Javanese within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6521> skos:definition "A response identifying Pampangan within the “Southeast Asian Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-6599> skos:definition "A language within “Southeast Asian Austronesian Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7000> skos:definition "A response identifiable as “Eastern Asian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7100> skos:definition "A response identifiable as “Chinese” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7101> skos:definition "A response identifying Cantonese within the “Chinese” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7102> skos:definition "A response identifying Hakka within the “Chinese” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7104> skos:definition "A response identifying Mandarin within the “Chinese” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7106> skos:definition "A response identifying Wu within the “Chinese” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7107> skos:definition "A response identifying Min Nan within the “Chinese” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7199> skos:definition "A language within “Chinese” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7201> skos:definition "A response identifying Japanese within the “Eastern Asian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7301> skos:definition "A response identifying Korean within the “Eastern Asian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7900> skos:definition "A response identifiable as “Other Eastern Asian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7901> skos:definition "A response identifying Tibetan within the “Other Eastern Asian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7902> skos:definition "A response identifying Mongolian within the “Other Eastern Asian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-7999> skos:definition "A language within “Other Eastern Asian Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8000> skos:definition "A response identifiable as “Australian Indigenous Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8100> skos:definition "A response identifiable as “Arnhem Land and Daly River Region Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8101> skos:definition "A response identifying Anindilyakwa within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8111> skos:definition "A response identifying Maung within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8113> skos:definition "A response identifying Ngan'gikurunggurr within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8114> skos:definition "A response identifying Nunggubuyu within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8115> skos:definition "A response identifying Rembarrnga within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8117> skos:definition "A response identifying Tiwi within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8121> skos:definition "A response identifying Alawa within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8122> skos:definition "A response identifying Dalabon within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8123> skos:definition "A response identifying Gudanji within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8127> skos:definition "A response identifying Iwaidja within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8128> skos:definition "A response identifying Jaminjung within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8131> skos:definition "A response identifying Jawoyn within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8132> skos:definition "A response identifying Jingulu within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8133> skos:definition "A response identifying Kunbarlang within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8136> skos:definition "A response identifying Larrakiya within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8137> skos:definition "A response identifying Malak Malak within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8138> skos:definition "A response identifying Mangarrayi within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8141> skos:definition "A response identifying Maringarr within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8142> skos:definition "A response identifying Marra within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8143> skos:definition "A response identifying Marrithiyel within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8144> skos:definition "A response identifying Matngala within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8146> skos:definition "A response identifying Murrinh Patha within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8147> skos:definition "A response identifying Na-kara within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8148> skos:definition "A response identifying Ndjebbana (Gunavidji) within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8151> skos:definition "A response identifying Ngalakgan within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8152> skos:definition "A response identifying Ngaliwurru within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8153> skos:definition "A response identifying Nungali within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8154> skos:definition "A response identifying Wambaya within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8155> skos:definition "A response identifying Wardaman within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8156> skos:definition "A response identifying Amurdak within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8157> skos:definition "A response identifying Garrwa within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8158> skos:definition "A response identifying Kuwema within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8161> skos:definition "A response identifying Marramaninyshi within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8162> skos:definition "A response identifying Ngandi within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8163> skos:definition "A response identifying Waanyi within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8164> skos:definition "A response identifying Wagiman within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8165> skos:definition "A response identifying Yanyuwa within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8166> skos:definition "A response identifying Marridan (Maridan) within the “Arnhem Land and Daly River Region Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8170> skos:definition "A response identifiable as “Kunwinjkuan” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8171> skos:definition "A response identifying Gundjeihmi within the “Kunwinjkuan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8172> skos:definition "A response identifying Kune within the “Kunwinjkuan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8173> skos:definition "A response identifying Kuninjku within the “Kunwinjkuan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8174> skos:definition "A response identifying Kunwinjku within the “Kunwinjkuan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8175> skos:definition "A response identifying Mayali within the “Kunwinjkuan” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8179> skos:definition "A language within “Kunwinjkuan” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8180> skos:definition "A response identifiable as “Burarran” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8181> skos:definition "A response identifying Burarra within the “Burarran” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8182> skos:definition "A response identifying Gun-nartpa within the “Burarran” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8183> skos:definition "A response identifying Gurr-goni within the “Burarran” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8189> skos:definition "A language within “Burarran” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8199> skos:definition "A language within “Arnhem Land and Daly River Region Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8200> skos:definition "A response identifiable as “Yolngu Matha” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8210> skos:definition "A response identifiable as “Dhangu” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8211> skos:definition "A response identifying Galpu within the “Dhangu” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8212> skos:definition "A response identifying Golumala within the “Dhangu” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8213> skos:definition "A response identifying Wangurri within the “Dhangu” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8219> skos:definition "A language within “Dhangu” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8220> skos:definition "A response identifiable as “Dhay'yi” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8221> skos:definition "A response identifying Dhalwangu within the “Dhay'yi” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8222> skos:definition "A response identifying Djarrwark within the “Dhay'yi” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8229> skos:definition "A language within “Dhay'yi” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8230> skos:definition "A response identifiable as “Dhuwal” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8231> skos:definition "A response identifying Djambarrpuyngu within the “Dhuwal” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8232> skos:definition "A response identifying Djapu within the “Dhuwal” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8233> skos:definition "A response identifying Daatiwuy within the “Dhuwal” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8234> skos:definition "A response identifying Marrangu within the “Dhuwal” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8235> skos:definition "A response identifying Liyagalawumirr within the “Dhuwal” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8236> skos:definition "A response identifying Liyagawumirr within the “Dhuwal” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8239> skos:definition "A language within “Dhuwal” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8240> skos:definition "A response identifiable as “Dhuwala” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8242> skos:definition "A response identifying Gumatj within the “Dhuwala” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8243> skos:definition "A response identifying Gupapuyngu within the “Dhuwala” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8244> skos:definition "A response identifying Guyamirrilili within the “Dhuwala” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8246> skos:definition "A response identifying Manggalili within the “Dhuwala” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8247> skos:definition "A response identifying Wubulkarra within the “Dhuwala” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8249> skos:definition "A language within “Dhuwala” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8250> skos:definition "A response identifiable as “Djinang” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8251> skos:definition "A response identifying Wurlaki within the “Djinang” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8259> skos:definition "A language within “Djinang” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8260> skos:definition "A response identifiable as “Djinba” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8261> skos:definition "A response identifying Ganalbingu within the “Djinba” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8263> skos:definition "A response identifying Manyjalpingu within the “Djinba” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8269> skos:definition "A language within “Djinba” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8270> skos:definition "A response identifiable as “Yakuy” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8271> skos:definition "A response identifying Ritharrngu within the “Yakuy” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8272> skos:definition "A response identifying Wagilak within the “Yakuy” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8279> skos:definition "A language within “Yakuy” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8281> skos:definition "A response identifying Nhangu within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8282> skos:definition "A response identifying Yan-nhangu within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8289> skos:definition "A language within “Nhangu” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8291> skos:definition "A response identifying Dhuwaya within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8292> skos:definition "A response identifying Djangu within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8293> skos:definition "A response identifying Madarrpa within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8294> skos:definition "A response identifying Warramiri within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8295> skos:definition "A response identifying Rirratjingu within the “Yolngu Matha” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8299> skos:definition "A language within “Other Yolngu Matha” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8300> skos:definition "A response identifiable as “Cape York Peninsula Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8301> skos:definition "A response identifying Kuku Yalanji within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8302> skos:definition "A response identifying Guugu Yimidhirr within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8303> skos:definition "A response identifying Kuuku-Ya'u within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8304> skos:definition "A response identifying Wik Mungkan within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8305> skos:definition "A response identifying Djabugay within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8306> skos:definition "A response identifying Dyirbal within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8307> skos:definition "A response identifying Girramay within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8308> skos:definition "A response identifying Koko-Bera within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8311> skos:definition "A response identifying Kuuk Thayorre within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8312> skos:definition "A response identifying Lamalama within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8313> skos:definition "A response identifying Yidiny within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8314> skos:definition "A response identifying Wik Ngathan within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8315> skos:definition "A response identifying Alngith within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8316> skos:definition "A response identifying Kugu Muminh within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8317> skos:definition "A response identifying Morrobalama within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8318> skos:definition "A response identifying Thaynakwith within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8321> skos:definition "A response identifying Yupangathi within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8322> skos:definition "A response identifying Tjungundji within the “Cape York Peninsula Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8399> skos:definition "A language within “Cape York Peninsula Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8400> skos:definition "A response identifiable as “Torres Strait Island Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8401> skos:definition "A response identifying Kalaw Kawaw Ya/Kalaw Lagaw Ya within the “Torres Strait Island Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8402> skos:definition "A response identifying Meriam Mir within the “Torres Strait Island Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8403> skos:definition "A response identifying Yumplatok (Torres Strait Creole) within the “Torres Strait Island Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8500> skos:definition "A response identifiable as “Northern Desert Fringe Area Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8504> skos:definition "A response identifying Bilinarra within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8505> skos:definition "A response identifying Gurindji within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8506> skos:definition "A response identifying Gurindji Kriol within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8507> skos:definition "A response identifying Jaru within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8508> skos:definition "A response identifying Light Warlpiri within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8511> skos:definition "A response identifying Malngin within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8512> skos:definition "A response identifying Mudburra within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8514> skos:definition "A response identifying Ngardi within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8515> skos:definition "A response identifying Ngarinyman within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8516> skos:definition "A response identifying Walmajarri within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8517> skos:definition "A response identifying Wanyjirra within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8518> skos:definition "A response identifying Warlmanpa within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8521> skos:definition "A response identifying Warlpiri within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8522> skos:definition "A response identifying Warumungu within the “Northern Desert Fringe Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8599> skos:definition "A language within “Northern Desert Fringe Area Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8600> skos:definition "A response identifiable as “Arandic” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8603> skos:definition "A response identifying Alyawarr within the “Arandic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8606> skos:definition "A response identifying Kaytetye within the “Arandic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8607> skos:definition "A response identifying Antekerrepenh within the “Arandic” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8610> skos:definition "A response identifiable as “Anmatyerr” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8611> skos:definition "A response identifying Central Anmatyerr within the “Anmatyerr” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8612> skos:definition "A response identifying Eastern Anmatyerr within the “Anmatyerr” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8619> skos:definition "A language within “Anmatyerr” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8620> skos:definition "A response identifiable as “Arrernte” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8621> skos:definition "A response identifying Eastern Arrernte within the “Arrernte” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8622> skos:definition "A response identifying Western Arrarnta within the “Arrernte” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8629> skos:definition "A language within “Arrernte” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8699> skos:definition "A language within “Arandic” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8700> skos:definition "A response identifiable as “Western Desert Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8703> skos:definition "A response identifying Antikarinya within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8704> skos:definition "A response identifying Kartujarra within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8705> skos:definition "A response identifying Kukatha within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8706> skos:definition "A response identifying Kukatja within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8707> skos:definition "A response identifying Luritja within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8708> skos:definition "A response identifying Manyjilyjarra within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8711> skos:definition "A response identifying Martu Wangka within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8712> skos:definition "A response identifying Ngaanyatjarra within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8713> skos:definition "A response identifying Pintupi within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8714> skos:definition "A response identifying Pitjantjatjara within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8715> skos:definition "A response identifying Wangkajunga within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8716> skos:definition "A response identifying Wangkatha within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8717> skos:definition "A response identifying Warnman within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8718> skos:definition "A response identifying Yankunytjatjara within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8721> skos:definition "A response identifying Yulparija within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8722> skos:definition "A response identifying Tjupany within the “Western Desert Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8799> skos:definition "A language within “Western Desert Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8800> skos:definition "A response identifiable as “Kimberley Area Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8801> skos:definition "A response identifying Bardi within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8802> skos:definition "A response identifying Bunuba within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8803> skos:definition "A response identifying Gooniyandi within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8804> skos:definition "A response identifying Miriwoong within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8805> skos:definition "A response identifying Ngarinyin within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8806> skos:definition "A response identifying Nyikina within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8807> skos:definition "A response identifying Worla within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8808> skos:definition "A response identifying Worrorra within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8811> skos:definition "A response identifying Wunambal within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8812> skos:definition "A response identifying Yawuru within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8813> skos:definition "A response identifying Gambera within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8814> skos:definition "A response identifying Jawi within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8815> skos:definition "A response identifying Kija within the “Kimberley Area Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8899> skos:definition "A language within “Kimberley Area Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8900> skos:definition "A response identifiable as “Other Australian Indigenous Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8901> skos:definition "A response identifying Adnymathanha within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8902> skos:definition "A response identifying Arabana within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8903> skos:definition "A response identifying Bandjalang within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8904> skos:definition "A response identifying Banyjima within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8905> skos:definition "A response identifying Batjala within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8906> skos:definition "A response identifying Bidjara within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8907> skos:definition "A response identifying Dhanggatti within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8908> skos:definition "A response identifying Diyari within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8911> skos:definition "A response identifying Gamilaraay within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8913> skos:definition "A response identifying Garuwali within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8914> skos:definition "A response identifying Githabul within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8915> skos:definition "A response identifying Gumbaynggir within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8916> skos:definition "A response identifying Kanai within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8917> skos:definition "A response identifying Karajarri within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8918> skos:definition "A response identifying Kariyarra within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8921> skos:definition "A response identifying Kaurna within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8922> skos:definition "A response identifying Kayardild within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8924> skos:definition "A response identifying Kriol within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8925> skos:definition "A response identifying Lardil within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8926> skos:definition "A response identifying Mangala within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8927> skos:definition "A response identifying Muruwari within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8928> skos:definition "A response identifying Narungga within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8931> skos:definition "A response identifying Ngarluma within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8932> skos:definition "A response identifying Ngarrindjeri within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8933> skos:definition "A response identifying Nyamal within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8934> skos:definition "A response identifying Nyangumarta within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8935> skos:definition "A response identifying Nyungar within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8936> skos:definition "A response identifying Paakantyi within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8937> skos:definition "A response identifying Palyku/Nyiyaparli within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8938> skos:definition "A response identifying Wajarri within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8941> skos:definition "A response identifying Wiradjuri within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8943> skos:definition "A response identifying Yindjibarndi within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8944> skos:definition "A response identifying Yinhawangka within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8945> skos:definition "A response identifying Yorta Yorta within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8946> skos:definition "A response identifying Baanbay within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8947> skos:definition "A response identifying Badimaya within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8948> skos:definition "A response identifying Barababaraba within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8951> skos:definition "A response identifying Dadi Dadi within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8952> skos:definition "A response identifying Dharawal within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8953> skos:definition "A response identifying Djabwurrung within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8954> skos:definition "A response identifying Gudjal within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8955> skos:definition "A response identifying Keerray-Woorroong within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8956> skos:definition "A response identifying Ladji Ladji within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8957> skos:definition "A response identifying Mirning within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8958> skos:definition "A response identifying Ngatjumaya within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8961> skos:definition "A response identifying Waluwarra within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8962> skos:definition "A response identifying Wangkangurru within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8963> skos:definition "A response identifying Wargamay within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8964> skos:definition "A response identifying Wergaia within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8965> skos:definition "A response identifying Yugambeh within the “Other Australian Indigenous Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8998> skos:definition "A response reported as “Aboriginal English” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-8999> skos:definition "A language within “Other Australian Indigenous Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9000> skos:definition "A response identifiable as “Other Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91111198> skos:definition "A response reported as “Cypriot” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91111199> skos:definition "A language within “Other Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91711100> skos:definition "A response identifiable as “Sign Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91711111> skos:definition "A response identifying Auslan within the “Sign Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91711112> skos:definition "A response identifying Key Word Sign Australia within the “Sign Languages” group of ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91711199> skos:definition "A language within “Sign Languages” that has no separate entry in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91981100> skos:definition "A response identifiable as “Invented Languages” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91981111> skos:definition "A response identifying a language deliberately constructed for communication."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91991100> skos:definition "A response identifiable as “Non verbal, so described” but too general to assign a more specific category in ASCL 2025."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-91991111> skos:definition "A response reported as “Non verbal” without identification of a specific language."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9200> skos:definition "A response identifiable as “African Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9201> skos:definition "A response identifying Acholi within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9203> skos:definition "A response identifying Akan within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9205> skos:definition "A response identifying Mauritian Creole within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9206> skos:definition "A response identifying Oromo within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9207> skos:definition "A response identifying Shona within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9208> skos:definition "A response identifying Somali within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9211> skos:definition "A response identifying Swahili within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9212> skos:definition "A response identifying Yoruba within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9213> skos:definition "A response identifying Zulu within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9214> skos:definition "A response identifying Amharic within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9215> skos:definition "A response identifying Bemba within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9216> skos:definition "A response identifying Dinka within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9217> skos:definition "A response identifying Ewe within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9218> skos:definition "A response identifying Ga within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9221> skos:definition "A response identifying Harari within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9222> skos:definition "A response identifying Hausa within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9223> skos:definition "A response identifying Igbo within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9224> skos:definition "A response identifying Kikuyu within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9225> skos:definition "A response identifying Krio within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9226> skos:definition "A response identifying Luganda within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9227> skos:definition "A response identifying Luo within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9228> skos:definition "A response identifying Ndebele within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9231> skos:definition "A response identifying Nuer within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9232> skos:definition "A response identifying Nyanja (Chichewa) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9233> skos:definition "A response identifying Shilluk within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9234> skos:definition "A response identifying Tigre within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9235> skos:definition "A response identifying Tigrinya within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9236> skos:definition "A response identifying Tswana within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9237> skos:definition "A response identifying Xhosa within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9238> skos:definition "A response identifying Seychelles Creole within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9241> skos:definition "A response identifying Anuak within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9242> skos:definition "A response identifying Bari within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9243> skos:definition "A response identifying Bassa within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9244> skos:definition "A response identifying Dan (Gio-Dan) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9245> skos:definition "A response identifying Fulfulde within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9246> skos:definition "A response identifying Kinyarwanda (Rwanda) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9247> skos:definition "A response identifying Kirundi (Rundi) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9248> skos:definition "A response identifying Kpelle within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9251> skos:definition "A response identifying Krahn within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9252> skos:definition "A response identifying Liberian (Liberian English) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9253> skos:definition "A response identifying Loma (Lorma) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9254> skos:definition "A response identifying Lumun (Kuku Lumun) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9255> skos:definition "A response identifying Madi within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9256> skos:definition "A response identifying Mandinka within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9257> skos:definition "A response identifying Mann within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9258> skos:definition "A response identifying Moro (Nuba Moro) within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9261> skos:definition "A response identifying Themne within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9262> skos:definition "A response identifying Lingala within the “African Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9299> skos:definition "A language within “African Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9300> skos:definition "A response identifiable as “Pacific Austronesian Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9301> skos:definition "A response identifying Fijian within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9302> skos:definition "A response identifying Gilbertese within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9303> skos:definition "A response identifying Maori (Cook Island) within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9304> skos:definition "A response identifying Maori (New Zealand) within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9306> skos:definition "A response identifying Nauruan within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9307> skos:definition "A response identifying Niue within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9308> skos:definition "A response identifying Samoan within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9311> skos:definition "A response identifying Tongan within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9312> skos:definition "A response identifying Rotuman within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9313> skos:definition "A response identifying Tokelauan within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9314> skos:definition "A response identifying Tuvaluan within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9315> skos:definition "A response identifying Yapese within the “Pacific Austronesian Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9399> skos:definition "A language within “Pacific Austronesian Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9400> skos:definition "A response identifiable as “Oceanic Pidgins and Creoles” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9402> skos:definition "A response identifying Bislama within the “Oceanic Pidgins and Creoles” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9403> skos:definition "A response identifying Hawaiian English within the “Oceanic Pidgins and Creoles” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9404> skos:definition "A response identifying Norf'k-Pitcairn within the “Oceanic Pidgins and Creoles” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9405> skos:definition "A response identifying Solomon Islands Pijin within the “Oceanic Pidgins and Creoles” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9499> skos:definition "A language within “Oceanian Pidgins and Creoles” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9500> skos:definition "A response identifiable as “Papua New Guinea Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9502> skos:definition "A response identifying Kiwai within the “Other Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9503> skos:definition "A response identifying Motu (HiriMotu) within the “Other Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9504> skos:definition "A response identifying Tok Pisin (Neomelanesian) within the “Other Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9599> skos:definition "A language within “Papua New Guinea Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9601> skos:definition "A response identifying a language deliberately constructed for communication."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9700> skos:definition "A response identifiable as “Sign Languages” but too general to assign a more specific category in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9701> skos:definition "A response identifying Auslan within the “Sign Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9702> skos:definition "A response identifying Key Word Sign Australia within the “Sign Languages” group of ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/concept/ascl/c-9799> skos:definition "A language within “Sign Languages” that has no separate entry in ASCL 2016."@en .
+
+<https://example.org/sif-au-rdf/release/3.6.4/scheme/ascl> dcterms:contributor <http://www.wikidata.org/entity/Q138940795> ;
+    dcterms:references <https://linked.data.gov.au/def/vocpub/skill/definition> ;
+    rdfs:seeAlso <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    skos:definition "Language response categories accepted by SIF-AU 3.6.4, combining legacy four-digit ASCL 2016 values with eight-digit ASCL 2025 values, including supplementary responses."@en ;
+    skos:historyNote "OpenAI Codex proposed English definitions for this experimental RDF edition. Pending human review. Original SIF-AU authorship and publication are unchanged."@en ;
+    sifx:definitionReview <https://example.org/sif-au-rdf/review/20261227T104739108146Z/run> ;
+    sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
+    schema:contributor <http://www.wikidata.org/entity/Q138940795> .
+
+<https://example.org/sif-au-rdf/review/20261227T104739108146Z/association> a prov:Association ;
+    prov:agent <http://www.wikidata.org/entity/Q138940795> ;
+    prov:hadPlan <https://linked.data.gov.au/def/vocpub/skill/definition> ;
+    prov:hadRole <https://example.org/sif-au-rdf/review/20261227T104739108146Z/authorRole> .
+
+<https://example.org/sif-au-rdf/review/20261227T104739108146Z/authorRole> a prov:Role ;
+    rdfs:label "Definition proposal author and evidence reviewer"@en .
+
+<https://example.org/sif-au-rdf/review/20261227T104739108146Z/run> a prov:Activity ;
+    dcterms:description "Codex-assisted English definition proposals for the SIF-AU 3.6.4 pilot. Times record the local build. No editorial acceptance or publication."@en ;
+    dcterms:references <http://vocabulary.esa.edu.au/framework/>,
+        <http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1267.02016?OpenDocument> ;
+    prov:qualifiedAssociation <https://example.org/sif-au-rdf/review/20261227T104739108146Z/association> ;
+    prov:startedAtTime "2026-12-27T10:47:39.108146+00:00"^^xsd:dateTime ;
+    prov:used <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md>,
+        <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    prov:wasAssociatedWith <http://www.wikidata.org/entity/Q138940795> ;
+    sifx:clientVersion "Unknown" ;
+    sifx:configuration "English review, SIF-AU 3.6.4 pilot, VocPub 5.1 and 5.9. Model settings unknown." ;
+    sifx:model "Exact model revision unknown" ;
+    sifx:runtime "Darwin 27.2.0 arm64, Python 3.12.13, RDFLib 7.6.0, pySHACL 0.40.2" .
+
+<https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md> dcterms:identifier "821cfe44234c4c6e7dacaf97c1bdab7434678f82" ;
+    sifx:sha256 "231a8b7a61f82441147c54aebc0570da7b3cc837e4b9e7c2486c4777a830a9c9" .
+
+<https://linked.data.gov.au/def/vocpub/skill/definition> a prov:Plan ;
+    rdfs:label "VocPub Definition Skill (proposed plan IRI)"@en ;
+    dcterms:source <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> ;
+    sifx:skillPackageBase <https://linked.data.gov.au/def/vocpub/skill/definition/> ;
+    schema:creator <https://orcid.org/0000-0001-5640-3202> ;
+    schema:encoding <https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/SKILL.md> ;
+    schema:name "VocPub Definition Skill"@en ;
+    schema:publisher <https://linked.data.gov.au/org/agldwg> ;
+    schema:version "0.1.0-draft" .
+
+<https://github.com/Kurrawong/semantic-background/blob/821cfe44234c4c6e7dacaf97c1bdab7434678f82/resources/skills/vocpub-definition/metadata.ttl> dcterms:identifier "821cfe44234c4c6e7dacaf97c1bdab7434678f82" ;
+    sifx:sha256 "8146ddffbd3a0f38e7bdaa476a043fdcb0c040451bb66e54b4324664892cf06a" .
+
+<http://www.wikidata.org/entity/Q138940795> a prov:SoftwareAgent,
+        schema:SoftwareApplication ;
+    rdfs:label "OpenAI Codex"@en ;
+    schema:name "OpenAI Codex" .
+

@@ -1,0 +1,12 @@
+{
+  "base": "https://example.org/sif-au-rdf/",
+  "releases": {
+    "3.6.2": ["83f575073bf7b0ec68d807c4bf47f3993ebf1c14","121d3214021f092e3cf1b726c36f025c2e9d33bede6697ea48a872a899f81d1e"],
+    "3.6.4": ["0435042dd352a769a10c3a252b02c4af40cec40e","3f55c03d523080589bb6b7a15be224fafc9679e0c3f8d0ff2392e5348bfff6c8"]
+  },
+  "schemes": {
+    "accompaniment": ["Accompaniment","AUCodeSetsAccompanimentType"],
+    "ac-strand": ["ACStrand","AUCodeSetsACStrandType"],
+    "ascl": ["Australian Standard Classification Of Languages (ASCL)","AUCodeSetsAustralianStandardClassificationOfLanguagesASCLType"]
+  }
+}

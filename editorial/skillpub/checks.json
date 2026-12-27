@@ -1,0 +1,12 @@
+{
+  "profile": "a8efc437ae04ab4c40293d1e3b441b80a511342c",
+  "validator.ttl": "732117d37e622b75b047f59e73665bfc81eb4b4d5b96631efc64d8826e28a222",
+  "specification.html": "d6013661810d9a1fb83252217b6f35905bf5f5a3b6630f4410532b05e4967fbe",
+  "tests/check_package.py": "991056b79ab7af9e65c1ab9bf3c2a984bf70bd81ad80fd8c400604e174445fb9",
+  "revision": "821cfe44234c4c6e7dacaf97c1bdab7434678f82",
+  "SKILL.md": "231a8b7a61f82441147c54aebc0570da7b3cc837e4b9e7c2486c4777a830a9c9",
+  "metadata.ttl": "8146ddffbd3a0f38e7bdaa476a043fdcb0c040451bb66e54b4324664892cf06a",
+  "discovery": "2.2.04 metadata discovery: passed (other package requirements are not assessed).",
+  "conforms": true,
+  "results": 0
+}

@@ -1,0 +1,56 @@
+# sif-au-rdf
+
+Unofficial experimental derivative of SIF-AU for personal research. No endorsement by NSIP, ESA, A4L or ABS is implied. The pilot publishes no data externally and changes no SIF exchanges.
+
+## Start here
+
+The [source inventory](reports/inventory.md) explains the selection of XML, revision evidence, model and rights. The [validation report](reports/validation.md) separates source fidelity, syntax and VocPub findings. The [provenance graph](provenance/extraction.ttl) records the activity, evidence, attribution and checksums.
+
+| 3.6.4 Turtle | Concepts | What to inspect |
+|---|---:|---|
+| [Accompaniment](generated/accompaniment.ttl) | 3 | Flat AU list introduced by CEM |
+| [ACStrand](generated/ac-strand.ttl) | 17 | ESA framework adaptation with two unlabelled additions |
+| [ASCL](generated/ascl.ttl) | 1,061 | Two ABS edition groups within one SIF permission list |
+
+## Identifier proposal for discussion
+
+Keep the provisional base `https://example.org/sif-au-rdf/` until a persistent HTTPS host under project control is chosen. Replace it in [configuration](config/pilot.json) before any publication. Reserve distinct paths for the following resources.
+
+| Relative path | Identity |
+|---|---|
+| `scheme/ac-strand` | Scheme family across releases |
+| `release/3.6.4/scheme/ac-strand` | Versioned SKOS scheme, linked to family by dcterms:isVersionOf |
+| `concept/ac-strand/c-A` | SIF code in this scheme, independent of its display text |
+| `release/3.6.4/extract` | Pilot generation activity, to be given a distinct run identifier for production |
+
+Use a reviewed registry mapping group and source ID to a permanent slug. Keep old slugs through renames. Encode the exact code as UTF-8 percent-escaped path data, case sensitive. The c- prefix protects dot segments. Check host handling of encoded slashes, escapes and case before deployment. Never mint ABS or ESA identities from these strings.
+
+Each concept links via skos:inScheme to the release scheme. Keep one named graph per scheme per release, with a distinct graph IRI and immutable downloads. Query labels, source positions and membership in that graph. A union can conflate different release labels or positions. A reused code with a changed meaning needs a new curated identity and an explicit history record. Until reviewed, flag possible reuse at import. Keep official classification editions and future mappings in separate graphs.
+
+**Decisions before expansion** 
+
+1. Confirm the namespace and the stable concept policy, especially how consumers querying a union will handle changes.
+2. Confirm one mixed SIF ASCL scheme with edition metadata. Separate authoritative schemes would require independent sources and mapping review.
+3. Decide whether to promote every member of a reviewed flat list to a top concept. Keep contextual inline lists local by default. Approve any supplied labels and definitions in a separate editorial layer.
+4. Confirm rights, publisher, creator and publication dates before preparing a VocPub distribution.
+
+## Reproduction
+
+Run from this directory. Use the sibling clones at `../specgen_input_au` for XML and `../sifxml2go` for generator inspection. The Git inventory reads both. Only the two XSDs and validator live under ignored `sources/`. The converter reads immutable Git objects with git show. It requires neither a checkout change nor submodule initialisation. Use Python 3.12, Kurra 3.2.1, Raptor and optionally Apache Jena.
+
+```sh
+uv venv --python 3.12
+uv pip install -r requirements.txt
+source .venv/bin/activate
+sh scripts/git-refs.sh > provenance/git-refs.txt
+python scripts/inventory.py
+python scripts/extract.py
+sh scripts/validate.sh
+riot --validate generated/*.ttl provenance/*.ttl reports/*.ttl
+```
+
+Skip environment creation if using the existing .venv. Rebuilding inputs elsewhere requires full clones of [specgen_input_au](https://github.com/nsip/specgen_input_au) and, for inspection, [sifxml2go](https://github.com/nsip/sifxml2go) alongside the sif-au-rdf directory. Create sources/ inside sif-au-rdf and save each schema URL in [source-check.json](reports/source-check.json) as sources/VERSION.xsd. Copy vocexcel/vocpub-5.1.ttl from VocExcel 1.0.4 into sources. The validator checksum is pinned in scripts/validate.sh. Validation writes nonconformance as data. A successful script exit only means the checks ran. Inspect sh:conforms before publication.
+
+## Editorial experiment
+
+[Definition review and provenance](editorial/README.md) covers the three pilot schemes. The drafts are separate from the faithful extraction.
